@@ -95,7 +95,7 @@ MotionFoundry implements the **Model Context Protocol (`2025-03-26`, JSON-RPC 2.
 - **Streamable HTTP (`POST /mcp` & `GET /mcp`):** Networked JSON-RPC + SSE endpoint protected by Bearer API tokens (`Authorization: Bearer mf_...`).
 
 **Exposed MCP Tools (automatically filtered by caller’s token scopes):**
-`list_capabilities`, `list_skills`, `search_skills`, `inspect_library_skill`, `inspect_tool`, `create_project`, `inspect_project`, `list_project_assets`, `analyse_reference`, `create_video`, `create_graphic`, `create_animation`, `execute_workflow`, `get_job_status`, `review_output`, `export_project`, and `install_approved_dependency`.
+`list_capabilities`, `list_skills`, `search_skills`, `inspect_library_skill`, `inspect_tool`, `create_project`, `inspect_project`, `list_project_assets`, `bind_project_asset`, `analyse_reference`, `create_video`, `create_graphic`, `create_animation`, `execute_native_skill`, `execute_workflow`, `get_job_status`, `review_output`, `export_project`, and `install_approved_dependency`.
 
 ---
 
@@ -184,9 +184,13 @@ node bin/mf.js projects create --name "Autumn Brand Launch" --aspect 9:16 --reso
 node bin/mf.js projects inspect autumn-brand-launch
 node bin/mf.js projects export autumn-brand-launch
 
-# List & execute schema-validated native skills
+# List, inspect & execute schema-validated native skills
 node bin/mf.js skills list
+node bin/mf.js skills inspect mf-silence-jumpcut-trimmer
+node bin/mf.js skills library --q ffmpeg --license MIT --limit 10
+node bin/mf.js skills inspect-library flitzrrr--docx
 node bin/mf.js skills run mf-vector-poster-designer --input '{"headline":"STUDIO LAUNCH","brandName":"MOTIONFOUNDRY"}'
+node bin/mf.js skills run mf-animated-gif-badge --input '{"label":"SHIP IT","sublabel":"v2.1"}'
 
 # Deconstruct a reference video or image via Reverse Engineering Lab
 node bin/mf.js analyze videos/uploads/sample.mp4 --kind video --project autumn-brand-launch
@@ -220,10 +224,10 @@ Key endpoint groups:
 - `/api/health`, `/api/capabilities`, `/api/openapi.json`, `/api/agents/adapters`
 - `/api/projects`, `/api/projects/:id`, `/api/projects/:id/assets`, `/api/projects/:id/export`
 - `/api/jobs`, `/api/jobs/:id`, `/api/jobs/stream`, `/api/workflows`, `/api/workflows/:id/execute`
-- `/api/skills/native`, `/api/skills/native/:id/execute`, `/api/skills/audit`
+- `/api/skills/native`, `/api/skills/native/:id`, `/api/skills/native/:id/toggle`, `/api/skills/native/:id/execute`, `/api/skills/library`, `/api/skills/library/:id`, `/api/skills/audit`
 - `/api/repos`, `/api/repos/search`, `/api/repos/:id/install`, `/api/repos/:id/rollback`
 - `/api/approvals`, `/api/approvals/:id/decide`, `/api/auth/tokens`, `/api/audit`
-- `/api/files`, `/api/files/upload`, `/api/files/content` (HTTP `Range` byte-seeking), `/api/trash`, `/api/backups`
+- `/api/files`, `/api/upload`, `/api/files/content` (HTTP `Range` byte-seeking), `/api/trash`, `/api/backups`
 
 ---
 
@@ -245,17 +249,21 @@ MotionFoundry/
 │   ├── setup.sh                    # Reproducible environment bootstrap script
 │   ├── install-curated-skills.js   # Optional curated GitHub skill downloader
 │   └── backup.js                   # CLI workspace snapshot tool
-├── skills/native/                  # 8 original MIT MotionFoundry skill manifests (`manifest.json`)
+├── skills/
+│   ├── native/                     # 10 original MIT MotionFoundry skill manifests (`manifest.json`)
+│   ├── library/entries/            # 856 openly licensed redistributed skills (`SKILL.md` + `0644` scripts)
+│   ├── library/external/           # 96 external reference stubs (`REFERENCE_STUB.md` + `MIGRATION_ANALYSIS.json`)
+│   └── registry/                   # Central `skills-catalog.json`, duplicates, parent repos & security audit
 ├── src/
 │   ├── core/                       # SQLite WAL DB, Auth/Audit, Projects, Jobs, Workflows, Exporter, OpenAPI
 │   ├── engines/registry.js         # Truthful capability inspector + 5 creative engine handlers
-│   ├── mcp/mcp-server.js           # Universal MCP JSON-RPC 2.0 server
+│   ├── mcp/mcp-server.js           # Universal MCP JSON-RPC 2.0 server (17 scoped tools)
 │   ├── repos/repo-manager.js       # Approval-gated repository installer + version rollback
-│   ├── skills/native-registry.js   # Schema-validated skill runner + reference catalogue auditor
-│   ├── server.js                   # HTTP/SSE/Range/MCP router
+│   ├── skills/native-registry.js   # Schema-validated skill runner + 952-entry library query engine
+│   ├── server.js                   # HTTP/SSE/Range/MCP router with strict Bearer scope enforcement
 │   └── storage.js                  # Traversal-safe filesystem manager + OS disk telemetry
 ├── storage/                        # Gitignored runtime root (.gitkeep only in Git)
-├── tests/                          # Unit & multi-engine E2E tests (`server.test.js`, `platform-e2e.test.js`)
+├── tests/                          # 14 zero-mock E2E test suites (`server`, `platform-e2e`, `skills-migration`, `phase3-operational-validation`)
 ├── .env.example                    # Documented environment template
 ├── LICENSE                         # MIT License
 ├── THIRD_PARTY_NOTICES.md          # Open-source dependency attributions

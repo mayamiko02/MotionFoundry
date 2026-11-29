@@ -231,49 +231,54 @@ class RepositoryManagerService {
     const targetDir = path.join(this.vendorRoot, slug);
     let backupRelPath = repo.backupRelPath || null;
 
-    // If already installed, snapshot current directory for instant rollback!
-    if (fs.existsSync(targetDir) && fs.readdirSync(targetDir).length > 0) {
-      const snapName = `${slug}-rollback-${Date.now()}.tar.gz`;
-      const snapAbs = path.join(this.rollbackRoot, snapName);
-      execFileSync('tar', ['-czf', snapAbs, '-C', this.vendorRoot, slug]);
-      backupRelPath = this.storage.toRelPath(snapAbs);
-      fs.rmSync(targetDir, { recursive: true, force: true });
-    }
-    fs.mkdirSync(targetDir, { recursive: true });
-
+    // Validate localArchivePath BEFORE modifying or snapshotting existing installed directory!
+    const stage = fs.mkdtempSync(path.join(os.tmpdir(), 'mf-repo-stage-'));
+    let stagedSourceDir = null;
     let resolvedCommit = commitSha || 'HEAD';
     let detectedLicense = repo.license || 'Unspecified';
 
-    if (localArchivePath) {
-      if (!fs.existsSync(localArchivePath)) {
-        throw new StorageError(`Local archive not found: ${localArchivePath}`, 404, 'ARCHIVE_NOT_FOUND');
-      }
-      const stage = fs.mkdtempSync(path.join(os.tmpdir(), 'mf-repo-stage-'));
-      try {
-        execFileSync('tar', ['-xzf', localArchivePath, '-C', stage]);
+    try {
+      if (localArchivePath) {
+        if (!fs.existsSync(localArchivePath)) {
+          throw new StorageError(`Local archive not found: ${localArchivePath}`, 404, 'ARCHIVE_NOT_FOUND');
+        }
+        try {
+          execFileSync('tar', ['-xzf', localArchivePath, '-C', stage]);
+        } catch (err) {
+          throw new StorageError(`Corrupted or invalid repository archive: ${err.message}`, 400, 'INVALID_ARCHIVE');
+        }
         const entries = fs.readdirSync(stage);
-        const rootSrc =
+        stagedSourceDir =
           entries.length === 1 && fs.statSync(path.join(stage, entries[0])).isDirectory()
             ? path.join(stage, entries[0])
             : stage;
-        this._copySafeStripSymlinks(rootSrc, targetDir);
-      } finally {
-        fs.rmSync(stage, { recursive: true, force: true });
+      } else {
+        // Online GitHub import via inspected tarball
+        const remoteMeta = await this.inspectRemoteGitHub(repo.ownerRepo);
+        resolvedCommit = commitSha || remoteMeta.latestCommitSha || 'HEAD';
+        detectedLicense = remoteMeta.license;
+        const imported = await this.legacySkills.importFromGitHub({
+          repoUrl: `https://github.com/${repo.ownerRepo}`,
+          name: repo.name,
+          category: 'github-repo',
+          license: detectedLicense,
+          extractNestedSkills: false
+        });
+        stagedSourceDir = path.join(this.config.paths.skills, imported.folderName);
       }
-    } else {
-      // Online GitHub import via inspected tarball
-      const remoteMeta = await this.inspectRemoteGitHub(repo.ownerRepo);
-      resolvedCommit = commitSha || remoteMeta.latestCommitSha || 'HEAD';
-      detectedLicense = remoteMeta.license;
-      const imported = await this.legacySkills.importFromGitHub({
-        repoUrl: `https://github.com/${repo.ownerRepo}`,
-        name: repo.name,
-        category: 'github-repo',
-        license: detectedLicense,
-        extractNestedSkills: false
-      });
-      const srcSkillDir = path.join(this.config.paths.skills, imported.folderName);
-      this._copySafeStripSymlinks(srcSkillDir, targetDir);
+
+      // Now that staging succeeded, snapshot existing directory for instant rollback!
+      if (fs.existsSync(targetDir) && fs.readdirSync(targetDir).length > 0) {
+        const snapName = `${slug}-rollback-${Date.now()}.tar.gz`;
+        const snapAbs = path.join(this.rollbackRoot, snapName);
+        execFileSync('tar', ['-czf', snapAbs, '-C', this.vendorRoot, slug]);
+        backupRelPath = this.storage.toRelPath(snapAbs);
+        fs.rmSync(targetDir, { recursive: true, force: true });
+      }
+      fs.mkdirSync(targetDir, { recursive: true });
+      this._copySafeStripSymlinks(stagedSourceDir, targetDir);
+    } finally {
+      fs.rmSync(stage, { recursive: true, force: true });
     }
 
     // Passive security & dependency scan (NEVER execute scripts)

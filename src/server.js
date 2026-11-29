@@ -195,6 +195,7 @@ function createApp(configOverrides = {}) {
       }
 
       if (pathname === '/api/config' && method === 'GET') {
+        authService.authenticateRequest(req, 'capabilities:read');
         return sendJson(res, 200, {
           maxUploadBytes: runtimeMaxUploadBytes,
           storageQuotaBytes: config.storageQuotaBytes,
@@ -209,6 +210,7 @@ function createApp(configOverrides = {}) {
       }
 
       if (pathname === '/api/config' && method === 'PATCH') {
+        authService.authenticateRequest(req, 'admin');
         const body = await readJsonBody(req);
         if (body.maxUploadBytes !== undefined) {
           const val = Number(body.maxUploadBytes);
@@ -256,6 +258,7 @@ function createApp(configOverrides = {}) {
       }
 
       if (pathname === '/api/overview' && method === 'GET') {
+        authService.authenticateRequest(req, 'capabilities:read');
         const query = parsedUrl.searchParams.get('q') || '';
         const kind = parsedUrl.searchParams.get('kind') || '';
         const summary = storage.scanWorkspace({ query, kindFilter: kind, limitRecent: 14 });
@@ -270,30 +273,35 @@ function createApp(configOverrides = {}) {
       }
 
       if (pathname === '/api/files' && method === 'GET') {
+        authService.authenticateRequest(req, 'media:read');
         const relPath = parsedUrl.searchParams.get('path') || '';
         const listing = storage.listDirectory(relPath);
         return sendJson(res, 200, listing);
       }
 
       if (pathname === '/api/folders' && method === 'POST') {
+        authService.authenticateRequest(req, 'media:write');
         const body = await readJsonBody(req);
         const created = storage.createFolder(body.parentPath || '', body.name || '');
         return sendJson(res, 201, { item: created });
       }
 
       if (pathname === '/api/files/rename' && method === 'POST') {
+        authService.authenticateRequest(req, 'media:write');
         const body = await readJsonBody(req);
         const updated = storage.renameEntry(body.path || '', body.newName || '');
         return sendJson(res, 200, { item: updated });
       }
 
       if (pathname === '/api/files/delete' && method === 'POST') {
+        authService.authenticateRequest(req, 'media:write');
         const body = await readJsonBody(req);
         const result = storage.deleteEntry(body.path || '', { permanent: Boolean(body.permanent) });
         return sendJson(res, 200, result);
       }
 
       if (pathname === '/api/upload' && method === 'POST') {
+        authService.authenticateRequest(req, 'media:write');
         const queryTarget = parsedUrl.searchParams.get('path');
         const { fields, tempFiles, cleanupTemp } = await parseMultipartUpload(req, {
           tempDir: config.paths.temp,
@@ -327,6 +335,7 @@ function createApp(configOverrides = {}) {
       }
 
       if (pathname === '/api/files/content' && method === 'GET') {
+        authService.authenticateRequest(req, 'media:read');
         const relPath = parsedUrl.searchParams.get('path') || '';
         const mode = parsedUrl.searchParams.get('mode') || 'inline'; // inline | download | text
         if (!relPath) {
@@ -372,16 +381,19 @@ function createApp(configOverrides = {}) {
 
       // --- TRASH / RECOVERY ROUTES ---
       if (pathname === '/api/trash' && method === 'GET') {
+        authService.authenticateRequest(req, 'media:read');
         return sendJson(res, 200, { items: storage.listTrash() });
       }
 
       if (pathname === '/api/trash/restore' && method === 'POST') {
+        authService.authenticateRequest(req, 'media:write');
         const body = await readJsonBody(req);
         const restored = storage.restoreTrashItem(body.id);
         return sendJson(res, 200, { item: restored });
       }
 
       if (pathname === '/api/trash/purge' && method === 'POST') {
+        authService.authenticateRequest(req, 'media:write');
         const body = await readJsonBody(req);
         const result = storage.emptyTrashItem(body.id);
         return sendJson(res, 200, result);
@@ -389,22 +401,26 @@ function createApp(configOverrides = {}) {
 
       // --- SKILLS LIBRARY ROUTES ---
       if (pathname === '/api/skills' && method === 'GET') {
+        authService.authenticateRequest(req, 'skills:read');
         return sendJson(res, 200, { skills: skillsService.listSkills() });
       }
 
       if (pathname === '/api/skills/manual' && method === 'POST') {
+        authService.authenticateRequest(req, 'skills:write');
         const body = await readJsonBody(req);
         const skill = skillsService.createManualSkill(body);
         return sendJson(res, 201, { skill });
       }
 
       if (pathname === '/api/skills/github' && method === 'POST') {
+        authService.authenticateRequest(req, 'skills:write');
         const body = await readJsonBody(req);
         const skill = await skillsService.importFromGitHub(body);
         return sendJson(res, 201, { skill });
       }
 
       if (pathname === '/api/skills/upload' && method === 'POST') {
+        authService.authenticateRequest(req, 'skills:write');
         const { fields, tempFiles, cleanupTemp } = await parseMultipartUpload(req, {
           tempDir: config.paths.temp,
           maxBytes: runtimeMaxUploadBytes
@@ -431,10 +447,12 @@ function createApp(configOverrides = {}) {
         const subAction = skillMatch[2];
 
         if (subAction === 'inspect' && method === 'POST') {
+          authService.authenticateRequest(req, 'skills:write');
           const skill = skillsService.reinspectSkill(skillId);
           return sendJson(res, 200, { skill });
         }
         if (subAction === 'extract-nested' && method === 'POST') {
+          authService.authenticateRequest(req, 'skills:write');
           const body = await readJsonBody(req);
           const extracted = skillsService.extractChildSkillsFromRepo(skillId, {
             folderPrefix: body.folderPrefix || ''
@@ -442,14 +460,17 @@ function createApp(configOverrides = {}) {
           return sendJson(res, 201, { count: extracted.length, extracted });
         }
         if (!subAction && method === 'GET') {
+          authService.authenticateRequest(req, 'skills:read');
           return sendJson(res, 200, { skill: skillsService.getSkill(skillId) });
         }
         if (!subAction && method === 'PATCH') {
+          authService.authenticateRequest(req, 'skills:write');
           const body = await readJsonBody(req);
           const skill = skillsService.updateSkill(skillId, body);
           return sendJson(res, 200, { skill });
         }
         if (!subAction && method === 'DELETE') {
+          authService.authenticateRequest(req, 'skills:write');
           const result = skillsService.deleteSkill(skillId);
           return sendJson(res, 200, result);
         }
@@ -457,16 +478,19 @@ function createApp(configOverrides = {}) {
 
       // --- BACKUP & RECOVERY ROUTES ---
       if (pathname === '/api/backups' && method === 'GET') {
+        authService.authenticateRequest(req, 'admin');
         return sendJson(res, 200, { backups: backupService.listBackups() });
       }
 
       if (pathname === '/api/backups' && method === 'POST') {
+        authService.authenticateRequest(req, 'admin');
         const body = await readJsonBody(req);
         const backup = await backupService.createBackup(body.label || '');
         return sendJson(res, 201, { backup });
       }
 
       if (pathname === '/api/backups/restore' && method === 'POST') {
+        authService.authenticateRequest(req, 'admin');
         const body = await readJsonBody(req);
         const result = await backupService.restoreBackup(body.name || '');
         storage.ensureStructure();
@@ -474,6 +498,7 @@ function createApp(configOverrides = {}) {
       }
 
       if (pathname === '/api/backups/download' && method === 'GET') {
+        authService.authenticateRequest(req, 'admin');
         const name = parsedUrl.searchParams.get('name') || '';
         const full = backupService.getBackupFilePath(name);
         return streamFileWithRanges(req, res, full, {
@@ -483,6 +508,7 @@ function createApp(configOverrides = {}) {
       }
 
       if (pathname === '/api/backups/delete' && method === 'POST') {
+        authService.authenticateRequest(req, 'admin');
         const body = await readJsonBody(req);
         const result = backupService.deleteBackup(body.name || '');
         return sendJson(res, 200, result);
@@ -835,17 +861,20 @@ function createApp(configOverrides = {}) {
 
       // --- CREATIVE MEDIA TOOLCHAIN ROUTES (MediaInfo / PySceneDetect / OpenTimelineIO / FFmpeg / GSAP / HyperFrames / Remotion) ---
       if (pathname === '/api/toolchain' && method === 'GET') {
+        authService.authenticateRequest(req, 'capabilities:read');
         const status = await mediaToolsService.getStatus();
         return sendJson(res, 200, status);
       }
 
       if (pathname === '/api/tools/mediainfo' && method === 'POST') {
+        authService.authenticateRequest(req, 'media:read');
         const body = await readJsonBody(req);
         const report = await mediaToolsService.inspectMediaInfo(body.path || '');
         return sendJson(res, 200, report);
       }
 
       if (pathname === '/api/tools/scenes' && method === 'POST') {
+        authService.authenticateRequest(req, 'engines:execute');
         const body = await readJsonBody(req);
         const result = await mediaToolsService.detectVideoScenes(body.path || '', {
           exportOtio: body.exportOtio !== false

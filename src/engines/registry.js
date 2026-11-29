@@ -269,6 +269,7 @@ class CreativeEngineRegistry {
         },
         operations: [
           { op: 'compose_reel', description: 'Compose multi-clip 9:16 / 16:9 / 1:1 edited video with zoom, typography, denoised voiceover, beat bed, -14 LUFS audio, plus .otio & .mlt timelines.' },
+          { op: 'trim_silences', description: 'Detect dead-air silence intervals via FFmpeg silencedetect, trim with breath padding, render jump-cut MP4, and export OpenTimelineIO (.otio).' },
           { op: 'inspect_media', description: 'Inspect container, video, and audio stream metadata via MediaInfo.' },
           { op: 'detect_scenes', description: 'Detect shot cuts via PySceneDetect + OpenCV and export an OpenTimelineIO (.otio) timeline.' },
           { op: 'transcode', description: 'Transcode media between MP4, MOV, WAV, and MP3.' }
@@ -307,7 +308,8 @@ class CreativeEngineRegistry {
           }
         },
         operations: [
-          { op: 'render_kinetic_typography', description: 'Render a procedural 2D kinetic typography & orbital motion animation (MP4) + synchronized audio + editable motion JSON + optional Blender bpy 3D script.' }
+          { op: 'render_kinetic_typography', description: 'Render a procedural 2D kinetic typography & orbital motion animation (MP4) + synchronized audio + editable motion JSON + optional Blender bpy 3D script.' },
+          { op: 'render_gif_badge', description: 'Render a 2x supersampled, 128-colour quantized looping GIF89a micro-animation badge + editable .gif-spec.json.' }
         ]
       },
       {

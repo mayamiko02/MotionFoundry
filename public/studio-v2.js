@@ -404,8 +404,9 @@
           <label class="form-field"><span>Subheadline</span><input id="an-sub" class="input-text" value="Procedural Easing · Synchronised Audio · 30 FPS" /></label>
           <label class="form-field"><span>Duration (Seconds)</span><input id="an-dur" type="number" step="0.5" min="1.5" max="10" class="input-text" value="3.0" /></label>
         </div>
-        <div style="margin-top:14px">
+        <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
           <button id="btn-run-anim" class="btn btn-primary" type="button">Render Animation MP4 + Motion Spec + Blender Script</button>
+          <button id="btn-run-gif-badge" class="btn btn-secondary" type="button">Render Animated GIF Badge (.gif + .gif-spec.json)</button>
         </div>
         <div id="studio-live-output" style="margin-top:16px"></div>
       `;
@@ -419,8 +420,9 @@
           <label class="form-field"><span>Hook / Headline Overlay</span><input id="vd-hook" class="input-text" value="ENGINEERED FOR PRODUCTION" /></label>
           <label class="form-field"><span>Clip Trim Duration (s)</span><input id="vd-dur" type="number" min="1.5" max="15" step="0.5" class="input-text" value="3.0" /></label>
         </div>
-        <div style="margin-top:14px">
+        <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
           <button id="btn-run-video" class="btn btn-primary" type="button">Render Edited MP4 + OTIO + MLT</button>
+          <button id="btn-run-trim-silence" class="btn btn-secondary" type="button">Auto-Trim Silences &amp; Export OTIO</button>
         </div>
         <div id="studio-live-output" style="margin-top:16px"></div>
       `;
@@ -472,9 +474,10 @@
         await refreshPlatformBadgesAndKpis();
         const r = job.result || {};
         let previewMedia = '';
-        if (r.pngPath) {
+        if (r.pngPath || r.gifPath) {
+          const imgRel = r.pngPath || r.gifPath;
           previewMedia = `<img src="/api/files/content?path=${encodeURIComponent(
-            r.pngPath
+            imgRel
           )}&mode=inline&t=${Date.now()}" style="max-height:320px;border:1px solid var(--border-strong);border-radius:6px;margin-bottom:10px" />`;
         } else if (r.videoPath) {
           previewMedia = `<video controls src="/api/files/content?path=${encodeURIComponent(
@@ -534,6 +537,23 @@
       );
     }
 
+    const btnGifBadge = document.getElementById('btn-run-gif-badge');
+    if (btnGifBadge) {
+      btnGifBadge.addEventListener('click', () =>
+        runEngineJob(btnGifBadge, {
+          projectId: document.getElementById('cs-proj').value,
+          engine: 'animation',
+          operation: 'render_gif_badge',
+          input: {
+            projectId: document.getElementById('cs-proj').value,
+            label: document.getElementById('an-headline').value,
+            sublabel: document.getElementById('an-sub').value.slice(0, 24),
+            durationSec: Math.min(6, Math.max(1, Number(document.getElementById('an-dur').value || 1.6)))
+          }
+        })
+      );
+    }
+
     const btnVideo = document.getElementById('btn-run-video');
     if (btnVideo) {
       btnVideo.addEventListener('click', () =>
@@ -556,6 +576,21 @@
                 sub: 'Rendered via MotionFoundry Video Engine'
               }
             ]
+          }
+        })
+      );
+    }
+
+    const btnTrimSilence = document.getElementById('btn-run-trim-silence');
+    if (btnTrimSilence) {
+      btnTrimSilence.addEventListener('click', () =>
+        runEngineJob(btnTrimSilence, {
+          projectId: document.getElementById('cs-proj').value,
+          engine: 'video',
+          operation: 'trim_silences',
+          input: {
+            projectId: document.getElementById('cs-proj').value,
+            path: document.getElementById('vd-clip').value.trim()
           }
         })
       );
@@ -741,7 +776,7 @@
         <tr>
           <td style="font-family:var(--font-mono);color:var(--text-primary)">${esc(s.id)}</td>
           <td>${esc(s.name)}</td>
-          <td><span class="mono-tag operational">${esc(s.engine)}:${esc(s.operation)}</span></td>
+          <td><span class="mono-tag operational">${esc(s.handlerKey || 'declarative')}</span></td>
           <td><span class="mono-tag">${esc(s.license)} · v${esc(s.version)}</span></td>
         </tr>
       `
@@ -851,7 +886,7 @@
           <td><span class="mono-tag">${esc(t.agentType)}</span></td>
           <td style="font-family:var(--font-mono)">${esc(t.tokenPrefix)}...</td>
           <td style="font-size:11.5px">${esc((t.scopes || []).join(', '))}</td>
-          <td>${t.revokedAt ? '<span class="mono-tag">revoked</span>' : '<span class="mono-tag operational">active</span>'}</td>
+          <td>${t.active === false || t.revokedAt ? '<span class="mono-tag">revoked</span>' : '<span class="mono-tag operational">active</span>'}</td>
         </tr>
       `
       )

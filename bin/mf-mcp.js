@@ -14,7 +14,10 @@ const { createPlatformServices } = require('../src/core/bootstrap');
 // Redirect any stray console.log calls to stderr so stdout remains pure JSON-RPC 2.0
 console.log = (...args) => process.stderr.write(args.join(' ') + '\n');
 
-const services = createPlatformServices({ seed: true });
+const services = createPlatformServices({
+  seed: true,
+  storageRoot: process.env.STORAGE_ROOT || undefined
+});
 const scopesEnv = process.env.MF_MCP_SCOPES
   ? process.env.MF_MCP_SCOPES.split(',').map((s) => s.trim()).filter(Boolean)
   : ['admin'];
@@ -32,29 +35,35 @@ const rl = readline.createInterface({
   crlfDelay: Infinity
 });
 
-rl.on('line', async (line) => {
+let chain = Promise.resolve();
+let stdinClosed = false;
+
+rl.on('line', (line) => {
   const trimmed = line.trim();
   if (!trimmed) return;
-  try {
-    const parsed = JSON.parse(trimmed);
-    const response = await services.mcpServer.handleJsonRpc(parsed, authCtx);
-    if (response !== null) {
-      process.stdout.write(JSON.stringify(response) + '\n');
+  chain = chain.then(async () => {
+    try {
+      const parsed = JSON.parse(trimmed);
+      const response = await services.mcpServer.handleJsonRpc(parsed, authCtx);
+      if (response !== null) {
+        process.stdout.write(JSON.stringify(response) + '\n');
+      }
+    } catch (err) {
+      process.stdout.write(
+        JSON.stringify({
+          jsonrpc: '2.0',
+          id: null,
+          error: { code: -32700, message: `JSON parse error: ${err.message}` }
+        }) + '\n'
+      );
     }
-  } catch (err) {
-    process.stdout.write(
-      JSON.stringify({
-        jsonrpc: '2.0',
-        id: null,
-        error: { code: -32700, message: `JSON parse error: ${err.message}` }
-      }) + '\n'
-    );
-  }
+  });
 });
 
 rl.on('close', () => {
-  setTimeout(() => {
+  stdinClosed = true;
+  chain.finally(() => {
     services.shutdown();
     process.exit(0);
-  }, 80);
+  });
 });

@@ -1087,8 +1087,28 @@
   // --- SKILLS LIBRARY ---
   async function loadSkills() {
     try {
-      const res = await api('/api/skills');
-      state.skills = res.skills || [];
+      const [localRes, libRes] = await Promise.all([api('/api/skills'), api('/api/skills/library?limit=1000')]);
+      const localSkills = localRes.skills || [];
+      const localByFolder = new Set(localSkills.map((s) => s.folderName));
+      const migratedExtra = (libRes.entries || [])
+        .filter((e) => !localByFolder.has(e.folderName))
+        .map((e) => ({
+          id: e.stableId,
+          stableId: e.stableId,
+          isMigratedCatalogEntry: true,
+          name: e.name,
+          folderName: e.folderName,
+          folderPath: e.libraryRelPath,
+          category: e.category,
+          description: e.description,
+          githubRepo: e.githubRepo || e.upstreamOriginRepo || 'Migrated Library',
+          sourceUrl: e.sourceUrl,
+          installedAt: e.installedAt || '2026-11-29T00:00:00Z',
+          license: e.verifiedLicense,
+          dependencies: e.dependencies || [],
+          installationStatus: e.migrationDisposition === 'included_in_github' ? 'ready' : 'inspected'
+        }));
+      state.skills = [...localSkills, ...migratedExtra];
       document.getElementById('skills-count-badge').textContent = String(state.skills.length);
       populateSkillsRepoFilter();
       renderSkillsGrid();
@@ -1188,8 +1208,12 @@
 
             <div class="skill-card-footer">
               <button class="btn btn-secondary btn-sm" data-skill-inspect="${escapeHtml(s.id)}" type="button">Inspect &amp; Details</button>
-              <button class="btn btn-secondary btn-sm" data-skill-folder="${escapeHtml(s.folderPath)}" type="button">Open Folder</button>
-              <button class="btn btn-secondary btn-sm" data-skill-delete="${escapeHtml(s.id)}" type="button">Remove</button>
+              ${
+                s.isMigratedCatalogEntry
+                  ? ''
+                  : `<button class="btn btn-secondary btn-sm" data-skill-folder="${escapeHtml(s.folderPath)}" type="button">Open Folder</button>
+                     <button class="btn btn-secondary btn-sm" data-skill-delete="${escapeHtml(s.id)}" type="button">Remove</button>`
+              }
             </div>
           </article>
         `;
@@ -1427,6 +1451,52 @@
 
   async function openSkillDetailsModal(skillId) {
     try {
+      if (String(skillId).startsWith('mf-ref-')) {
+        const { entry, analysis, markdownContent, files } = await api(`/api/skills/library/${encodeURIComponent(skillId)}`);
+        openModal(
+          `Migrated Library Skill: ${entry.name} (${entry.stableId})`,
+          `
+            <div style="display:flex;flex-direction:column;gap:14px">
+              <div class="meta-list" style="border-top:none;padding-top:0">
+                <div class="meta-key">Stable ID</div>
+                <div class="meta-val"><code>${escapeHtml(entry.stableId)}</code></div>
+                <div class="meta-key">Repository Path</div>
+                <div class="meta-val"><code>${escapeHtml(entry.libraryRelPath)}</code></div>
+                <div class="meta-key">Upstream Origin</div>
+                <div class="meta-val">${escapeHtml(entry.upstreamOriginRepo || entry.githubRepo || 'Local')}</div>
+                <div class="meta-key">Verified Licence</div>
+                <div class="meta-val"><strong>${escapeHtml(entry.verifiedLicense)}</strong> (${escapeHtml(entry.migrationDisposition)})</div>
+                <div class="meta-key">Native Mapping</div>
+                <div class="meta-val">${escapeHtml(entry.mappedNativeSkillId || entry.nativeCandidacy || 'None')}</div>
+                <div class="meta-key">Tracked Files</div>
+                <div class="meta-val">${escapeHtml((files || []).join(', '))}</div>
+              </div>
+              <div>
+                <div style="font-size:12px;font-weight:600;color:var(--text-secondary);margin-bottom:6px">
+                  Reverse-Engineering Analysis (MIGRATION_ANALYSIS.json)
+                </div>
+                <div class="preview-box"><pre class="code-preview">${escapeHtml(JSON.stringify(analysis, null, 2))}</pre></div>
+              </div>
+              <div>
+                <div style="font-size:12px;font-weight:600;color:var(--text-secondary);margin-bottom:6px">
+                  Skill Content / Reference Stub
+                </div>
+                <div class="preview-box"><pre class="code-preview">${escapeHtml((markdownContent || '').slice(0, 6000))}</pre></div>
+              </div>
+              <div class="modal-actions">
+                <button type="button" class="btn btn-primary" data-close-modal>Done</button>
+              </div>
+            </div>
+          `,
+          {
+            wide: true,
+            onMount(root, close) {
+              root.querySelector('[data-close-modal]').addEventListener('click', close);
+            }
+          }
+        );
+        return;
+      }
       const { skill } = await api(`/api/skills/${encodeURIComponent(skillId)}`);
       openModal(
         `Skill Registry: ${skill.name}`,

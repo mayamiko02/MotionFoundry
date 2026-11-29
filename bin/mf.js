@@ -80,6 +80,12 @@ async function main() {
     } else if (sub === 'inspect') {
       const id = flags.id || positional[2];
       console.log(JSON.stringify(await apiCall('GET', `/api/projects/${encodeURIComponent(id)}`), null, 2));
+    } else if (sub === 'bind-asset') {
+      const id = flags.id || positional[2];
+      const payload = flags.content
+        ? { role: flags.role || 'storyboard', fileName: flags.fileName || 'note.md', content: flags.content }
+        : { relPath: flags.path || positional[3], role: flags.role || 'source_media', copyIntoProject: flags.copy === 'true' };
+      console.log(JSON.stringify(await apiCall('POST', `/api/projects/${encodeURIComponent(id)}/assets`, payload), null, 2));
     } else if (sub === 'export') {
       const id = flags.id || positional[2];
       console.log(JSON.stringify(await apiCall('POST', `/api/projects/${encodeURIComponent(id)}/export`, {}), null, 2));
@@ -105,6 +111,9 @@ async function main() {
     } else if (sub === 'audit') {
       const q = flags.q ? `?q=${encodeURIComponent(flags.q)}` : '';
       console.log(JSON.stringify(await apiCall('GET', `/api/skills/audit${q}`), null, 2));
+    } else if (sub === 'inspect') {
+      const id = flags.id || positional[2];
+      console.log(JSON.stringify(await apiCall('GET', `/api/skills/native/${encodeURIComponent(id)}`), null, 2));
     } else if (sub === 'run') {
       const id = flags.id || positional[2];
       const input = flags.input ? JSON.parse(flags.input) : {};
@@ -128,6 +137,21 @@ async function main() {
     } else if (sub === 'status') {
       const id = flags.id || positional[2];
       console.log(JSON.stringify(await apiCall('GET', `/api/jobs/${encodeURIComponent(id)}`), null, 2));
+    } else if (sub === 'run') {
+      const input = flags.input ? JSON.parse(flags.input) : {};
+      console.log(
+        JSON.stringify(
+          await apiCall('POST', '/api/jobs', {
+            projectId: flags.project || input.projectId || null,
+            engine: flags.engine || positional[2],
+            operation: flags.op || positional[3],
+            input,
+            wait: flags.wait !== 'false'
+          }),
+          null,
+          2
+        )
+      );
     }
     return;
   }

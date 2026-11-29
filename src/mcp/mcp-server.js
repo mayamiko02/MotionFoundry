@@ -314,6 +314,61 @@ class McpServer {
         }
       },
       {
+        name: 'execute_native_skill',
+        scope: 'engines:execute',
+        description:
+          'Execute any verified MotionFoundry native skill (`mf-*`) by ID with JSON-Schema validation on the asynchronous Job Queue.',
+        inputSchema: {
+          type: 'object',
+          required: ['skillId', 'input'],
+          properties: {
+            skillId: { type: 'string', description: 'Native skill ID (e.g. mf-silence-jumpcut-trimmer, mf-animated-gif-badge).' },
+            input: { type: 'object', description: 'Input parameters matching the skill inputSchema.' },
+            waitForCompletion: { type: 'boolean', default: true }
+          }
+        },
+        handler: async (args, ctx) => {
+          const job = this.skills.executeNativeSkill(args.skillId, args.input || {}, ctx.actor);
+          return args.waitForCompletion !== false ? this.jobs.waitForJob(job.id, 300000) : job;
+        }
+      },
+      {
+        name: 'bind_project_asset',
+        scope: 'projects:write',
+        description:
+          'Bind an existing workspace file or write a new editable Markdown/JSON/SVG artifact directly into a MotionFoundry project.',
+        inputSchema: {
+          type: 'object',
+          required: ['projectId'],
+          properties: {
+            projectId: { type: 'string' },
+            relPath: { type: 'string', description: 'Existing workspace-relative path (when registering an existing file).' },
+            fileName: { type: 'string', description: 'Target filename inside the project role folder (when writing content).' },
+            content: { type: 'string', description: 'UTF-8 content to write when creating a new project file.' },
+            role: {
+              type: 'string',
+              enum: ['source_media', 'design', 'storyboard', 'script', 'timeline', 'render'],
+              default: 'source_media'
+            },
+            copyIntoProject: { type: 'boolean', default: false }
+          }
+        },
+        handler: async (args) => {
+          if (args.content !== undefined) {
+            return this.projects.writeProjectFile(args.projectId, {
+              role: args.role || 'storyboard',
+              fileName: args.fileName || 'artifact.md',
+              content: args.content
+            });
+          }
+          return this.projects.registerExistingFile(args.projectId, {
+            relPath: args.relPath,
+            role: args.role || 'source_media',
+            copyIntoProject: Boolean(args.copyIntoProject)
+          });
+        }
+      },
+      {
         name: 'execute_workflow',
         scope: 'engines:execute',
         description: 'Execute a multi-step composable production workflow.',
