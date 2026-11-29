@@ -20,7 +20,7 @@ from PIL import Image, ImageDraw, ImageFont
 import imageio_ffmpeg
 import opentimelineio as otio
 
-REPO_ROOT = "/home/user/MotionFoundry"
+REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 UPLOAD_DIR = os.path.join(REPO_ROOT, "storage", "videos", "uploads")
 OUT_VIDEO_DIR = os.path.join(REPO_ROOT, "storage", "videos", "generated", "reels-rank-industries")
 OUT_OTIO_DIR = os.path.join(REPO_ROOT, "storage", "projects", "otio-timelines")

@@ -39,29 +39,43 @@ def emit_progress(pct, msg):
     sys.stderr.flush()
 
 
-def find_font(preferred_name="sans-bold"):
+def load_font(preferred_name="sans-bold", size=24):
     candidates = {
         "display": [
             os.path.join(REPO_ROOT, "storage/skills/opencode--canvas-design/canvas-fonts/BigShoulders-Bold.ttf"),
             "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+            "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+            "C:/Windows/Fonts/arialbd.ttf",
         ],
         "sans-bold": [
             os.path.join(REPO_ROOT, "storage/skills/opencode--canvas-design/canvas-fonts/BricolageGrotesque-Bold.ttf"),
             "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+            "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+            "C:/Windows/Fonts/arialbd.ttf",
         ],
         "sans-reg": [
             os.path.join(REPO_ROOT, "storage/skills/opencode--canvas-design/canvas-fonts/BricolageGrotesque-Regular.ttf"),
             "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+            "/System/Library/Fonts/Supplemental/Arial.ttf",
+            "C:/Windows/Fonts/arial.ttf",
         ],
         "mono": [
             "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf",
             "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+            "/System/Library/Fonts/Menlo.ttc",
+            "C:/Windows/Fonts/consola.ttf",
         ],
     }
     for p in candidates.get(preferred_name, candidates["sans-bold"]):
         if os.path.exists(p):
-            return p
-    return "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+            try:
+                return ImageFont.truetype(p, size)
+            except Exception:
+                pass
+    try:
+        return ImageFont.load_default(size=size)
+    except TypeError:
+        return ImageFont.load_default()
 
 
 def hex_to_rgb(hex_str, default=(236, 38, 138)):
@@ -220,9 +234,9 @@ def cmd_video_compose_reel(spec):
             else:
                 clip_windows.append((cur + xfade_frames // 2, total_frames, clips[idx]))
 
-        f_disp = ImageFont.truetype(find_font("display"), max(32, int(H * 0.042)))
-        f_bold = ImageFont.truetype(find_font("sans-bold"), max(16, int(H * 0.018)))
-        f_sub = ImageFont.truetype(find_font("sans-reg"), max(14, int(H * 0.014)))
+        f_disp = load_font("display", max(32, int(H * 0.042)))
+        f_bold = load_font("sans-bold", max(16, int(H * 0.018)))
+        f_sub = load_font("sans-reg", max(14, int(H * 0.014)))
 
         emit_progress(35, "Streaming frames & compositing typography overlays...")
         proc = subprocess.Popen([
@@ -472,10 +486,10 @@ def cmd_design_render_raster(spec):
         draw.rectangle([pad + 36, pad + 36, pad + 52, pad + 132], fill=acc)
         draw.ellipse([W - pad - 128, pad + 36, W - pad - 36, pad + 128], outline=acc, width=4)
 
-    f_badge = ImageFont.truetype(find_font("mono"), max(16, int(W * 0.022)))
-    f_disp = ImageFont.truetype(find_font("display"), max(48, int(W * 0.095)))
-    f_sub = ImageFont.truetype(find_font("sans-reg"), max(20, int(W * 0.032)))
-    f_brand = ImageFont.truetype(find_font("sans-bold"), max(18, int(W * 0.025)))
+    f_badge = load_font("mono", max(16, int(W * 0.022)))
+    f_disp = load_font("display", max(48, int(W * 0.095)))
+    f_sub = load_font("sans-reg", max(20, int(W * 0.032)))
+    f_brand = load_font("sans-bold", max(18, int(W * 0.025)))
 
     draw.text((pad + 72, pad + 44), badge_text.upper(), font=f_badge, fill=acc)
     draw.text((pad + 72, pad + 82), brand_name.upper(), font=f_brand, fill=fg)
@@ -541,9 +555,9 @@ def cmd_animation_render_2d(spec):
     subheadline = str(spec.get("subheadline", "Procedural 2D Engine · MotionFoundry"))
     brand_name = str(spec.get("brandName", "MOTIONFOUNDRY"))
 
-    f_disp = ImageFont.truetype(find_font("display"), max(48, int(min(W, H) * 0.11)))
-    f_sub = ImageFont.truetype(find_font("sans-reg"), max(20, int(min(W, H) * 0.032)))
-    f_mono = ImageFont.truetype(find_font("mono"), max(16, int(min(W, H) * 0.022)))
+    f_disp = load_font("display", max(48, int(min(W, H) * 0.11)))
+    f_sub = load_font("sans-reg", max(20, int(min(W, H) * 0.032)))
+    f_mono = load_font("mono", max(16, int(min(W, H) * 0.022)))
 
     # Synthesize crisp synchronized sound design (whoosh + tonal hit)
     sr = 48000
