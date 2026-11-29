@@ -1,0 +1,3 @@
+# MotionFoundry persistent storage directory.
+# User media, renders, projects, imported skills, trash, temp, and backups are stored here at runtime
+# and excluded from Git commits via .gitignore.

@@ -1,0 +1,55 @@
+# Node & dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# MotionFoundry persistent storage (media, renders, imported skills, trash, backups, temp)
+storage/*
+storage/.*
+!storage/.gitkeep
+
+# Alternative / custom storage directories
+media/
+renders/
+exports/
+backups/
+*.tar.gz
+*.zip
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.wav
+*.mp3
+*.flac
+*.aac
+*.ogg
+*.psd
+*.ai
+*.aep
+*.blend
+
+# Environment, private configuration & credentials
+.env
+.env.*
+!.env.example
+config.local.json
+*.pem
+*.key
+credentials.json
+secrets/
+
+# Temporary, cache & OS files
+tmp/
+temp/
+.cache/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Python virtual environment
+.venv/
