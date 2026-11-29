@@ -326,7 +326,7 @@ class ProjectService {
 
   writeProjectFile(
     projectIdOrSlug,
-    { role = 'script', filename, content, editableType = 'native_editable', metadata = {} }
+    { role = 'script', filename, fileName, content, editableType = 'native_editable', metadata = {} }
   ) {
     if (!VALID_ROLES.has(role)) {
       throw new StorageError(`Invalid asset role "${role}".`, 400, 'INVALID_ASSET_ROLE');
@@ -335,7 +335,7 @@ class ProjectService {
     const sub = ROLE_SUBDIRS[role] || 'assets';
     const destDir = path.join(this.config.paths.storageRoot, proj.rootRelPath, sub);
     fs.mkdirSync(destDir, { recursive: true });
-    const safeName = path.basename(String(filename || 'artifact.txt')).replace(/[^A-Za-z0-9._-]/g, '-');
+    const safeName = path.basename(String(filename || fileName || 'artifact.txt')).replace(/[^A-Za-z0-9._-]/g, '-');
     const fullPath = path.join(destDir, safeName);
     if (Buffer.isBuffer(content)) {
       fs.writeFileSync(fullPath, content);

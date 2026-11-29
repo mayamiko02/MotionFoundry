@@ -60,11 +60,64 @@ function buildOpenApiSpec(baseUrl = 'http://127.0.0.1:3000') {
       '/api/skills/native': {
         get: { summary: 'List schema-validated original MotionFoundry executable skills' }
       },
+      '/api/skills/native/{id}': {
+        get: { summary: 'Inspect a verified MotionFoundry native skill manifest, schema & test cases' }
+      },
+      '/api/skills/native/{id}/toggle': {
+        post: { summary: 'Enable or disable a MotionFoundry native skill' }
+      },
       '/api/skills/native/{id}/execute': {
         post: { summary: 'Execute a verified MotionFoundry native skill' }
       },
+      '/api/skills/library': {
+        get: { summary: 'Search & filter the central 952-entry migrated skills library (query, category, disposition, licence, candidacy)' }
+      },
+      '/api/skills/library/{id}': {
+        get: { summary: 'Inspect a migrated skill entry by stableId (mf-ref-XXXX), id, or folderName including reverse-engineering analysis' }
+      },
       '/api/skills/audit': {
         get: { summary: 'Audit & classify all 952+ imported reference skills (licences, overlaps, risks, dispositions)' }
+      },
+      '/api/skills': {
+        get: { summary: 'List workspace-imported custom or downloaded skills in storage/skills' }
+      },
+      '/api/skills/manual': {
+        post: { summary: 'Create a workspace custom instructional skill' }
+      },
+      '/api/skills/github': {
+        post: { summary: 'Import & passively inspect a GitHub repository into storage/skills' }
+      },
+      '/api/skills/upload': {
+        post: { summary: 'Import & passively inspect a .zip or .tar.gz skill archive' }
+      },
+      '/api/config': {
+        get: { summary: 'Inspect runtime upload limit, storage quota, and browsable roots' },
+        patch: { summary: 'Update runtime upload limit or storage quota (requires admin scope)' }
+      },
+      '/api/overview': {
+        get: { summary: 'Workspace storage telemetry, disk capacity, and recent assets summary' }
+      },
+      '/api/files': {
+        get: { summary: 'List files and directories under a safe workspace-relative path' }
+      },
+      '/api/files/content': {
+        get: { summary: 'Stream, download, or text-preview a workspace file with HTTP Byte-Range support' }
+      },
+      '/api/upload': {
+        post: { summary: 'Upload media or document files via multipart/form-data' }
+      },
+      '/api/backups': {
+        get: { summary: 'List workspace .tar.gz backups (requires admin scope)' },
+        post: { summary: 'Create a full workspace .tar.gz snapshot (requires admin scope)' }
+      },
+      '/api/backups/restore': {
+        post: { summary: 'Restore workspace from a .tar.gz snapshot (requires admin scope)' }
+      },
+      '/api/tools/mediainfo': {
+        post: { summary: 'Inspect container, video, and audio stream metadata via MediaInfo' }
+      },
+      '/api/tools/scenes': {
+        post: { summary: 'Detect shot boundaries via PySceneDetect + OpenCV and export .otio' }
       },
       '/api/repos': {
         get: { summary: 'List managed repositories with provenance & rollback status' },
