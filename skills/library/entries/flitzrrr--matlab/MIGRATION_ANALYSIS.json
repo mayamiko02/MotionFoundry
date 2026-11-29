@@ -1,0 +1,70 @@
+{
+  "stableId": "mf-ref-0734",
+  "originalRegistryId": "skill-1795954540373-92764a",
+  "name": "matlab",
+  "folderName": "flitzrrr--matlab",
+  "category": "production-instructions",
+  "purpose": "Builds, reviews, migrates, and plans MATLAB or GNU Octave numerical workflows. Use for arrays, tabular/time data, tests, projects, graphics, MAT files, and explicit Python interoperability.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "K-Dense-AI/claude-scientific-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/scientific-skills/skills/matlab",
+  "author": "K-Dense AI",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree",
+    "CLI/script arguments for 8 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "MATLAB and GNU Octave",
+    "Review scope",
+    "Product and license gate",
+    "Nonnegotiable safety boundary",
+    "Default workflow",
+    "Language and data checklist",
+    "Scripts, functions, and live scripts",
+    "Arrays, indexing, and numerics",
+    "Tables, timetables, and missing values",
+    "Graphics and export"
+  ],
+  "helperScriptsCount": 8,
+  "helperScripts": [
+    "scripts/_common.py",
+    "scripts/generate_function_scaffold.py",
+    "scripts/inventory_mat_file.py",
+    "scripts/plan_batch_command.py",
+    "scripts/plan_python_compatibility.py",
+    "scripts/reproducibility_report.py",
+    "scripts/scan_m_code.py",
+    "scripts/validate_project_manifest.py"
+  ],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 8 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

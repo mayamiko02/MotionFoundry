@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0426",
+  "originalRegistryId": "skill-1795954540090-804d97",
+  "name": "using-agent-skills",
+  "folderName": "flitzrrr--using-agent-skills",
+  "category": "agent-skill",
+  "purpose": "Discovers and invokes agent skills. Use when starting a session, or when you need to decide which skill or workflow applies to the piece of work at hand. This is the meta-skill that governs how all other skills are discovered and invoked.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "addyosmani/agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/addyosmani-agent-skills/skills/using-agent-skills",
+  "author": "Addy Osmani",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Using Agent Skills",
+    "Overview",
+    "Skill Discovery",
+    "Core Operating Behaviors",
+    "1. Surface Assumptions",
+    "2. Manage Confusion Actively",
+    "3. Push Back When Warranted",
+    "4. Enforce Simplicity",
+    "5. Maintain Scope Discipline",
+    "6. Verify, Don't Assume"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

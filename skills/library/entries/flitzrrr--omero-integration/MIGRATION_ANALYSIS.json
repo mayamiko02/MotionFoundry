@@ -1,0 +1,65 @@
+{
+  "stableId": "mf-ref-0747",
+  "originalRegistryId": "skill-1795954540383-c1b735",
+  "name": "omero-integration",
+  "folderName": "flitzrrr--omero-integration",
+  "category": "agent-skill",
+  "purpose": "Inspects and automates microscopy data workflows against OMERO.server with omero-py, BlitzGateway, OMERO CLI, tables, annotations, ROIs, rendering, and documented OMERO.web APIs. Use this skill for scoped OMERO inventory, metadata export, import/export plannin",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "K-Dense-AI/claude-scientific-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/scientific-skills/skills/omero-integration",
+  "author": "K-Dense AI",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 5 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "OMERO Integration",
+    "Verified Baseline",
+    "Operating Contract",
+    "Choose the Interface",
+    "Install a Reproducible Client",
+    "Download the matching 3.6.5 wheel from the official OMERO-linked matrix.",
+    "Credentials and Connection",
+    "Supply OMERO_PASSWORD through the environment/secret manager, or use",
+    "OMERO_SESSION_KEY as an alternative. Do not echo either value.",
+    "Bundled Safe Helpers"
+  ],
+  "helperScriptsCount": 5,
+  "helperScripts": [
+    "scripts/export_image_metadata.py",
+    "scripts/inventory.py",
+    "scripts/omero_common.py",
+    "scripts/plan_transfer.py",
+    "scripts/validate_config.py"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 5 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

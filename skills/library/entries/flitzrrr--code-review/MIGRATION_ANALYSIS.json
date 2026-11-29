@@ -1,0 +1,63 @@
+{
+  "stableId": "mf-ref-0300",
+  "originalRegistryId": "skill-1795954540014-4ebea5",
+  "name": "code-review",
+  "folderName": "flitzrrr--code-review",
+  "category": "production-instructions",
+  "purpose": "Smart code review skill that helps review code quality, identify potential issues, and provide improvement suggestions.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "JackyST0/awesome-agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/JackyST0-awesome-agent-skills/examples/code-review",
+  "author": "JackyST0",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "CC0-1.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Code Review",
+    "When to Use",
+    "Instructions",
+    "\u5ba1\u67e5\u6b65\u9aa4 / Review Steps",
+    "\u8f93\u51fa\u683c\u5f0f / Output Format",
+    "\u4ee3\u7801\u5ba1\u67e5\u62a5\u544a / Code Review Report",
+    "\u6982\u8ff0 / Summary",
+    "\u53d1\u73b0\u7684\u95ee\u9898 / Issues Found",
+    "\u6539\u8fdb\u5efa\u8bae / Suggestions",
+    "\u8bc4\u5206 / Score"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": {
+    "baseSlug": "code-review",
+    "isDuplicateSlug": true,
+    "canonicalFolderName": "flitzrrr--code-review",
+    "role": "canonical_primary",
+    "peerFolderNames": [
+      "translator--code-review"
+    ]
+  }
+}

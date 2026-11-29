@@ -1,0 +1,61 @@
+{
+  "stableId": "mf-ref-0860",
+  "originalRegistryId": "skill-1795954540485-0bb437",
+  "name": "burpsuite-project-parser",
+  "folderName": "flitzrrr--burpsuite-project-parser",
+  "category": "production-instructions",
+  "purpose": "Searches and explores Burp Suite project files (.burp) from the command line. Use when searching response headers or bodies with regex patterns, extracting security audit findings, dumping proxy history or site map data, or analyzing HTTP traffic captured in a",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "trailofbits/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/trailofbits-skills/plugins/burpsuite-project-parser/skills/burpsuite-project-parser",
+  "author": "Trail of Bits",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "CC-BY-SA-4.0",
+  "licenseClass": "sharealike-content",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "CC BY-SA 4.0 permits verbatim redistribution of unmodified skill documentation in its isolated directory with upstream attribution preserved.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree",
+    "CLI/script arguments for 1 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Burp Project Parser",
+    "When to Use",
+    "Prerequisites",
+    "Quick Reference",
+    "Resolving Exit 3: the control query",
+    "Sub-Component Filters (USE THESE)",
+    "Available Filters",
+    "Default Approach",
+    "GOOD - headers only, safe to retrieve",
+    "BAD - full records include bodies, can be gigabytes"
+  ],
+  "helperScriptsCount": 1,
+  "helperScripts": [
+    "scripts/burp-search.sh"
+  ],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 1 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

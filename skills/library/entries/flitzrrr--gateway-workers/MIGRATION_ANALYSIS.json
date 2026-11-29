@@ -1,0 +1,54 @@
+{
+  "stableId": "mf-ref-0469",
+  "originalRegistryId": "skill-1795954540155-2b2411",
+  "name": "gateway-workers",
+  "folderName": "flitzrrr--gateway-workers",
+  "category": "production-instructions",
+  "purpose": "Build, debug, or review Cloudflare Workers invoked by the Forward action in Gateway HTTP policies, including the GatewayMiddleware entrypoint, Gateway types, context, and continuation.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "cloudflare/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/cloudflare-skills/skills/gateway-workers",
+  "author": "Cloudflare",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Gateway Workers",
+    "Workflow",
+    "Context",
+    "Gateway behavior",
+    "Validation",
+    "Related skills",
+    "Skill feedback"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

@@ -1,0 +1,253 @@
+{
+  "scannedEntries": 952,
+  "scannedScriptFiles": 914,
+  "scriptsExecutedDuringMigration": 0,
+  "executablePermissionsStrippedOnCopiedScripts": true,
+  "maliciousPayloadsDetected": 0,
+  "credentialHarvestersDetected": 0,
+  "countsBySeverity": {
+    "informational": 23,
+    "advisory": 3
+  },
+  "countsByRule": {
+    "outbound_http_client": 23,
+    "subprocess_shell_true": 2,
+    "destructive_home_rm": 1
+  },
+  "findings": [
+    {
+      "stableId": "mf-ref-0006",
+      "folderName": "openai-whisper-speech-recognition-word-level-transcription",
+      "scriptPath": "whisper/__init__.py",
+      "rule": "outbound_http_client",
+      "severity": "informational",
+      "matchedSnippet": "urllib.request",
+      "migrationDisposition": "included_in_github"
+    },
+    {
+      "stableId": "mf-ref-0032",
+      "folderName": "herk--motion-showreel",
+      "scriptPath": "scripts/kie.mjs",
+      "rule": "outbound_http_client",
+      "severity": "informational",
+      "matchedSnippet": "fetch('https://",
+      "migrationDisposition": "included_in_github"
+    },
+    {
+      "stableId": "mf-ref-0032",
+      "folderName": "herk--motion-showreel",
+      "scriptPath": "scripts/sfx.mjs",
+      "rule": "outbound_http_client",
+      "severity": "informational",
+      "matchedSnippet": "fetch('https://",
+      "migrationDisposition": "included_in_github"
+    },
+    {
+      "stableId": "mf-ref-0083",
+      "folderName": "opencode--webapp-testing",
+      "scriptPath": "scripts/with_server.py",
+      "rule": "subprocess_shell_true",
+      "severity": "advisory",
+      "matchedSnippet": "subprocess.Popen(                 server['cmd'],                 shell=True",
+      "migrationDisposition": "included_in_github"
+    },
+    {
+      "stableId": "mf-ref-0087",
+      "folderName": "translator--ai-multimodal",
+      "scriptPath": "scripts/minimax_api_client.py",
+      "rule": "outbound_http_client",
+      "severity": "informational",
+      "matchedSnippet": "requests.post",
+      "migrationDisposition": "included_in_github"
+    },
+    {
+      "stableId": "mf-ref-0445",
+      "folderName": "flitzrrr--webapp-testing",
+      "scriptPath": "scripts/with_server.py",
+      "rule": "subprocess_shell_true",
+      "severity": "advisory",
+      "matchedSnippet": "subprocess.Popen(                 server['cmd'],                 shell=True",
+      "migrationDisposition": "included_in_github"
+    },
+    {
+      "stableId": "mf-ref-0544",
+      "folderName": "flitzrrr--upload-to-stitch",
+      "scriptPath": "scripts/upload_to_stitch.py",
+      "rule": "outbound_http_client",
+      "severity": "informational",
+      "matchedSnippet": "urllib.request",
+      "migrationDisposition": "included_in_github"
+    },
+    {
+      "stableId": "mf-ref-0669",
+      "folderName": "flitzrrr--bids",
+      "scriptPath": "scripts/update_schema.py",
+      "rule": "outbound_http_client",
+      "severity": "informational",
+      "matchedSnippet": "urllib.request",
+      "migrationDisposition": "included_in_github"
+    },
+    {
+      "stableId": "mf-ref-0689",
+      "folderName": "flitzrrr--depmap",
+      "scriptPath": "scripts/depmap_data.py",
+      "rule": "outbound_http_client",
+      "severity": "informational",
+      "matchedSnippet": "urllib.request",
+      "migrationDisposition": "included_in_github"
+    },
+    {
+      "stableId": "mf-ref-0703",
+      "folderName": "flitzrrr--generate-image",
+      "scriptPath": "scripts/generate_image.py",
+      "rule": "outbound_http_client",
+      "severity": "informational",
+      "matchedSnippet": "urllib.request",
+      "migrationDisposition": "included_in_github"
+    },
+    {
+      "stableId": "mf-ref-0712",
+      "folderName": "flitzrrr--glycoengineering",
+      "scriptPath": "scripts/glytoucan_lookup.py",
+      "rule": "outbound_http_client",
+      "severity": "informational",
+      "matchedSnippet": "requests.get",
+      "migrationDisposition": "included_in_github"
+    },
+    {
+      "stableId": "mf-ref-0715",
+      "folderName": "flitzrrr--hugging-science",
+      "scriptPath": "scripts/fetch_catalog.py",
+      "rule": "outbound_http_client",
+      "severity": "informational",
+      "matchedSnippet": "urllib.request",
+      "migrationDisposition": "included_in_github"
+    },
+    {
+      "stableId": "mf-ref-0718",
+      "folderName": "flitzrrr--imaging-data-commons",
+      "scriptPath": "scripts/check_version.py",
+      "rule": "outbound_http_client",
+      "severity": "informational",
+      "matchedSnippet": "urllib.request",
+      "migrationDisposition": "included_in_github"
+    },
+    {
+      "stableId": "mf-ref-0719",
+      "folderName": "flitzrrr--infographics",
+      "scriptPath": "scripts/generate_infographic_ai.py",
+      "rule": "outbound_http_client",
+      "severity": "informational",
+      "matchedSnippet": "requests.post",
+      "migrationDisposition": "included_in_github"
+    },
+    {
+      "stableId": "mf-ref-0725",
+      "folderName": "flitzrrr--latex-posters",
+      "scriptPath": "scripts/generate_schematic_ai.py",
+      "rule": "outbound_http_client",
+      "severity": "informational",
+      "matchedSnippet": "requests.post",
+      "migrationDisposition": "included_in_github"
+    },
+    {
+      "stableId": "mf-ref-0727",
+      "folderName": "flitzrrr--literature-review",
+      "scriptPath": "scripts/generate_schematic_ai.py",
+      "rule": "outbound_http_client",
+      "severity": "informational",
+      "matchedSnippet": "requests.post",
+      "migrationDisposition": "included_in_github"
+    },
+    {
+      "stableId": "mf-ref-0740",
+      "folderName": "flitzrrr--ncats-arax",
+      "scriptPath": "scripts/arax_client.py",
+      "rule": "outbound_http_client",
+      "severity": "informational",
+      "matchedSnippet": "urllib.request",
+      "migrationDisposition": "included_in_github"
+    },
+    {
+      "stableId": "mf-ref-0749",
+      "folderName": "flitzrrr--ontology-term-resolution",
+      "scriptPath": "scripts/id_client.py",
+      "rule": "outbound_http_client",
+      "severity": "informational",
+      "matchedSnippet": "urllib.request",
+      "migrationDisposition": "included_in_github"
+    },
+    {
+      "stableId": "mf-ref-0749",
+      "folderName": "flitzrrr--ontology-term-resolution",
+      "scriptPath": "scripts/ols_client.py",
+      "rule": "outbound_http_client",
+      "severity": "informational",
+      "matchedSnippet": "urllib.request",
+      "migrationDisposition": "included_in_github"
+    },
+    {
+      "stableId": "mf-ref-0749",
+      "folderName": "flitzrrr--ontology-term-resolution",
+      "scriptPath": "scripts/zooma_client.py",
+      "rule": "outbound_http_client",
+      "severity": "informational",
+      "matchedSnippet": "urllib.request",
+      "migrationDisposition": "included_in_github"
+    },
+    {
+      "stableId": "mf-ref-0760",
+      "folderName": "flitzrrr--pathogen-variant-surveillance",
+      "scriptPath": "scripts/lapis_client.py",
+      "rule": "outbound_http_client",
+      "severity": "informational",
+      "matchedSnippet": "urllib.request",
+      "migrationDisposition": "included_in_github"
+    },
+    {
+      "stableId": "mf-ref-0772",
+      "folderName": "flitzrrr--protocolsio-integration",
+      "scriptPath": "scripts/_common.py",
+      "rule": "outbound_http_client",
+      "severity": "informational",
+      "matchedSnippet": "urllib.request",
+      "migrationDisposition": "included_in_github"
+    },
+    {
+      "stableId": "mf-ref-0795",
+      "folderName": "flitzrrr--research-lookup",
+      "scriptPath": "scripts/research_lookup.py",
+      "rule": "outbound_http_client",
+      "severity": "informational",
+      "matchedSnippet": "requests.post",
+      "migrationDisposition": "included_in_github"
+    },
+    {
+      "stableId": "mf-ref-0801",
+      "folderName": "flitzrrr--scientific-schematics",
+      "scriptPath": "scripts/generate_schematic_ai.py",
+      "rule": "outbound_http_client",
+      "severity": "informational",
+      "matchedSnippet": "requests.post",
+      "migrationDisposition": "included_in_github"
+    },
+    {
+      "stableId": "mf-ref-0869",
+      "folderName": "flitzrrr--devcontainer-setup",
+      "scriptPath": "resources/install.sh",
+      "rule": "destructive_home_rm",
+      "severity": "advisory",
+      "matchedSnippet": "rm -rf ~/",
+      "migrationDisposition": "included_in_github"
+    },
+    {
+      "stableId": "mf-ref-0908",
+      "folderName": "flitzrrr--supply-chain-risk-auditor",
+      "scriptPath": "scripts/sources.py",
+      "rule": "outbound_http_client",
+      "severity": "informational",
+      "matchedSnippet": "urllib.request",
+      "migrationDisposition": "included_in_github"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "stableId": "mf-ref-0391",
+  "originalRegistryId": "skill-1795954540074-b9a4b3",
+  "name": "offensive-krack-fragattacks",
+  "folderName": "flitzrrr--offensive-krack-fragattacks",
+  "category": "agent-skill",
+  "purpose": "KRACK (CVE-2017-13077..082) and FragAttacks (CVE-2020-24586..588 + 26139-26147) \u2014 key reinstallation, fragmentation, and aggregation attacks against WPA2 supplicants. Covers Vanhoef",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "SnailSploit/Claude-Red",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/SnailSploit-Claude-Red/Skills/wireless/offensive-krack-fragattacks",
+  "author": "SnailSploit",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "KRACK & FragAttacks",
+    "When These Apply",
+    "KRACK \u2014 Key Reinstallation",
+    "Vanhoef's official test scripts",
+    "Tests the supplicant on a connected client",
+    "Practical Outcomes",
+    "FragAttacks \u2014 Frame Splicing",
+    "Suite of ~12 tests covering each variant",
+    "Practical Outcomes",
+    "Targeting Workflow"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`.",
+    "Security assessment / red-team reference documentation \u2014 for authorized defensive auditing only."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

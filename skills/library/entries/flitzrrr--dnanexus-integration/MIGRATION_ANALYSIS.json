@@ -1,0 +1,64 @@
+{
+  "stableId": "mf-ref-0692",
+  "originalRegistryId": "skill-1795954540331-21461a",
+  "name": "dnanexus-integration",
+  "folderName": "flitzrrr--dnanexus-integration",
+  "category": "agent-skill",
+  "purpose": "Builds and operates reproducible genomics workloads on DNAnexus with the dx CLI, dxpy, apps/applets, native workflows, dxCompiler, and Nextflow. Supports DNAnexus data transfers, dxapp.json development, execution monitoring, workflow import, and project automa",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "K-Dense-AI/claude-scientific-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/scientific-skills/skills/dnanexus-integration",
+  "author": "K-Dense AI",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source video/audio media path or composition parameters",
+    "CLI/script arguments for 2 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Edited video timeline, composition code, or rendered MP4/OTIO specification"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "DNAnexus Integration",
+    "Purpose",
+    "Operating Contract",
+    "Install and Authenticate",
+    "Safe Preflight",
+    "Choose the Right Path",
+    "Core Workflows",
+    "Transfer data",
+    "Search accurately with dxpy",
+    "Build an applet"
+  ],
+  "helperScriptsCount": 2,
+  "helperScripts": [
+    "scripts/inspect_dxpy.py",
+    "scripts/validate_dxapp.py"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 2 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

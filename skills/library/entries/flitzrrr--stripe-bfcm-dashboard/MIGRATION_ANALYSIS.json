@@ -1,0 +1,57 @@
+{
+  "stableId": "mf-ref-0839",
+  "originalRegistryId": "skill-1795954540471-b20605",
+  "name": "stripe-bfcm-dashboard",
+  "folderName": "flitzrrr--stripe-bfcm-dashboard",
+  "category": "agent-skill",
+  "purpose": "Builds a Black Friday and Cyber Monday (BFCM) season dashboard of payments, customers, and recurring revenue from the connected Stripe MCP account, as a hosted dashboard or artifact where the agent's tools support one, otherwise as one HTML file. For the 2026 ",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "stripe/ai",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/stripe-skills/skills/stripe-bfcm-dashboard",
+  "author": "Stripe",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Stripe BFCM Dashboard",
+    "Rules",
+    "Workflow",
+    "Step 1: Choose the output",
+    "Step 2: Choose the account and read the references",
+    "Step 3: Kick off every query",
+    "Step 4: Show the loading page",
+    "Step 5: Poll, build, and save once",
+    "Step 6: Hand over",
+    "Testing"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

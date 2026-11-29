@@ -1,0 +1,59 @@
+{
+  "stableId": "mf-ref-0095",
+  "originalRegistryId": "skill-1795954369460-73dffc",
+  "name": "ck:debug",
+  "folderName": "translator--ck-debug",
+  "category": "agent-skill",
+  "purpose": "Debug systematically with root cause analysis before fixes. Use for bugs, test failures, unexpected behavior, performance issues, call stack tracing, multi-layer validation, log analysis, CI/CD failures, database diagnostics, system investigation.",
+  "sourceRepository": "phuc-nt/my-translator",
+  "upstreamOriginRepository": "phuc-nt/my-translator",
+  "sourceUrl": "https://github.com/phuc-nt/my-translator/tree/HEAD/.opencode/skills/ck-debug",
+  "author": "phuc-nt",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 1 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Debugging & System Investigation",
+    "Core Principle",
+    "When to Use",
+    "Techniques",
+    "1. Systematic Debugging (`references/systematic-debugging.md`)",
+    "2. Root Cause Tracing (`references/root-cause-tracing.md`)",
+    "3. Defense-in-Depth (`references/defense-in-depth.md`)",
+    "4. Verification (`references/verification.md`)",
+    "5. Investigation Methodology (`references/investigation-methodology.md`)",
+    "6. Log & CI/CD Analysis (`references/log-and-ci-analysis.md`)"
+  ],
+  "helperScriptsCount": 1,
+  "helperScripts": [
+    "scripts/find-polluter.sh"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 1 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

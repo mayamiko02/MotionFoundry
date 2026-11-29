@@ -1,0 +1,58 @@
+{
+  "stableId": "mf-ref-0878",
+  "originalRegistryId": "skill-1795954540503-48c308",
+  "name": "goal-prompt",
+  "folderName": "flitzrrr--goal-prompt",
+  "category": "agent-skill",
+  "purpose": "Drafts copy-paste-ready /goal commands for goal mode in Claude Code and Codex. Use when the user asks to create, write, rewrite, improve, compress, clean up, or prepare a goal prompt, goal condition, /goal command, goal-mode objective, or copy-ready long-runni",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "trailofbits/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/trailofbits-skills/plugins/goal-prompt/skills/goal-prompt",
+  "author": "Trail of Bits",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "CC-BY-SA-4.0",
+  "licenseClass": "sharealike-content",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "CC BY-SA 4.0 permits verbatim redistribution of unmodified skill documentation in its isolated directory with upstream attribution preserved.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 2 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Goal Prompt",
+    "Draft",
+    "Close the easy-outs",
+    "Security research goals",
+    "Format",
+    "Example"
+  ],
+  "helperScriptsCount": 2,
+  "helperScripts": [
+    "scripts/format_goal_prompt.py",
+    "scripts/test_format_goal_prompt.py"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 2 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

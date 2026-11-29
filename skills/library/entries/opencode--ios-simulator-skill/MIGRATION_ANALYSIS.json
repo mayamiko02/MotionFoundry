@@ -1,0 +1,76 @@
+{
+  "stableId": "mf-ref-0059",
+  "originalRegistryId": "skill-1795954367119-e9c756",
+  "name": "ios-simulator-skill",
+  "folderName": "opencode--ios-simulator-skill",
+  "category": "agent-skill",
+  "purpose": "29 production-ready scripts for iOS app testing, building, and automation. Provides semantic UI navigation, build automation, accessibility testing, and simulator lifecycle management. Optimized for AI agents with minimal token output.",
+  "sourceRepository": "Castlebin/awesome-opencode-skills",
+  "upstreamOriginRepository": "Castlebin/awesome-opencode-skills",
+  "sourceUrl": "https://github.com/Castlebin/awesome-opencode-skills/tree/HEAD/ios-simulator-skill",
+  "author": "Castlebin",
+  "version": "1.5.0",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree",
+    "CLI/script arguments for 14 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "iOS Simulator Skill",
+    "Quick Start",
+    "1. Check environment",
+    "2. Launch app",
+    "3. Map screen to see elements",
+    "4. Tap button",
+    "5. Enter text",
+    "Navigation Strategy",
+    "29 Production Scripts",
+    "Build & Development (2 scripts)"
+  ],
+  "helperScriptsCount": 14,
+  "helperScripts": [
+    "scripts/accessibility_audit.py",
+    "scripts/app_launcher.py",
+    "scripts/app_state_capture.py",
+    "scripts/appearance.py",
+    "scripts/build_and_test.py",
+    "scripts/clipboard.py",
+    "scripts/common/__init__.py",
+    "scripts/common/cache_utils.py",
+    "scripts/common/device_utils.py",
+    "scripts/common/env_config.py",
+    "scripts/common/hang_pipeline.py",
+    "scripts/common/hang_sessions.py",
+    "scripts/common/idb_utils.py",
+    "scripts/common/screenshot_utils.py"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 14 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

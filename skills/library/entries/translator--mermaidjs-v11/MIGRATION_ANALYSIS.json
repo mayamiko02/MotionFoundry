@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0126",
+  "originalRegistryId": "skill-1795954369489-307a19",
+  "name": "ck:mermaidjs-v11",
+  "folderName": "translator--mermaidjs-v11",
+  "category": "agent-skill",
+  "purpose": "Create diagrams with Mermaid.js v11 syntax. Use for flowcharts, sequence diagrams, class diagrams, ER diagrams, Gantt charts, state diagrams, architecture diagrams, timelines, user journeys.",
+  "sourceRepository": "phuc-nt/my-translator",
+  "upstreamOriginRepository": "phuc-nt/my-translator",
+  "sourceUrl": "https://github.com/phuc-nt/my-translator/tree/HEAD/.opencode/skills/mermaidjs-v11",
+  "author": "phuc-nt",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Mermaid.js v11",
+    "Overview",
+    "Quick Start",
+    "Creating Diagrams",
+    "CLI Usage",
+    "Installation",
+    "Basic conversion",
+    "With theme and background",
+    "Custom styling",
+    "JavaScript Integration"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

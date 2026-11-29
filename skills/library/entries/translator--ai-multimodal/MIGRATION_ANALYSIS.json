@@ -1,0 +1,85 @@
+{
+  "stableId": "mf-ref-0087",
+  "originalRegistryId": "skill-1795954369453-f176ff",
+  "name": "ck:ai-multimodal",
+  "folderName": "translator--ai-multimodal",
+  "category": "motion-template",
+  "purpose": "Analyze images/audio/video with Gemini API (better vision than Claude). Generate images (Imagen 4, Nano Banana 2, MiniMax), videos (Veo 3, Hailuo), speech (MiniMax TTS), music (MiniMax). Use for vision analysis, transcription, OCR, design extraction, multimoda",
+  "sourceRepository": "phuc-nt/my-translator",
+  "upstreamOriginRepository": "phuc-nt/my-translator",
+  "sourceUrl": "https://github.com/phuc-nt/my-translator/tree/HEAD/.opencode/skills/ai-multimodal",
+  "author": "phuc-nt",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source video/audio media path or composition parameters",
+    "CLI/script arguments for 7 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Edited video timeline, composition code, or rendered MP4/OTIO specification"
+  ],
+  "dependencies": [
+    "pip:google-genai>=0.1.0",
+    "pip:pypdf>=4.0.0",
+    "pip:python-docx>=1.0.0",
+    "pip:docx2pdf>=0.1.8",
+    "pip:markdown>=3.5.0",
+    "pip:Pillow>=10.0.0",
+    "pip:python-dotenv>=1.0.0",
+    "pip:pytest>=8.0.0",
+    "pip:pytest-cov>=4.1.0",
+    "pip:pytest-mock>=3.12.0",
+    "pip:google-genai>=0.2.0",
+    "pip:pillow>=10.0.0",
+    "pip:pypdf>=3.0.0",
+    "pip:markdown>=3.5",
+    "pip:pytest>=7.4.0"
+  ],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "AI Multimodal",
+    "Setup",
+    "Google Gemini (analysis + image/video gen)",
+    "MiniMax (image/video/speech/music gen)",
+    "API Key Rotation (Optional)",
+    "Quick Start",
+    "Models",
+    "Google Gemini / Imagen",
+    "MiniMax (NEW)",
+    "Scripts"
+  ],
+  "helperScriptsCount": 7,
+  "helperScripts": [
+    "scripts/check_setup.py",
+    "scripts/document_converter.py",
+    "scripts/gemini_batch_process.py",
+    "scripts/media_optimizer.py",
+    "scripts/minimax_api_client.py",
+    "scripts/minimax_cli.py",
+    "scripts/minimax_generate.py"
+  ],
+  "capabilities": [
+    "Category: motion-template",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 7 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

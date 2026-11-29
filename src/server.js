@@ -424,6 +424,7 @@ function createApp(configOverrides = {}) {
       const skillMatch =
         !pathname.startsWith('/api/skills/native') &&
         !pathname.startsWith('/api/skills/audit') &&
+        !pathname.startsWith('/api/skills/library') &&
         pathname.match(/^\/api\/skills\/([A-Za-z0-9_.-]+)(?:\/(inspect|extract-nested))?$/);
       if (skillMatch) {
         const skillId = skillMatch[1];
@@ -719,6 +720,29 @@ function createApp(configOverrides = {}) {
         const limit = Number(parsedUrl.searchParams.get('limit') || 60);
         const offset = Number(parsedUrl.searchParams.get('offset') || 0);
         return sendJson(res, 200, nativeSkills.auditImportedCatalogue({ query: q, limit, offset }));
+      }
+
+      if (pathname === '/api/skills/library' && method === 'GET') {
+        authService.authenticateRequest(req, 'skills:read');
+        return sendJson(
+          res,
+          200,
+          nativeSkills.queryMigratedLibrary({
+            query: parsedUrl.searchParams.get('q') || '',
+            category: parsedUrl.searchParams.get('category') || '',
+            disposition: parsedUrl.searchParams.get('disposition') || '',
+            license: parsedUrl.searchParams.get('license') || '',
+            candidacy: parsedUrl.searchParams.get('candidacy') || '',
+            limit: Number(parsedUrl.searchParams.get('limit') || 100),
+            offset: Number(parsedUrl.searchParams.get('offset') || 0)
+          })
+        );
+      }
+
+      const libEntryMatch = pathname.match(/^\/api\/skills\/library\/([A-Za-z0-9_.-]+)$/);
+      if (libEntryMatch && method === 'GET') {
+        authService.authenticateRequest(req, 'skills:read');
+        return sendJson(res, 200, nativeSkills.getMigratedLibraryEntry(decodeURIComponent(libEntryMatch[1])));
       }
 
       // --- REPOSITORY & DEPENDENCY MANAGER + APPROVAL GATES ---

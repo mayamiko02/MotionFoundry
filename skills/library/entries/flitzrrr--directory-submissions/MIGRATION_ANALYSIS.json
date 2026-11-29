@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0607",
+  "originalRegistryId": "skill-1795954540266-203907",
+  "name": "directory-submissions",
+  "folderName": "flitzrrr--directory-submissions",
+  "category": "production-instructions",
+  "purpose": "When the user wants to list a product in startup, SaaS, AI, MCP, and review directories, or asks which directories are worth it or whether listings are working: Product Hunt, G2, Capterra, AlternativeTo, MCP registries, awesome lists, and a submission tracker.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "coreyhaines31/marketingskills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/marketingskills/skills/directory-submissions",
+  "author": "Corey Haines",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Directory Submissions",
+    "Before Starting",
+    "Core Philosophy",
+    "The Three Hard Rules",
+    "Rule 1: Foundation before submission",
+    "Rule 2: Destination pages before directories",
+    "Rule 3: Positioning varies by directory type",
+    "Workflow",
+    "Step 1: Readiness assessment (Phase 0)",
+    "Step 2: Choose the tiers"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

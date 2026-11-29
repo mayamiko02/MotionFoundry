@@ -1,0 +1,45 @@
+{
+  "stableId": "mf-ref-0016",
+  "originalRegistryId": "skill-1795954388652-b7849a",
+  "name": "Inkscape \u2014 Open-Source SVG Vector Graphics (GitHub Mirror)",
+  "folderName": "inkscape-open-source-svg-vector-graphics-github-mirror",
+  "category": "github-repo",
+  "purpose": "Project Website: https://inkscape.org - Code Repository: https://gitlab.com/inkscape/inkscape - Draw freely. \ud83d\udd8c",
+  "sourceRepository": "inkscape/inkscape",
+  "upstreamOriginRepository": "inkscape/inkscape",
+  "sourceUrl": "https://github.com/inkscape/inkscape",
+  "author": "inkscape",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "GPL-2.0+",
+  "licenseClass": "strong-copyleft",
+  "migrationDisposition": "external_reference_copyleft",
+  "dispositionReason": "Governed by strong copyleft (GPL-2.0+). Source files are linked externally rather than embedded in the MIT-licensed MotionFoundry repository to prevent GPL copyleft contamination.",
+  "inputs": [
+    "Repository configuration / CLI arguments (upstream tool reference)"
+  ],
+  "outputs": [
+    "Upstream library or multi-skill collection artifacts"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": false,
+  "markdownSections": [],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: github-repo",
+    "Repository metadata & architecture reference"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`.",
+    "Source files excluded from public repository due to licence terms; linked to upstream URL."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

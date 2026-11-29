@@ -1,0 +1,90 @@
+{
+  "stableId": "mf-ref-0009",
+  "originalRegistryId": "skill-1795954471681-987d92",
+  "name": "Reverse Engineer Any Video \u2014 Cut, Motion & Audio Analysis CLI + Skill",
+  "folderName": "reverse-engineer-any-video-cut-motion-audio-analysis-cli-skill",
+  "category": "github-repo",
+  "purpose": "Local video analysis CLI and Agent Skill. Detect cuts, inspect motion, and search transcripts or on-screen text from video files and supported URLs.",
+  "sourceRepository": "lisn0/reverse-engineer-any-video",
+  "upstreamOriginRepository": "lisn0/reverse-engineer-any-video",
+  "sourceUrl": "https://github.com/lisn0/reverse-engineer-any-video",
+  "author": "lisn0",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Repository configuration / CLI arguments (upstream tool reference)"
+  ],
+  "outputs": [
+    "Upstream library or multi-skill collection artifacts"
+  ],
+  "dependencies": [
+    "pip:numpy>=1.24",
+    "pip:yt-dlp"
+  ],
+  "runtimes": [
+    "Python",
+    "Node.js",
+    "Node >=18",
+    "Python >=3.10"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Video analysis and reverse engineering",
+    "Analyze a video",
+    "Untrusted text",
+    "Reverse-engineer a video or channel",
+    "1. Scan the channel",
+    "2. Build the evidence",
+    "3. Adjudicate disputed boundaries",
+    "4. Investigate how it was made",
+    "5. Compare winners with flops",
+    "6. Rebuild the riskiest step"
+  ],
+  "helperScriptsCount": 25,
+  "helperScripts": [
+    "bin/reverse-engineer-any-video.mjs",
+    "bench/run_dissect.sh",
+    "benchmark/compare_eyes.py",
+    "benchmark/eval_audio.py",
+    "benchmark/eval_motion.py",
+    "benchmark/eval_shots.py",
+    "benchmark/make_ai_case.py",
+    "benchmark/make_audio_cases.py",
+    "benchmark/make_song_cases.py",
+    "benchmark/make_zoom_cases.py",
+    "benchmark/run_bbc_sample.sh",
+    "benchmark/score.py",
+    "benchmark/shot_candidates.py",
+    "plugins/reverse-engineer-any-video/skills/reverse-engineer-any-video/__init__.py",
+    "plugins/reverse-engineer-any-video/skills/reverse-engineer-any-video/scripts/__init__.py",
+    "plugins/reverse-engineer-any-video/skills/reverse-engineer-any-video/scripts/cli.py",
+    "plugins/reverse-engineer-any-video/skills/reverse-engineer-any-video/scripts/evidence.py",
+    "plugins/reverse-engineer-any-video/skills/reverse-engineer-any-video/scripts/scan_channel.py",
+    "plugins/reverse-engineer-any-video/skills/reverse-engineer-any-video/scripts/video.py",
+    "plugins/reverse-engineer-any-video/skills/reverse-engineer-any-video/scripts/video_report.py",
+    "tests/test_shot_confirmation.py",
+    "tests/test_source_facts.py",
+    "tests/test_video_index.py",
+    "tests/test_video_integration.py",
+    "tests/test_video_player.js"
+  ],
+  "capabilities": [
+    "Category: github-repo",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 25 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "reimplemented_and_tested_in_native_engine",
+  "nativeCandidacy": {
+    "candidacy": "already_reimplemented_in_native_mf",
+    "nativeSkillId": "mf-reverse-video-recipe",
+    "evidencePath": "scripts/py_creative_worker.py::cmd_reverse_analyze_video",
+    "rationale": "Independently reimplemented using PySceneDetect + OpenCV Farneback optical flow + k-means HSV/RGB palette + MediaInfo."
+  },
+  "duplicateReconciliation": null
+}

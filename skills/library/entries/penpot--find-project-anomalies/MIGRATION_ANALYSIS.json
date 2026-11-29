@@ -1,0 +1,57 @@
+{
+  "stableId": "mf-ref-0166",
+  "originalRegistryId": "skill-1795954385934-6cb48c",
+  "name": "find-project-anomalies",
+  "folderName": "penpot--find-project-anomalies",
+  "category": "agent-skill",
+  "purpose": "Check a GitHub milestone against the Main project board, report the five anomaly types to tmp/<MILESTONE>-ANOMALIES.md, and fix missing milestone assignments on request.",
+  "sourceRepository": "penpot/penpot",
+  "upstreamOriginRepository": "penpot/penpot",
+  "sourceUrl": "https://github.com/penpot/penpot/tree/HEAD/.agents/skills/find-project-anomalies",
+  "author": "penpot",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MPL-2.0",
+  "licenseClass": "weak-copyleft-file-level",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Mozilla Public License 2.0 permits unmodified file-level redistribution alongside MIT software when attribution and source notices are preserved.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Skill: find-project-anomalies",
+    "Getting the version ($ARGUMENTS)",
+    "When to Use",
+    "Prerequisites",
+    "Workflow",
+    "1. Resolve the version (see above), then run the check",
+    "explicit path:",
+    "2. Read the report and judge each anomaly",
+    "3. Fix missing milestone assignments (only these, only on confirmation)",
+    "4. Re-run until clean"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0578",
+  "originalRegistryId": "skill-1795954540244-cdb6ef",
+  "name": "eks",
+  "folderName": "flitzrrr--eks",
+  "category": "agent-skill",
+  "purpose": "AWS EKS Kubernetes management for clusters, node groups, and workloads. Use when creating clusters, configuring IRSA, managing node groups, deploying applications, or integrating with AWS services.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "itsmostafa/aws-agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/itsmostafa-aws-agent-skills/skills/eks",
+  "author": "Mostafa",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "AWS EKS",
+    "Table of Contents",
+    "Core Concepts",
+    "Control Plane",
+    "Node Groups",
+    "IRSA (IAM Roles for Service Accounts)",
+    "Add-ons",
+    "Common Patterns",
+    "Create a Cluster",
+    "Create cluster role"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

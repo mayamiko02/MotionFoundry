@@ -1,0 +1,57 @@
+{
+  "stableId": "mf-ref-0424",
+  "originalRegistryId": "skill-1795954540089-679f10",
+  "name": "spec-driven-development",
+  "folderName": "flitzrrr--spec-driven-development",
+  "category": "agent-skill",
+  "purpose": "Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists yet. Use when drafting a PRD or requirements document with objectives and scope, or when requirements are unclear, ambiguous, or only exist",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "addyosmani/agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/addyosmani-agent-skills/skills/spec-driven-development",
+  "author": "Addy Osmani",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Spec-Driven Development",
+    "Overview",
+    "When to Use",
+    "The Gated Workflow",
+    "Phase 0: Scope Check",
+    "Capability Map: [Initiative Name]",
+    "Phase 1: Specify",
+    "Spec: [Project/Feature Name] \u2014 V[N]",
+    "Objective",
+    "Tech Stack"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

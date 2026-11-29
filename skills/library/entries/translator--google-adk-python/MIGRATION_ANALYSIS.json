@@ -1,0 +1,57 @@
+{
+  "stableId": "mf-ref-0118",
+  "originalRegistryId": "skill-1795954369483-7f9774",
+  "name": "ck:google-adk-python",
+  "folderName": "translator--google-adk-python",
+  "category": "agent-skill",
+  "purpose": "Build AI agents with Google ADK Python. Multi-agent systems, A2A protocol, MCP tools, workflow agents, state/memory, callbacks/plugins, Vertex AI deployment, evaluation.",
+  "sourceRepository": "phuc-nt/my-translator",
+  "upstreamOriginRepository": "phuc-nt/my-translator",
+  "sourceUrl": "https://github.com/phuc-nt/my-translator/tree/HEAD/.opencode/skills/google-adk-python",
+  "author": "phuc-nt",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Google ADK Python Skill",
+    "When to Activate",
+    "Agent Structure Convention (Required)",
+    "Quick Start",
+    "App Pattern (Production)",
+    "CLI Tools",
+    "Agent Types",
+    "Key APIs",
+    "Model Support",
+    "Best Practices"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

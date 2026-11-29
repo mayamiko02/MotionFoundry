@@ -1,0 +1,57 @@
+{
+  "stableId": "mf-ref-0587",
+  "originalRegistryId": "skill-1795954540247-f8daca",
+  "name": "step-functions",
+  "folderName": "flitzrrr--step-functions",
+  "category": "motion-template",
+  "purpose": "AWS Step Functions workflow orchestration with state machines. Use when designing workflows, implementing error handling, configuring parallel execution, integrating with AWS services, or debugging executions.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "itsmostafa/aws-agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/itsmostafa-aws-agent-skills/skills/step-functions",
+  "author": "Mostafa",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source video/audio media path or composition parameters"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Edited video timeline, composition code, or rendered MP4/OTIO specification"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "AWS Step Functions",
+    "Table of Contents",
+    "Core Concepts",
+    "Workflow Types",
+    "State Types",
+    "Amazon States Language (ASL)",
+    "Common Patterns",
+    "Simple Lambda Workflow",
+    "Create State Machine",
+    "Start Execution"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: motion-template",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

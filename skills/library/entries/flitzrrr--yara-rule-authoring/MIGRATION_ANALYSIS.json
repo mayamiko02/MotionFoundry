@@ -1,0 +1,68 @@
+{
+  "stableId": "mf-ref-0942",
+  "originalRegistryId": "skill-1795954540551-865690",
+  "name": "yara-rule-authoring",
+  "folderName": "flitzrrr--yara-rule-authoring",
+  "category": "production-instructions",
+  "purpose": "Guides authoring of high-quality YARA-X detection rules for malware identification. Use when writing, reviewing, or optimizing YARA rules. Covers naming conventions, string selection, performance optimization, migration from legacy YARA, and false positive red",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "trailofbits/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/trailofbits-skills/plugins/yara-authoring/skills/yara-rule-authoring",
+  "author": "Trail of Bits",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "CC-BY-SA-4.0",
+  "licenseClass": "sharealike-content",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "CC BY-SA 4.0 permits verbatim redistribution of unmodified skill documentation in its isolated directory with upstream attribution preserved.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree",
+    "CLI/script arguments for 5 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python",
+    "Python >=3.11"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "YARA-X Rule Authoring",
+    "Core Principles",
+    "When to Use",
+    "When NOT to Use",
+    "Platform Considerations",
+    "macOS Malware Detection",
+    "JavaScript Detection",
+    "String Selection",
+    "Choosing a String Type",
+    "Condition Design"
+  ],
+  "helperScriptsCount": 5,
+  "helperScripts": [
+    "scripts/atom_analyzer.py",
+    "scripts/review.sh",
+    "scripts/test_yara_rules.py",
+    "scripts/yara_lint.py",
+    "scripts/yara_rules.py"
+  ],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 5 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

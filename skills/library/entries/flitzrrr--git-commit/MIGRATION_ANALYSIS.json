@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0302",
+  "originalRegistryId": "skill-1795954540014-be5375",
+  "name": "git-commit",
+  "folderName": "flitzrrr--git-commit",
+  "category": "agent-skill",
+  "purpose": "Git commit message generator that creates conventional commit messages based on code changes.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "JackyST0/awesome-agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/JackyST0-awesome-agent-skills/examples/git-commit",
+  "author": "JackyST0",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "CC0-1.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Git Commit",
+    "When to Use",
+    "Instructions",
+    "\u63d0\u4ea4\u4fe1\u606f\u683c\u5f0f / Commit Message Format",
+    "\u7c7b\u578b / Types",
+    "\u751f\u6210\u6b65\u9aa4 / Generation Steps",
+    "\u89c4\u5219 / Rules",
+    "Examples",
+    "\u793a\u4f8b 1\uff1a\u65b0\u529f\u80fd",
+    "\u793a\u4f8b 2\uff1a\u4fee\u590d Bug"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

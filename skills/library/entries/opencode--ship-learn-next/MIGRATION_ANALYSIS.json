@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0069",
+  "originalRegistryId": "skill-1795954367124-7bba29",
+  "name": "ship-learn-next",
+  "folderName": "opencode--ship-learn-next",
+  "category": "agent-skill",
+  "purpose": "Transform learning content (like YouTube transcripts, articles, tutorials) into actionable implementation plans using the Ship-Learn-Next framework. Use when user wants to turn advice, lessons, or educational content into concrete action steps, reps, or a lear",
+  "sourceRepository": "Castlebin/awesome-opencode-skills",
+  "upstreamOriginRepository": "Castlebin/awesome-opencode-skills",
+  "sourceUrl": "https://github.com/Castlebin/awesome-opencode-skills/tree/HEAD/ship-learn-next",
+  "author": "Castlebin",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Ship-Learn-Next Action Planner",
+    "When to Use This Skill",
+    "Core Framework: Ship-Learn-Next",
+    "How This Skill Works",
+    "Step 1: Read the Content",
+    "User provides path to file",
+    "Step 2: Extract Core Lessons",
+    "Step 3: Define the Quest",
+    "Step 4: Design Rep 1 (The First Iteration)",
+    "Step 5: Create the Rep Plan"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

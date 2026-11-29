@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0179",
+  "originalRegistryId": "skill-1795954385938-9e09b7",
+  "name": "review-code",
+  "folderName": "penpot--review-code",
+  "category": "production-instructions",
+  "purpose": "Code review flow \u2014 review a diff, PR, or code change, delegating the review to a subagent that follows the code-review-criteria skill. Use it when the user asks to review code or a PR, in any phrasing.",
+  "sourceRepository": "penpot/penpot",
+  "upstreamOriginRepository": "penpot/penpot",
+  "sourceUrl": "https://github.com/penpot/penpot/tree/HEAD/.agents/skills/review-code",
+  "author": "penpot",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MPL-2.0",
+  "licenseClass": "weak-copyleft-file-level",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Mozilla Public License 2.0 permits unmodified file-level redistribution alongside MIT software when attribution and source notices are preserved.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Review Code",
+    "When to use",
+    "Instructions",
+    "Do not review a review",
+    "Follow-up after implementation",
+    "Hard rule \u2014 read-only while reviewing",
+    "Posting as a GitHub comment",
+    "User input, overrides and additional context"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

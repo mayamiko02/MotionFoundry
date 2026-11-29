@@ -1,0 +1,57 @@
+{
+  "stableId": "mf-ref-0517",
+  "originalRegistryId": "skill-1795954540180-ef3774",
+  "name": "gh-review-requests",
+  "folderName": "flitzrrr--gh-review-requests",
+  "category": "production-instructions",
+  "purpose": "Fetch unread GitHub notifications for open PRs where review is requested from a specified team or opened by a team member. Use when asked to",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "getsentry/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/getsentry-skills/skills/gh-review-requests",
+  "author": "Sentry",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 1 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "GitHub Review Requests",
+    "Step 1: Identify the Team",
+    "Step 2: Run the Script",
+    "Script output",
+    "Step 3: Present Results",
+    "Fallback"
+  ],
+  "helperScriptsCount": 1,
+  "helperScripts": [
+    "scripts/fetch_review_requests.py"
+  ],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 1 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

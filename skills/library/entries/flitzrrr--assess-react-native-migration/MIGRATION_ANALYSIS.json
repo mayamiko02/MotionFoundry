@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0448",
+  "originalRegistryId": "skill-1795954540129-c84f44",
+  "name": "assess-react-native-migration",
+  "folderName": "flitzrrr--assess-react-native-migration",
+  "category": "agent-skill",
+  "purpose": "Assesses whether and how an existing mobile product should migrate to React Native. Use when auditing one or more product repositories for migration readiness, including products whose iOS, Android, and other clients live in separate directories or repositorie",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "callstackincubator/agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/callstack-skills/skills/assess-react-native-migration",
+  "author": "Callstack",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Assess React Native Migration",
+    "Establish Product Scope",
+    "First Response Gate",
+    "Rules",
+    "Select the Evidence Mode",
+    "1. Collect Decision Evidence",
+    "2. Choose a Path",
+    "3. Define a Representative Checkpoint",
+    "4. Test the Economics",
+    "Output Contract"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

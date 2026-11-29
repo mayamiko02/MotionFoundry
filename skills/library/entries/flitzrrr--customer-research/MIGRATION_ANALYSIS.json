@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0606",
+  "originalRegistryId": "skill-1795954540265-fdda59",
+  "name": "customer-research",
+  "folderName": "flitzrrr--customer-research",
+  "category": "production-instructions",
+  "purpose": "When the user wants to run or synthesize customer research, or asks what customer quotes, reviews, or feedback really mean, what is safe to conclude, and what to ask next: interviews, surveys, voice of customer, personas, JTBD, mining Reddit and reviews. For c",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "coreyhaines31/marketingskills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/marketingskills/skills/customer-research",
+  "author": "Corey Haines",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Customer Research",
+    "Before Starting",
+    "Three Modes of Research",
+    "Mode 1: Analyze Existing Assets",
+    "Mode 2: Mine Existing Signal (Online)",
+    "Mode 3: Go Ask (Primary Research)",
+    "Mode 1: Analyzing Existing Research Assets",
+    "Asset Types",
+    "Extraction Framework",
+    "Synthesis Steps"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

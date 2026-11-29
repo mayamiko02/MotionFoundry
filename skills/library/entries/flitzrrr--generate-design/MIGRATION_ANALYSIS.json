@@ -1,0 +1,57 @@
+{
+  "stableId": "mf-ref-0542",
+  "originalRegistryId": "skill-1795954540213-67556c",
+  "name": "stitch::generate-design",
+  "folderName": "flitzrrr--generate-design",
+  "category": "motion-template",
+  "purpose": "Generate new screens from text prompts or images, edit existing screens with prompts and design system tokens, and generate design variants using Stitch MCP. Includes prompt enhancement pipeline, design mappings, professional UI/UX terminology, design tokens a",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "google-labs-code/stitch-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/google-stitch-skills/plugins/stitch-design/skills/generate-design",
+  "author": "Google Labs",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Generate Design",
+    "\ud83c\udfa8 Prompt Enhancement Pipeline",
+    "1. Analyze Context",
+    "2. Refine UI/UX Terminology",
+    "3. Structure the Final Prompt",
+    "4. Present AI Insights",
+    "Steps",
+    "Determine the Mode",
+    "Generate from Text Flow (New Screen)",
+    "Generate from Image Flow (Image/Mockup \u2192 Design)"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: motion-template",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

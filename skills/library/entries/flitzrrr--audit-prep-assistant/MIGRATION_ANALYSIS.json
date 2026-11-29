@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0850",
+  "originalRegistryId": "skill-1795954540478-a14769",
+  "name": "audit-prep-assistant",
+  "folderName": "flitzrrr--audit-prep-assistant",
+  "category": "production-instructions",
+  "purpose": "Prepares codebases for security review using Trail of Bits",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "trailofbits/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/trailofbits-skills/plugins/building-secure-contracts/skills/audit-prep-assistant",
+  "author": "Trail of Bits",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "CC-BY-SA-4.0",
+  "licenseClass": "sharealike-content",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "CC BY-SA 4.0 permits verbatim redistribution of unmodified skill documentation in its isolated directory with upstream attribution preserved.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Audit Prep Assistant",
+    "Purpose",
+    "The Preparation Process",
+    "Step 1: Set Review Goals",
+    "Step 2: Resolve Easy Issues",
+    "CodeQL and Semgrep checks",
+    "Step 3: Ensure Code Accessibility",
+    "Step 4: Generate Documentation",
+    "How I Work",
+    "Rationalizations (Do Not Skip)"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

@@ -1,0 +1,72 @@
+{
+  "stableId": "mf-ref-0106",
+  "originalRegistryId": "skill-1795954369469-ce374b",
+  "name": "ck:databases",
+  "folderName": "translator--databases",
+  "category": "motion-template",
+  "purpose": "Design schemas, write queries for MongoDB and PostgreSQL. Use for database design, SQL/NoSQL queries, aggregation pipelines, indexes, migrations, replication, performance optimization, psql CLI.",
+  "sourceRepository": "phuc-nt/my-translator",
+  "upstreamOriginRepository": "phuc-nt/my-translator",
+  "sourceUrl": "https://github.com/phuc-nt/my-translator/tree/HEAD/.opencode/skills/databases",
+  "author": "phuc-nt",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree",
+    "CLI/script arguments for 2 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [
+    "pip:pytest>=8.0.0",
+    "pip:pytest-cov>=4.1.0",
+    "pip:pytest-mock>=3.12.0",
+    "pip:pytest>=7.0.0",
+    "pip:pytest-cov>=4.0.0",
+    "pip:pytest-mock>=3.10.0",
+    "pip:mongomock>=4.1.0"
+  ],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Databases Skill",
+    "When to Use This Skill",
+    "Reference Navigation",
+    "Database Design",
+    "MongoDB References",
+    "PostgreSQL References",
+    "Python Utilities",
+    "Generate migration",
+    "Run backup",
+    "Check performance"
+  ],
+  "helperScriptsCount": 2,
+  "helperScripts": [
+    "scripts/db_backup.py",
+    "scripts/db_migrate.py"
+  ],
+  "capabilities": [
+    "Category: motion-template",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 2 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

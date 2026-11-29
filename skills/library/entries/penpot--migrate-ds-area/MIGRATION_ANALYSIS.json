@@ -1,0 +1,64 @@
+{
+  "stableId": "mf-ref-0172",
+  "originalRegistryId": "skill-1795954385936-a3ec6b",
+  "name": "migrate-ds-area",
+  "folderName": "penpot--migrate-ds-area",
+  "category": "motion-template",
+  "purpose": "Migrate one Penpot UI area to the Design System components for one group of the DS migration epic (#12375): buttons and icons (icon-button*, button*, icon*), selects (select*) and later groups. Moves the area",
+  "sourceRepository": "penpot/penpot",
+  "upstreamOriginRepository": "penpot/penpot",
+  "sourceUrl": "https://github.com/penpot/penpot/tree/HEAD/.agents/skills/migrate-ds-area",
+  "author": "penpot",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MPL-2.0",
+  "licenseClass": "weak-copyleft-file-level",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Mozilla Public License 2.0 permits unmodified file-level redistribution alongside MIT software when attribution and source notices are preserved.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree",
+    "CLI/script arguments for 2 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Skill: migrate-ds-area",
+    "Input",
+    "Ground rules",
+    "Devenv",
+    "Workflow",
+    "1. Claim the area and branch",
+    "2. Visual baseline",
+    "3. Controls commit",
+    "4. SCSS commit",
+    "5. Hand off, PR and tracking"
+  ],
+  "helperScriptsCount": 2,
+  "helperScripts": [
+    "scripts/diff.py",
+    "scripts/trip.py"
+  ],
+  "capabilities": [
+    "Category: motion-template",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 2 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

@@ -1,0 +1,65 @@
+{
+  "stableId": "mf-ref-0306",
+  "originalRegistryId": "skill-1795954540015-14a84f",
+  "name": "backend-development",
+  "folderName": "flitzrrr--backend-development",
+  "category": "motion-template",
+  "purpose": "Backend API design, database architecture, microservices patterns, and test-driven development. Use for designing APIs, database schemas, or backend system architecture.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "MoizIbnYousaf/Ai-Agent-Skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/MoizIbnYousaf-Ai-Agent-Skills/skills/backend-development",
+  "author": "Moiz Ibn Yousaf",
+  "version": "4.1.0",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Backend Development",
+    "API Design",
+    "RESTful Conventions",
+    "Response Format",
+    "Error Format",
+    "Database Patterns",
+    "Schema Design",
+    "Query Patterns",
+    "Authentication",
+    "JWT Pattern"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: motion-template",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": {
+    "baseSlug": "backend-development",
+    "isDuplicateSlug": true,
+    "canonicalFolderName": "flitzrrr--backend-development",
+    "role": "canonical_primary",
+    "peerFolderNames": [
+      "translator--backend-development"
+    ]
+  }
+}

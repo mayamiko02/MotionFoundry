@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0518",
+  "originalRegistryId": "skill-1795954540181-dcd0a4",
+  "name": "gha-security-review",
+  "folderName": "flitzrrr--gha-security-review",
+  "category": "production-instructions",
+  "purpose": "GitHub Actions security review for workflow exploitation vulnerabilities. Use when asked to",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "getsentry/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/getsentry-skills/skills/gha-security-review",
+  "author": "Sentry",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "GitHub Actions Security Review",
+    "Scope",
+    "Files to Review",
+    "Out of Scope",
+    "Threat Model",
+    "Confidence",
+    "Step 1: Classify Triggers and Load References",
+    "Step 2: Check for Vulnerability Classes",
+    "Check 1: Pwn Request",
+    "Check 2: Expression Injection"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

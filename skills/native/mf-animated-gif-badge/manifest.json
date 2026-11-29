@@ -1,0 +1,113 @@
+{
+  "id": "mf-animated-gif-badge",
+  "name": "Procedural Animated GIF Micro-Badge & Reaction Creator",
+  "category": "animation",
+  "description": "Clean-room native MotionFoundry reimplementation inspired by reverse engineering `flitzrrr--slack-gif-creator` and `opencode--slack-gif-creator`: generates 2x supersampled, 128-colour quantized looping `.gif` micro-animations and reaction badges (< 2 MB) plus editable `.gif-spec.json` parameters.",
+  "version": "1.0.0",
+  "executionMode": "executable",
+  "handlerKey": "animation:render_gif_badge",
+  "requiredEngines": [
+    "animation"
+  ],
+  "dependencies": [
+    "pillow"
+  ],
+  "inputSchema": {
+    "type": "object",
+    "required": [
+      "label"
+    ],
+    "properties": {
+      "projectId": {
+        "type": "string"
+      },
+      "label": {
+        "type": "string"
+      },
+      "sublabel": {
+        "type": "string",
+        "default": "MOTIONFOUNDRY"
+      },
+      "style": {
+        "type": "string",
+        "enum": [
+          "pulse_ring",
+          "radar_sweep"
+        ],
+        "default": "pulse_ring"
+      },
+      "width": {
+        "type": "integer",
+        "default": 256
+      },
+      "height": {
+        "type": "integer",
+        "default": 256
+      },
+      "fps": {
+        "type": "integer",
+        "default": 15
+      },
+      "durationSec": {
+        "type": "number",
+        "default": 1.6
+      },
+      "backgroundColor": {
+        "type": "string",
+        "default": "#0D0F17"
+      },
+      "foregroundColor": {
+        "type": "string",
+        "default": "#FFFFFF"
+      },
+      "accentColor": {
+        "type": "string",
+        "default": "#EC268A"
+      }
+    }
+  },
+  "outputSchema": {
+    "type": "object",
+    "required": [
+      "gifPath",
+      "specPath",
+      "frames"
+    ],
+    "properties": {
+      "gifPath": {
+        "type": "string"
+      },
+      "specPath": {
+        "type": "string"
+      },
+      "width": {
+        "type": "integer"
+      },
+      "height": {
+        "type": "integer"
+      },
+      "frames": {
+        "type": "integer"
+      },
+      "sizeBytes": {
+        "type": "integer"
+      }
+    }
+  },
+  "instructions": "Use when creating looping animated Slack/Discord/GitHub status badges, callout stickers, or lightweight social GIF reactions without requiring heavy MP4 players.",
+  "qualityCriteria": [
+    "Valid GIF89a looping header (`loop=0`), 2x Lanczos supersampling, and compact file size (< 2 MB)."
+  ],
+  "testCases": [
+    {
+      "name": "Render 200x200 looping pulse GIF badge",
+      "assertion": "Produces valid GIF89a file with frames >= 10 and .gif-spec.json"
+    }
+  ],
+  "provenance": {
+    "author": "MotionFoundry Core Engineering",
+    "origin": "Clean-room original MIT implementation informed by Phase 2 reverse-engineering of `slack-gif-creator`"
+  },
+  "license": "MIT",
+  "installRequirements": "Included in MotionFoundry local Python `.venv`."
+}

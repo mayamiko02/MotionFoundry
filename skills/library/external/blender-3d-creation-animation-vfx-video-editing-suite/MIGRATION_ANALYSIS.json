@@ -1,0 +1,62 @@
+{
+  "stableId": "mf-ref-0014",
+  "originalRegistryId": "skill-1795954413526-d6a18b",
+  "name": "Blender \u2014 3D Creation, Animation, VFX & Video Editing Suite",
+  "folderName": "blender-3d-creation-animation-vfx-video-editing-suite",
+  "category": "github-repo",
+  "purpose": "Official mirror of Blender",
+  "sourceRepository": "blender/blender",
+  "upstreamOriginRepository": "blender/blender",
+  "sourceUrl": "https://github.com/blender/blender",
+  "author": "blender",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "GPL-3.0",
+  "licenseClass": "strong-copyleft",
+  "migrationDisposition": "external_reference_copyleft",
+  "dispositionReason": "Governed by strong copyleft (GPL-3.0). Source files are linked externally rather than embedded in the MIT-licensed MotionFoundry repository to prevent GPL copyleft contamination.",
+  "inputs": [
+    "Repository configuration / CLI arguments (upstream tool reference)"
+  ],
+  "outputs": [
+    "Upstream library or multi-skill collection artifacts"
+  ],
+  "dependencies": [
+    "pip:sphinx==9.1.0",
+    "pip:Jinja2==3.1.6",
+    "pip:Pygments==2.20.0",
+    "pip:docutils==0.22.4",
+    "pip:snowballstemmer==3.0.1",
+    "pip:requests==2.34.0",
+    "pip:furo==2025.12.19",
+    "pip:sphinx-basic-ng==1.0.0b2",
+    "pip:sphinx-copybutton==0.5.2",
+    "pip:requests"
+  ],
+  "runtimes": [
+    "Creative Host (BLEND)",
+    "Python"
+  ],
+  "hasSkillMd": false,
+  "markdownSections": [],
+  "helperScriptsCount": 1,
+  "helperScripts": [
+    "make.bat"
+  ],
+  "capabilities": [
+    "Category: github-repo",
+    "Repository metadata & architecture reference",
+    "Includes 1 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`.",
+    "Source files excluded from public repository due to licence terms; linked to upstream URL."
+  ],
+  "reverseEngineeringStatus": "reimplemented_and_tested_in_native_engine",
+  "nativeCandidacy": {
+    "candidacy": "already_reimplemented_in_native_mf",
+    "nativeSkillId": "mf-3d-turntable-visualizer",
+    "evidencePath": "scripts/py_creative_worker.py::cmd_animation_render_3d",
+    "rationale": "Headless 3D perspective turntable & glTF/OBJ export independently implemented in `mf-3d-turntable-visualizer`."
+  },
+  "duplicateReconciliation": null
+}

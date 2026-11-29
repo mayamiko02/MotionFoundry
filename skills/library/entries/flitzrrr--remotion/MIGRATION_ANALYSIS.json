@@ -1,0 +1,69 @@
+{
+  "stableId": "mf-ref-0537",
+  "originalRegistryId": "skill-1795954540202-ea7062",
+  "name": "remotion",
+  "folderName": "flitzrrr--remotion",
+  "category": "video-workflow",
+  "purpose": "Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text overlays",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "google-labs-code/stitch-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/google-stitch-skills/plugins/stitch-build/skills/remotion",
+  "author": "Google Labs",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source video/audio media path or composition parameters",
+    "CLI/script arguments for 1 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Edited video timeline, composition code, or rendered MP4/OTIO specification"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Stitch to Remotion Walkthrough Videos",
+    "Overview",
+    "Prerequisites",
+    "Retrieval and Networking",
+    "Step 1: Discover Available MCP Servers",
+    "Step 2: Retrieve Stitch Project Information",
+    "Step 3: Set Up Remotion Project",
+    "Video Composition Strategy",
+    "Architecture",
+    "Transition Effects"
+  ],
+  "helperScriptsCount": 1,
+  "helperScripts": [
+    "scripts/download-stitch-asset.sh"
+  ],
+  "capabilities": [
+    "Category: video-workflow",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 1 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": {
+    "baseSlug": "remotion",
+    "isDuplicateSlug": true,
+    "canonicalFolderName": "flitzrrr--remotion",
+    "role": "canonical_primary",
+    "peerFolderNames": [
+      "translator--remotion"
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "stableId": "mf-ref-0769",
+  "originalRegistryId": "skill-1795954540410-255bb6",
+  "name": "pptx-posters",
+  "folderName": "flitzrrr--pptx-posters",
+  "category": "documentation",
+  "purpose": "Creates and audits editable scientific posters in macro-free PowerPoint (.pptx) from author-approved local content and assets. Used when the requested deliverable is a PowerPoint research/conference poster and exact physical, printer, accessibility, provenance",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "K-Dense-AI/claude-scientific-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/scientific-skills/skills/pptx-posters",
+  "author": "K-Dense AI",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree",
+    "CLI/script arguments for 10 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "PPTX posters",
+    "Scope",
+    "Hard gates",
+    "Install exact generation dependencies",
+    "Establish requirements before layout",
+    "Build the manifest",
+    "Audit assets and palette before generation",
+    "Generate the PPTX",
+    "Run final technical audits",
+    "Manual PowerPoint and accessibility gate"
+  ],
+  "helperScriptsCount": 10,
+  "helperScripts": [
+    "scripts/_common.py",
+    "scripts/_manifest.py",
+    "scripts/_pptx.py",
+    "scripts/check_layout.py",
+    "scripts/check_palette.py",
+    "scripts/generate_poster.py",
+    "scripts/inspect_pptx.py",
+    "scripts/inventory_images.py",
+    "scripts/plan_export.py",
+    "scripts/validate_manifest.py"
+  ],
+  "capabilities": [
+    "Category: documentation",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 10 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

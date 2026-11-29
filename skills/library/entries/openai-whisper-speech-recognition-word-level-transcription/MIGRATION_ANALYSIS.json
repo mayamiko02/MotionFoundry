@@ -1,0 +1,71 @@
+{
+  "stableId": "mf-ref-0006",
+  "originalRegistryId": "skill-1795954487735-6a5968",
+  "name": "OpenAI Whisper \u2014 Speech Recognition & Word-Level Transcription",
+  "folderName": "openai-whisper-speech-recognition-word-level-transcription",
+  "category": "github-repo",
+  "purpose": "Robust Speech Recognition via Large-Scale Weak Supervision",
+  "sourceRepository": "openai/whisper",
+  "upstreamOriginRepository": "openai/whisper",
+  "sourceUrl": "https://github.com/openai/whisper",
+  "author": "openai",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Repository configuration / CLI arguments (upstream tool reference)"
+  ],
+  "outputs": [
+    "Upstream library or multi-skill collection artifacts"
+  ],
+  "dependencies": [
+    "pip:numba",
+    "pip:numpy",
+    "pip:torch",
+    "pip:tqdm",
+    "pip:more-itertools",
+    "pip:tiktoken",
+    "pip:triton>=2.0.0;platform_machine==\"x86_64\" and sys_platform==\"linux\" or sys_platform==\"linux2\""
+  ],
+  "runtimes": [
+    "Python",
+    "Python >=3.8"
+  ],
+  "hasSkillMd": false,
+  "markdownSections": [],
+  "helperScriptsCount": 14,
+  "helperScripts": [
+    "whisper/__init__.py",
+    "whisper/__main__.py",
+    "whisper/audio.py",
+    "whisper/decoding.py",
+    "whisper/model.py",
+    "whisper/timing.py",
+    "whisper/tokenizer.py",
+    "whisper/transcribe.py",
+    "whisper/triton_ops.py",
+    "whisper/utils.py",
+    "whisper/version.py",
+    "whisper/normalizers/__init__.py",
+    "whisper/normalizers/basic.py",
+    "whisper/normalizers/english.py"
+  ],
+  "capabilities": [
+    "Category: github-repo",
+    "Repository metadata & architecture reference",
+    "Includes 14 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "upstream_engine_or_catalogue_repo",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Parent upstream repository index/reference rather than a single atomic skill."
+  },
+  "duplicateReconciliation": null
+}

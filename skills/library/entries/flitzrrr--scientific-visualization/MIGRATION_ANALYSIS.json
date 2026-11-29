@@ -1,0 +1,70 @@
+{
+  "stableId": "mf-ref-0803",
+  "originalRegistryId": "skill-1795954540442-4b503f",
+  "name": "scientific-visualization",
+  "folderName": "flitzrrr--scientific-visualization",
+  "category": "motion-template",
+  "purpose": "Creates and audits truthful, accessible, publication-ready scientific figures with Matplotlib, Seaborn, or Plotly. Use it for figure design, multi-panel layouts, uncertainty and missing-data displays, color/contrast review, image metadata validation, and journ",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "K-Dense-AI/claude-scientific-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/scientific-skills/skills/scientific-visualization",
+  "author": "K-Dense AI",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree",
+    "CLI/script arguments for 8 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Scientific Visualization",
+    "Non-negotiable guardrails",
+    "Workflow",
+    "1. Define the evidence and destination",
+    "2. Choose an honest encoding",
+    "3. Design accessibility in, not after",
+    "4. Implement with scoped styles",
+    "5. Export explicitly and record provenance",
+    "6. Inspect, compare, and review",
+    "Pinned snapshot"
+  ],
+  "helperScriptsCount": 8,
+  "helperScripts": [
+    "assets/color_palettes.py",
+    "scripts/_common.py",
+    "scripts/export_plan.py",
+    "scripts/figure_export.py",
+    "scripts/image_metadata.py",
+    "scripts/palette_audit.py",
+    "scripts/style_presets.py",
+    "scripts/style_preview.py"
+  ],
+  "capabilities": [
+    "Category: motion-template",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 8 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

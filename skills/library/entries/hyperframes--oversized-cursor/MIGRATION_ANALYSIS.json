@@ -1,0 +1,54 @@
+{
+  "stableId": "mf-ref-0191",
+  "originalRegistryId": "skill-1795954432114-81ebb5",
+  "name": "oversized-cursor",
+  "folderName": "hyperframes--oversized-cursor",
+  "category": "animation-tool",
+  "purpose": "House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a pointer-led action, when kicking off a UI scene, when igniting a morph/transition/typing run with a click, or when a scene reads as static, ",
+  "sourceRepository": "heygen-com/hyperframes",
+  "upstreamOriginRepository": "heygen-com/hyperframes",
+  "sourceUrl": "https://github.com/heygen-com/hyperframes/tree/HEAD/.claude/skills/oversized-cursor",
+  "author": "heygen-com",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source video/audio media path or composition parameters"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Edited video timeline, composition code, or rendered MP4/OTIO specification"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Oversized Cursor \u2014 the eye-carrier",
+    "Size & look (house convention)",
+    "Entry law \u2014 physical, never revealed",
+    "Tip-targeting & the click tap",
+    "The click IGNITES the next beat",
+    "Exit law & cross-scene handoff",
+    "Checklist"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: animation-tool",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

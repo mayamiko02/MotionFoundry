@@ -1,0 +1,94 @@
+{
+  "stableId": "mf-ref-0001",
+  "originalRegistryId": "skill-1795954539954-c9875d",
+  "name": "Agent Skills Hub (@flitzrrr/agent-skills) \u2014 Multi-Agent Catalog & Skills",
+  "folderName": "agent-skills-hub-flitzrrr-agent-skills-multi-agent-catalog-skills",
+  "category": "github-repo",
+  "purpose": "Curated collection of AI agent skills for Antigravity, Claude Code, OpenCode & similar AI coding assistants",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "flitzrrr/agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills",
+  "author": "flitzrrr",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Repository configuration / CLI arguments (upstream tool reference)"
+  ],
+  "outputs": [
+    "Upstream library or multi-skill collection artifacts"
+  ],
+  "dependencies": [
+    "npm:yaml@2.8.2",
+    "npm:htm@^3.1.1",
+    "npm:ink@^4.4.1",
+    "npm:ink-text-input@^5.0.1",
+    "npm:react@^18.3.1",
+    "npm:yaml@^2.8.3",
+    "pip:beautifulsoup4>=4.12",
+    "pip:lxml>=5.0",
+    "pip:requests>=2.31",
+    "npm:@types/node@^22.0.0",
+    "npm:gray-matter@^4.0.3",
+    "npm:tar@^7.5.15",
+    "npm:tsx@^4.21.0",
+    "npm:typescript@^6.0.0",
+    "npm:vitest@^4.1.4",
+    "npm:yaml@2.9.0"
+  ],
+  "runtimes": [
+    "Node.js",
+    "Python",
+    "Node >=14.16.0",
+    "Python >=3.10",
+    "Python >=3.13"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Skill: Dispatch Parallel Agents",
+    "When to Use",
+    "Execution Model",
+    "Roles",
+    "Workflow",
+    "Step 1: Identify Independent Domains",
+    "Step 2: Craft Agent Prompts",
+    "Step 3: Dispatch",
+    "Step 4: Review and Integrate",
+    "Rules"
+  ],
+  "helperScriptsCount": 14,
+  "helperScripts": [
+    "bin/build-catalog.js",
+    "bin/cli.js",
+    "bin/rebuild-symlinks.js",
+    "bin/sync-docs.js",
+    "bin/sync-skills.sh",
+    "bin/test-cli.js",
+    "bin/update-wiki.js",
+    "skills/execute-work-package/scripts/start-l4l-oci.sh",
+    "skills/product-description-seo/scripts/analyze_catalog.py",
+    "skills/product-description-seo/scripts/check_quality.py",
+    "skills/product-description-seo/scripts/extract_category.py",
+    "skills/product-description-seo/scripts/track_progress.py",
+    "skills/product-description-seo/scripts/update_catalog.py",
+    "skills/product-description-seo/scripts/validate_json.py"
+  ],
+  "capabilities": [
+    "Category: github-repo",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 14 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "upstream_engine_or_catalogue_repo",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Parent upstream repository index/reference rather than a single atomic skill."
+  },
+  "duplicateReconciliation": null
+}

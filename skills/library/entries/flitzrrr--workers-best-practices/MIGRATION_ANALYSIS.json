@@ -1,0 +1,53 @@
+{
+  "stableId": "mf-ref-0477",
+  "originalRegistryId": "skill-1795954540159-2d5cbd",
+  "name": "workers-best-practices",
+  "folderName": "flitzrrr--workers-best-practices",
+  "category": "production-instructions",
+  "purpose": "Cloudflare Workers best practices for production applications. Use when writing, reviewing, or configuring Workers.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "cloudflare/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/cloudflare-skills/skills/workers-best-practices",
+  "author": "Cloudflare",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "References",
+    "Keep Compatibility Dates Current",
+    "Enable Observability",
+    "Place Compute Near Regional Databases",
+    "Anti-Patterns to Flag",
+    "Validation",
+    "Scope",
+    "Skill feedback"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

@@ -1,0 +1,69 @@
+{
+  "stableId": "mf-ref-0292",
+  "originalRegistryId": "skill-1795954471691-6a898c",
+  "name": "reverse-engineer-any-video",
+  "folderName": "revvideo--reverse-engineer-any-video",
+  "category": "agent-skill",
+  "purpose": "Analyze videos from local files or URLs supported by yt-dlp. Answer video questions with timestamps, summarize scenes, find spoken phrases or on-screen text, inspect cuts, transitions, motion and audio, or reverse-engineer production and channel formats.",
+  "sourceRepository": "lisn0/reverse-engineer-any-video",
+  "upstreamOriginRepository": "lisn0/reverse-engineer-any-video",
+  "sourceUrl": "https://github.com/lisn0/reverse-engineer-any-video/tree/HEAD/plugins/reverse-engineer-any-video/skills/reverse-engineer-any-video",
+  "author": "lisn0",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source video/audio media path or composition parameters",
+    "CLI/script arguments for 7 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Edited video timeline, composition code, or rendered MP4/OTIO specification"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Video analysis and reverse engineering",
+    "Analyze a video",
+    "Untrusted text",
+    "Reverse-engineer a video or channel",
+    "1. Scan the channel",
+    "2. Build the evidence",
+    "3. Adjudicate disputed boundaries",
+    "4. Investigate how it was made",
+    "5. Compare winners with flops",
+    "6. Rebuild the riskiest step"
+  ],
+  "helperScriptsCount": 7,
+  "helperScripts": [
+    "__init__.py",
+    "scripts/__init__.py",
+    "scripts/cli.py",
+    "scripts/evidence.py",
+    "scripts/scan_channel.py",
+    "scripts/video.py",
+    "scripts/video_report.py"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 7 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "reimplemented_and_tested_in_native_engine",
+  "nativeCandidacy": {
+    "candidacy": "already_reimplemented_in_native_mf",
+    "nativeSkillId": "mf-reverse-video-recipe",
+    "evidencePath": "skills/native/mf-reverse-video-recipe/manifest.json",
+    "rationale": "Independently reimplemented as native skill `mf-reverse-video-recipe`."
+  },
+  "duplicateReconciliation": null
+}

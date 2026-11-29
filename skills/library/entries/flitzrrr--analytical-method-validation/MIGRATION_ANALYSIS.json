@@ -1,0 +1,70 @@
+{
+  "stableId": "mf-ref-0661",
+  "originalRegistryId": "skill-1795954540304-bb3347",
+  "name": "analytical-method-validation",
+  "folderName": "flitzrrr--analytical-method-validation",
+  "category": "agent-skill",
+  "purpose": "Plans, executes, and documents validation, verification, and transfer of analytical procedures under the governing framework - ICH Q2(R2) and Q14, USP <1220>/<1225>/<1226>, ICH M10 bioanalytical, CLSI EP, or ISO/IEC 17025. Use for HPLC, LC-MS/MS, GC, CE, ICP-M",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "K-Dense-AI/claude-scientific-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/scientific-skills/skills/analytical-method-validation",
+  "author": "K-Dense AI",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source video/audio media path or composition parameters",
+    "CLI/script arguments for 8 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Edited video timeline, composition code, or rendered MP4/OTIO specification"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Analytical Method Validation",
+    "When to use",
+    "The two rules",
+    "Scope",
+    "Copyright boundary",
+    "Frameworks",
+    "Scripts",
+    "Workflow",
+    "1. Fix the framework and the required characteristics",
+    "2. Generate the protocol and fill in the criteria"
+  ],
+  "helperScriptsCount": 8,
+  "helperScripts": [
+    "scripts/_catalog.py",
+    "scripts/_common.py",
+    "scripts/check_accuracy_precision.py",
+    "scripts/check_bioanalytical_run.py",
+    "scripts/check_detection_limits.py",
+    "scripts/check_response.py",
+    "scripts/compare_methods.py",
+    "scripts/plan_validation.py"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 8 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

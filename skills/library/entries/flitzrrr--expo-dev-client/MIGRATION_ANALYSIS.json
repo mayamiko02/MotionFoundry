@@ -1,0 +1,57 @@
+{
+  "stableId": "mf-ref-0493",
+  "originalRegistryId": "skill-1795954540169-f2bbe3",
+  "name": "expo-dev-client",
+  "folderName": "flitzrrr--expo-dev-client",
+  "category": "agent-skill",
+  "purpose": "Build and distribute Expo development clients locally or via TestFlight for internal testing. For production TestFlight releases and store submission, use the eas-app-stores skill.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "expo/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/expo-skills/plugins/expo/skills/expo-dev-client",
+  "author": "Expo",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Important: When Development Clients Are Needed",
+    "EAS Configuration",
+    "Building for TestFlight",
+    "Building Locally",
+    "iOS (requires Xcode)",
+    "Android",
+    "Installing Local Builds",
+    "Find the .app in the .tar.gz output",
+    "Use Xcode Devices window or ideviceinstaller",
+    "Building for Specific Platform"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

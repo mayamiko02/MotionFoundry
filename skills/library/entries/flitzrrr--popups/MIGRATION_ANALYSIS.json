@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0624",
+  "originalRegistryId": "skill-1795954540277-c988a0",
+  "name": "popups",
+  "folderName": "flitzrrr--popups",
+  "category": "agent-skill",
+  "purpose": "When the user wants to create or improve popups, modals, slide-ins, sticky bars, and banners, or asks whether one will help or annoy and when to show it: exit intent, email capture, scroll and time triggers, announcements. For forms and pages outside popups, s",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "coreyhaines31/marketingskills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/marketingskills/skills/popups",
+  "author": "Corey Haines",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Popup CRO",
+    "Initial Assessment",
+    "Core Principles",
+    "1. Timing Is Everything",
+    "2. Value Must Be Obvious",
+    "3. Respect the User",
+    "Trigger Strategies",
+    "Time-Based",
+    "Scroll-Based",
+    "Exit Intent"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

@@ -1,0 +1,70 @@
+{
+  "stableId": "mf-ref-0146",
+  "originalRegistryId": "skill-1795954369509-939ab4",
+  "name": "ck:skill-creator",
+  "folderName": "translator--skill-creator",
+  "category": "agent-skill",
+  "purpose": "Create or update Claude skills with eval-driven iteration. Use for new skills, skill scripts, references, benchmark optimization, description optimization, eval testing, extending Claude",
+  "sourceRepository": "phuc-nt/my-translator",
+  "upstreamOriginRepository": "phuc-nt/my-translator",
+  "sourceUrl": "https://github.com/phuc-nt/my-translator/tree/HEAD/.opencode/skills/skill-creator",
+  "author": "phuc-nt",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 1 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Skill Creator",
+    "Core Principles",
+    "Quick Reference",
+    "Skill Structure",
+    "Creation Workflow",
+    "Eval & Testing (CRITICAL)",
+    "Description Optimization",
+    "\u274c Undertriggers",
+    "\u2705 Triggers reliably",
+    "Benchmark Optimization"
+  ],
+  "helperScriptsCount": 1,
+  "helperScripts": [
+    "eval-viewer/generate_review.py"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 1 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": {
+    "baseSlug": "skill-creator",
+    "isDuplicateSlug": true,
+    "canonicalFolderName": "translator--skill-creator",
+    "role": "canonical_primary",
+    "peerFolderNames": [
+      "opencode--skill-creator",
+      "flitzrrr--skill-creator"
+    ]
+  }
+}

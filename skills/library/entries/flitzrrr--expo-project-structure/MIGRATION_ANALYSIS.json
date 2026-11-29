@@ -1,0 +1,54 @@
+{
+  "stableId": "mf-ref-0499",
+  "originalRegistryId": "skill-1795954540172-3d4095",
+  "name": "expo-project-structure",
+  "folderName": "flitzrrr--expo-project-structure",
+  "category": "agent-skill",
+  "purpose": "Folder structure for a new Expo app. Use when scaffolding or laying out a new Expo project with Expo Router, or deciding where a file should live in one. For new projects only \u2014 never restructure an existing app to match.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "expo/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/expo-skills/plugins/expo/skills/expo-project-structure",
+  "author": "Expo",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Expo Project Structure",
+    "`src/` and `src/app`",
+    "components/ \u2014 reusable UI",
+    "screens/ \u2014 screen bodies",
+    "server/ + app/api/ \u2014 separate server code",
+    "Platform-specific code",
+    "Colocate styles and tests",
+    "AI and config files",
+    "Submitting Feedback"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

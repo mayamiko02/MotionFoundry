@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0861",
+  "originalRegistryId": "skill-1795954540486-f087af",
+  "name": "c-review",
+  "folderName": "flitzrrr--c-review",
+  "category": "production-instructions",
+  "purpose": "Performs comprehensive C/C++ security review for memory corruption, integer overflows, race conditions, and platform-specific vulnerabilities. Use when auditing native C/C++ applications, reviewing daemons or services for memory safety, or hunting integer over",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "trailofbits/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/trailofbits-skills/plugins/c-review/skills/c-review",
+  "author": "Trail of Bits",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "CC-BY-SA-4.0",
+  "licenseClass": "sharealike-content",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "CC BY-SA 4.0 permits verbatim redistribution of unmodified skill documentation in its isolated directory with upstream attribution preserved.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "C/C++ Security Review",
+    "Phase 0 \u2014 Parameters",
+    "Phase 1 \u2014 Resolve paths",
+    "The workflow cannot call Date.now(), so the timestamp is made here.",
+    "A Workflow script has no filesystem APIs, and `assemble_findings.py` resolves `--scope`",
+    "against ITS OWN cwd. Resolve it once here and pass BOTH spellings, or the workflow strips",
+    "`src/` from a finding's path while the assembler strips `/repo/src/`, and the two disagree",
+    "about which findings are duplicates of each other.",
+    "Phase 2 \u2014 Run the workflow",
+    "Phase 3 \u2014 Return the report"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

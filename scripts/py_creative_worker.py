@@ -942,11 +942,267 @@ def cmd_reverse_analyze_image(spec):
     }
 
 
+def cmd_video_trim_silences(spec):
+    """
+    Clean-room native MotionFoundry implementation inspired by reverse engineering `herk--cut-silences`:
+    1. Runs FFmpeg `silencedetect` at configurable noise dB & minimum duration.
+    2. Computes speech/active segments with configurable pre/post breath padding.
+    3. Concatenates active segments cleanly into an H.264/AAC MP4 + writes an OpenTimelineIO (.otio) timeline.
+    """
+    inp_path = spec["inputAbsPath"]
+    out_mp4 = spec["outputAbsPath"]
+    out_otio = spec["outputOtioAbsPath"]
+    noise_db = float(spec.get("noiseDb", -34.0))
+    min_silence_sec = max(0.1, float(spec.get("minSilenceSec", 0.35)))
+    pad_sec = max(0.0, float(spec.get("paddingSec", 0.06)))
+
+    emit_progress(15, f"Scanning audio track for silence intervals (threshold {noise_db} dB, min {min_silence_sec}s)...")
+
+    # Probe duration, dimensions, fps via OpenCV
+    cap = cv2.VideoCapture(inp_path)
+    if not cap.isOpened():
+        raise RuntimeError(f"Cannot open video file: {inp_path}")
+    fps = cap.get(cv2.CAP_PROP_FPS) or 25.0
+    frame_count = max(1, int(cap.get(cv2.CAP_PROP_FRAME_COUNT) or 1))
+    total_dur = frame_count / fps
+    w = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH) or 640)
+    h = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT) or 360)
+    cap.release()
+
+    det = subprocess.run(
+        [
+            FFMPEG,
+            "-hide_banner",
+            "-i",
+            inp_path,
+            "-af",
+            f"silencedetect=noise={noise_db}dB:d={min_silence_sec}",
+            "-f",
+            "null",
+            "-",
+        ],
+        capture_output=True,
+        text=True,
+    )
+    stderr_txt = det.stderr or ""
+
+    silences = []
+    cur_start = None
+    for line in stderr_txt.splitlines():
+        if "silence_start:" in line:
+            try:
+                cur_start = float(line.split("silence_start:")[1].strip().split()[0])
+            except Exception:
+                cur_start = None
+        elif "silence_end:" in line and cur_start is not None:
+            try:
+                s_end = float(line.split("silence_end:")[1].strip().split("|")[0].strip())
+                silences.append((max(0.0, cur_start), min(total_dur, s_end)))
+            except Exception:
+                pass
+            cur_start = None
+    if cur_start is not None and cur_start < total_dur:
+        silences.append((max(0.0, cur_start), total_dur))
+
+    # Invert silences -> active speech/sound segments with breath padding
+    active_raw = []
+    cursor = 0.0
+    for s0, s1 in silences:
+        seg_end = min(total_dur, s0 + pad_sec)
+        if seg_end - cursor >= 0.08:
+            active_raw.append((cursor, seg_end))
+        cursor = max(cursor, max(0.0, s1 - pad_sec))
+    if total_dur - cursor >= 0.08:
+        active_raw.append((cursor, total_dur))
+
+    # Merge overlapping padded intervals; fallback to full clip if clip is 100% silent
+    kept_segments = []
+    for a0, a1 in active_raw:
+        if kept_segments and a0 <= kept_segments[-1][1] + 0.03:
+            kept_segments[-1] = (kept_segments[-1][0], max(kept_segments[-1][1], a1))
+        else:
+            kept_segments.append((round(a0, 3), round(a1, 3)))
+    if not kept_segments:
+        kept_segments = [(0.0, round(total_dur, 3))]
+
+    emit_progress(55, f"Assembling {len(kept_segments)} active segment(s) and exporting OpenTimelineIO timeline...")
+
+    # Check if input actually has an audio stream
+    has_audio = "Audio:" in stderr_txt
+    os.makedirs(os.path.dirname(out_mp4), exist_ok=True)
+    os.makedirs(os.path.dirname(out_otio), exist_ok=True)
+
+    filter_parts = []
+    concat_inputs = []
+    for i, (st, en) in enumerate(kept_segments):
+        filter_parts.append(f"[0:v]trim=start={st}:end={en},setpts=PTS-STARTPTS[v{i}]")
+        if has_audio:
+            filter_parts.append(f"[0:a]atrim=start={st}:end={en},asetpts=PTS-STARTPTS[a{i}]")
+            concat_inputs.append(f"[v{i}][a{i}]")
+        else:
+            concat_inputs.append(f"[v{i}]")
+
+    if has_audio:
+        filter_parts.append(f"{''.join(concat_inputs)}concat=n={len(kept_segments)}:v=1:a=1[outv][outa]")
+        cmd = [
+            FFMPEG, "-y", "-i", inp_path,
+            "-filter_complex", ";".join(filter_parts),
+            "-map", "[outv]", "-map", "[outa]",
+            "-c:v", "libx264", "-preset", "fast", "-crf", "20", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out_mp4
+        ]
+    else:
+        filter_parts.append(f"{''.join(concat_inputs)}concat=n={len(kept_segments)}:v=1:a=0[outv]")
+        cmd = [
+            FFMPEG, "-y", "-i", inp_path,
+            "-filter_complex", ";".join(filter_parts),
+            "-map", "[outv]",
+            "-c:v", "libx264", "-preset", "fast", "-crf", "20", "-pix_fmt", "yuv420p",
+            "-movflags", "+faststart", out_mp4
+        ]
+
+    res_enc = subprocess.run(cmd, capture_output=True, text=True)
+    if res_enc.returncode != 0:
+        raise RuntimeError(f"FFmpeg silence trim failed: {(res_enc.stderr or '')[-600:]}")
+
+    # Write OpenTimelineIO (.otio) timeline of kept cuts
+    tl = otio.schema.Timeline(name=os.path.splitext(os.path.basename(out_mp4))[0])
+    v_track = otio.schema.Track(name="V1_JumpCuts", kind=otio.schema.TrackKind.Video)
+    for idx_seg, (st, en) in enumerate(kept_segments, start=1):
+        dur_seg = max(0.04, en - st)
+        clip = otio.schema.Clip(
+            name=f"Speech_Cut_{idx_seg:02d}",
+            media_reference=otio.schema.ExternalReference(target_url=os.path.basename(inp_path)),
+            source_range=otio.opentime.TimeRange(
+                start_time=otio.opentime.from_seconds(st, fps),
+                duration=otio.opentime.from_seconds(dur_seg, fps),
+            ),
+        )
+        v_track.append(clip)
+    tl.tracks.append(v_track)
+    otio.adapters.write_to_file(tl, out_otio)
+
+    new_dur = round(sum(en - st for st, en in kept_segments), 3)
+    removed_sec = round(max(0.0, total_dur - new_dur), 3)
+
+    return {
+        "outputAbsPath": out_mp4,
+        "outputOtioAbsPath": out_otio,
+        "originalDurationSec": round(total_dur, 3),
+        "trimmedDurationSec": new_dur,
+        "removedSilenceSec": removed_sec,
+        "detectedSilenceCount": len(silences),
+        "keptSegmentCount": len(kept_segments),
+        "keptSegments": [{"startSec": st, "endSec": en, "durationSec": round(en - st, 3)} for st, en in kept_segments],
+        "width": w,
+        "height": h,
+        "fps": round(fps, 3),
+        "sizeBytes": os.path.getsize(out_mp4),
+    }
+
+
+def cmd_animation_render_gif_badge(spec):
+    """
+    Clean-room native MotionFoundry implementation inspired by reverse engineering
+    `flitzrrr--slack-gif-creator` / `opencode--slack-gif-creator`:
+    Synthesizes crisp anti-aliased animated GIF micro-badges (< 2 MB, Slack/Discord/GitHub ready)
+    with cubic-eased pulse/bounce/kinetic typography + custom 256-colour adaptive palette quantization.
+    """
+    out_gif = spec["outputAbsPath"]
+    W = max(96, min(640, int(spec.get("width", 256))))
+    H = max(96, min(640, int(spec.get("height", 256))))
+    fps = max(8, min(30, int(spec.get("fps", 15))))
+    dur = max(0.8, min(6.0, float(spec.get("durationSec", 1.6))))
+    total_frames = max(8, int(round(dur * fps)))
+
+    bg = hex_to_rgb(spec.get("backgroundColor", "#0D0F17"))
+    fg = hex_to_rgb(spec.get("foregroundColor", "#FFFFFF"))
+    acc = hex_to_rgb(spec.get("accentColor", "#EC268A"))
+    label = str(spec.get("label", "SHIP IT")).upper()[:18]
+    sublabel = str(spec.get("sublabel", "v2.0 READY"))[:24]
+    style = str(spec.get("style", "pulse_ring"))
+
+    f_main = load_font("display", max(20, int(min(W, H) * 0.17)))
+    f_sub = load_font("mono", max(11, int(min(W, H) * 0.075)))
+
+    emit_progress(25, f"Synthesizing {total_frames} anti-aliased GIF frames ({W}x{H} @ {fps}fps)...")
+    frames = []
+    ss = 2  # 2x supersampling for crisp vector-grade edges
+    SW, SH = W * ss, H * ss
+    f_main_ss = load_font("display", max(40, int(min(SW, SH) * 0.17)))
+    f_sub_ss = load_font("mono", max(22, int(min(SW, SH) * 0.075)))
+
+    for fi in range(total_frames):
+        phase = fi / float(total_frames)
+        pulse = 0.5 - 0.5 * math.cos(2.0 * math.pi * phase)  # seamless loop 0 -> 1 -> 0
+        canvas = Image.new("RGB", (SW, SH), bg)
+        d = ImageDraw.Draw(canvas)
+        cx, cy = SW // 2, SH // 2
+
+        # Outer subtle frame
+        pad = int(min(SW, SH) * 0.06)
+        border_col = tuple(int(bg[i] * 0.72 + acc[i] * 0.28) for i in range(3))
+        d.rounded_rectangle([pad, pad, SW - pad, SH - pad], radius=int(min(SW, SH) * 0.14), outline=border_col, width=4)
+
+        if style == "radar_sweep":
+            r_ring = int(min(SW, SH) * 0.36)
+            deg = int(phase * 360)
+            d.arc([cx - r_ring, cy - r_ring, cx + r_ring, cy + r_ring], start=deg, end=deg + 140, fill=acc, width=10)
+        else:
+            r_ring = int(min(SW, SH) * (0.28 + 0.09 * pulse))
+            ring_col = tuple(int(acc[i] * (0.55 + 0.45 * pulse) + bg[i] * (0.45 - 0.45 * pulse)) for i in range(3))
+            d.ellipse([cx - r_ring, cy - r_ring, cx + r_ring, cy + r_ring], outline=ring_col, width=8)
+
+        # Kinetic bounce offset for main label
+        y_off = int(-10 * math.sin(2.0 * math.pi * phase))
+        bb = d.textbbox((0, 0), label, font=f_main_ss)
+        tw, th = bb[2] - bb[0], bb[3] - bb[1]
+        d.text((cx - tw // 2, cy - th // 2 - int(SH * 0.05) + y_off), label, font=f_main_ss, fill=fg)
+
+        # Sub-badge pill
+        sbb = d.textbbox((0, 0), sublabel, font=f_sub_ss)
+        stw, sth = sbb[2] - sbb[0], sbb[3] - sbb[1]
+        py = cy + int(SH * 0.17)
+        d.rounded_rectangle(
+            [cx - stw // 2 - 18, py - 8, cx + stw // 2 + 18, py + sth + 12],
+            radius=14,
+            fill=acc,
+        )
+        d.text((cx - stw // 2, py), sublabel, font=f_sub_ss, fill=(255, 255, 255))
+
+        down = canvas.resize((W, H), Image.Resampling.LANCZOS)
+        quant = down.quantize(colors=128, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
+        frames.append(quant)
+
+    os.makedirs(os.path.dirname(out_gif), exist_ok=True)
+    frame_ms = max(20, int(round(1000.0 / fps)))
+    frames[0].save(
+        out_gif,
+        save_all=True,
+        append_images=frames[1:],
+        duration=frame_ms,
+        loop=0,
+        optimize=True,
+    )
+
+    return {
+        "outputAbsPath": out_gif,
+        "width": W,
+        "height": H,
+        "fps": fps,
+        "frames": total_frames,
+        "durationSec": round(total_frames * frame_ms / 1000.0, 3),
+        "sizeBytes": os.path.getsize(out_gif),
+    }
+
+
 COMMANDS = {
     "video_compose_reel": cmd_video_compose_reel,
     "video_transcode": cmd_video_transcode,
+    "video_trim_silences": cmd_video_trim_silences,
     "design_render_raster": cmd_design_render_raster,
     "animation_render_2d": cmd_animation_render_2d,
+    "animation_render_gif_badge": cmd_animation_render_gif_badge,
     "audio_process": cmd_audio_process,
     "reverse_analyze_video": cmd_reverse_analyze_video,
     "reverse_analyze_image": cmd_reverse_analyze_image,

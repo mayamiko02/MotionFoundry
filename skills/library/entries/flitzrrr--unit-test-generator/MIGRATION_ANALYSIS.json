@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0303",
+  "originalRegistryId": "skill-1795954540015-8376cb",
+  "name": "unit-test-generator",
+  "folderName": "flitzrrr--unit-test-generator",
+  "category": "agent-skill",
+  "purpose": "Automatically generate unit tests based on source code, supporting multiple languages and testing frameworks.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "JackyST0/awesome-agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/JackyST0-awesome-agent-skills/examples/unit-test-generator",
+  "author": "JackyST0",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "CC0-1.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Unit Test Generator",
+    "When to Use",
+    "Instructions",
+    "\u5206\u6790\u6b65\u9aa4 / Analysis Steps",
+    "\u652f\u6301\u7684\u8bed\u8a00\u548c\u6846\u67b6 / Supported Languages",
+    "\u6d4b\u8bd5\u7c7b\u578b / Test Types",
+    "\u8f93\u51fa\u683c\u5f0f / Output Format",
+    "\u5355\u5143\u6d4b\u8bd5\u751f\u6210\u62a5\u544a / Unit Test Generation Report",
+    "\u5206\u6790\u6982\u8ff0 / Analysis Summary",
+    "\u751f\u6210\u7684\u6d4b\u8bd5 / Generated Tests"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

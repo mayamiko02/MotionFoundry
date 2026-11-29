@@ -1,0 +1,65 @@
+{
+  "stableId": "mf-ref-0725",
+  "originalRegistryId": "skill-1795954540365-b43147",
+  "name": "latex-posters",
+  "folderName": "flitzrrr--latex-posters",
+  "category": "documentation",
+  "purpose": "Creates research posters in LaTeX using beamerposter, tikzposter, or baposter. Use for conference posters, academic presentations, multi-column scientific layouts, figure integration, typography, compilation, and PDF preflight.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "K-Dense-AI/claude-scientific-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/scientific-skills/skills/latex-posters",
+  "author": "K-Dense AI",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree",
+    "CLI/script arguments for 3 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "LaTeX Research Posters",
+    "Choose the poster package",
+    "Workflow",
+    "1. Establish the scientific content and output requirements",
+    "2. Prepare and review figures",
+    "From the skill root; save project output outside the installed skill directory.",
+    "Illustrative paid call, not executed during this review.",
+    "3. Create the layout",
+    "4. Compile and inspect the actual PDF",
+    "5. Proof and deliver"
+  ],
+  "helperScriptsCount": 3,
+  "helperScripts": [
+    "scripts/generate_schematic.py",
+    "scripts/generate_schematic_ai.py",
+    "scripts/review_poster.sh"
+  ],
+  "capabilities": [
+    "Category: documentation",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 3 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

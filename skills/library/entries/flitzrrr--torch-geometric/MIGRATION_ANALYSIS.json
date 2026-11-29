@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0822",
+  "originalRegistryId": "skill-1795954540457-1b590f",
+  "name": "torch-geometric",
+  "folderName": "flitzrrr--torch-geometric",
+  "category": "agent-skill",
+  "purpose": "Supports PyTorch Geometric (PyG) graph neural networks \u2014 node/link/graph classification, message passing (GCN, GAT, GraphSAGE, GIN), heterogeneous graphs, neighbor sampling, and custom datasets. Use when working with torch_geometric, not for general NetworkX a",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "K-Dense-AI/claude-scientific-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/scientific-skills/skills/torch-geometric",
+  "author": "K-Dense AI",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "PyTorch Geometric (PyG)",
+    "Installation",
+    "Install the PyTorch build for your platform from https://pytorch.org/get-started/locally/",
+    "Core Concepts",
+    "Graph Data: `Data` and `HeteroData`",
+    "If edges are [[src1, dst1], [src2, dst2], ...] \u2014 transpose first:",
+    "Datasets",
+    "Single-graph node classification (Cora, Citeseer, Pubmed)",
+    "Multi-graph classification (ENZYMES, MUTAG, IMDB-BINARY, etc.)",
+    "dataset[0], dataset[1], ... are individual graphs"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

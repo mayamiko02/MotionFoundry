@@ -1,0 +1,57 @@
+{
+  "stableId": "mf-ref-0549",
+  "originalRegistryId": "skill-1795954540221-bae078",
+  "name": "taste-design",
+  "folderName": "flitzrrr--taste-design",
+  "category": "motion-template",
+  "purpose": "Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-generic UI standards \u2014 strict typography, calibrated color, asymmetric layouts, perpetual micro-motion, and hardware-accelerated performance.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "google-labs-code/stitch-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/google-stitch-skills/plugins/stitch-utilities/skills/taste-design",
+  "author": "Google Labs",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Stitch Design Taste \u2014 Semantic Design System Skill",
+    "Overview",
+    "Prerequisites",
+    "The Goal",
+    "Analysis & Synthesis Instructions",
+    "1. Define the Atmosphere",
+    "2. Map the Color Palette",
+    "3. Establish Typography Rules",
+    "4. Define the Hero Section",
+    "5. Describe Component Stylings"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: motion-template",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

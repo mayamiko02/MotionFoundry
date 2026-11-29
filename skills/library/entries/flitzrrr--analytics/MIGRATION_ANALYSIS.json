@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0592",
+  "originalRegistryId": "skill-1795954540252-ccf98b",
+  "name": "analytics",
+  "folderName": "flitzrrr--analytics",
+  "category": "agent-skill",
+  "purpose": "When the user wants to set up or audit analytics, or asks whether a metric or number is calculated right, what to track, or how to name events: tracking plans, GA4, GTM, Mixpanel, PostHog, UTMs. Rate metrics divide matching closed windows, never full-period sp",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "coreyhaines31/marketingskills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/marketingskills/skills/analytics",
+  "author": "Corey Haines",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Analytics Tracking",
+    "Initial Assessment",
+    "Core Principles",
+    "1. Track for Decisions, Not Data",
+    "2. Start with the Questions",
+    "3. Name Things Consistently",
+    "4. Maintain Data Quality",
+    "5. Compute, Don't Eyeball",
+    "6. Match Observation Windows",
+    "7. Recommend Against the Stated Goal"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

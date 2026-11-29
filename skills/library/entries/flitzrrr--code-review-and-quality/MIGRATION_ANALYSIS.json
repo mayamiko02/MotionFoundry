@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0405",
+  "originalRegistryId": "skill-1795954540080-35c92d",
+  "name": "code-review-and-quality",
+  "folderName": "flitzrrr--code-review-and-quality",
+  "category": "production-instructions",
+  "purpose": "Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human. Use when you need to assess code quality across multiple dimensions before it enters the main branch. Use when asked to revi",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "addyosmani/agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/addyosmani-agent-skills/skills/code-review-and-quality",
+  "author": "Addy Osmani",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Code Review and Quality",
+    "Overview",
+    "When to Use",
+    "The Five-Axis Review",
+    "1. Correctness",
+    "2. Readability & Simplicity",
+    "3. Architecture",
+    "4. Security",
+    "5. Performance",
+    "Structural Remedies"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

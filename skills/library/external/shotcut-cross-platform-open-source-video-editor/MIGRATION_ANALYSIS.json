@@ -1,0 +1,47 @@
+{
+  "stableId": "mf-ref-0002",
+  "originalRegistryId": "skill-1795954506060-575d38",
+  "name": "Shotcut \u2014 Cross-Platform Open-Source Video Editor",
+  "folderName": "shotcut-cross-platform-open-source-video-editor",
+  "category": "github-repo",
+  "purpose": "cross-platform (Qt), open-source (GPLv3) video editor",
+  "sourceRepository": "mltframework/shotcut",
+  "upstreamOriginRepository": "mltframework/shotcut",
+  "sourceUrl": "https://github.com/mltframework/shotcut",
+  "author": "mltframework",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "GPL-3.0",
+  "licenseClass": "strong-copyleft",
+  "migrationDisposition": "external_reference_copyleft",
+  "dispositionReason": "Governed by strong copyleft (GPL-3.0). Source files are linked externally rather than embedded in the MIT-licensed MotionFoundry repository to prevent GPL copyleft contamination.",
+  "inputs": [
+    "Repository configuration / CLI arguments (upstream tool reference)"
+  ],
+  "outputs": [
+    "Upstream library or multi-skill collection artifacts"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": false,
+  "markdownSections": [],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: github-repo",
+    "Repository metadata & architecture reference"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`.",
+    "Source files excluded from public repository due to licence terms; linked to upstream URL."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

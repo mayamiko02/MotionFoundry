@@ -1,0 +1,46 @@
+{
+  "stableId": "mf-ref-0035",
+  "originalRegistryId": "skill-1795954365383-2048e5",
+  "name": "style-library",
+  "folderName": "herk--style-library",
+  "category": "motion-template",
+  "purpose": "Select, customize, or extend the project",
+  "sourceRepository": "nateherkai/herk-edit-kit",
+  "upstreamOriginRepository": "nateherkai/herk-edit-kit",
+  "sourceUrl": "https://github.com/nateherkai/herk-edit-kit/tree/HEAD/.claude/skills/style-library",
+  "author": "nateherkai",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Reuse the style library"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: motion-template",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

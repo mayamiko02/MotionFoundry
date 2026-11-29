@@ -1,0 +1,53 @@
+{
+  "stableId": "mf-ref-0003",
+  "originalRegistryId": "skill-1795954502002-1ef47d",
+  "name": "Kdenlive \u2014 Open-Source Non-Linear Video Editor (MLT / KDE)",
+  "folderName": "kdenlive-open-source-non-linear-video-editor-mlt-kde",
+  "category": "github-repo",
+  "purpose": "Free and open source video editor, based on MLT Framework and KDE Frameworks",
+  "sourceRepository": "KDE/kdenlive",
+  "upstreamOriginRepository": "KDE/kdenlive",
+  "sourceUrl": "https://github.com/KDE/kdenlive",
+  "author": "KDE",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "GPL-3.0",
+  "licenseClass": "strong-copyleft",
+  "migrationDisposition": "external_reference_copyleft",
+  "dispositionReason": "Governed by strong copyleft (GPL-3.0). Source files are linked externally rather than embedded in the MIT-licensed MotionFoundry repository to prevent GPL copyleft contamination.",
+  "inputs": [
+    "Repository configuration / CLI arguments (upstream tool reference)"
+  ],
+  "outputs": [
+    "Upstream library or multi-skill collection artifacts"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": false,
+  "markdownSections": [],
+  "helperScriptsCount": 4,
+  "helperScripts": [
+    "Messages.sh",
+    "extract_i18n_strings.sh",
+    "tidy.sh",
+    "validate-xml-files.py"
+  ],
+  "capabilities": [
+    "Category: github-repo",
+    "Repository metadata & architecture reference",
+    "Includes 4 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`.",
+    "Source files excluded from public repository due to licence terms; linked to upstream URL."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

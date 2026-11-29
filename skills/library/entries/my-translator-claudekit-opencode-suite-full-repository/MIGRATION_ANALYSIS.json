@@ -1,0 +1,76 @@
+{
+  "stableId": "mf-ref-0019",
+  "originalRegistryId": "skill-1795954369443-403a52",
+  "name": "My Translator + ClaudeKit/OpenCode Suite (Full Repository)",
+  "folderName": "my-translator-claudekit-opencode-suite-full-repository",
+  "category": "github-repo",
+  "purpose": "Real-time speech translation \u2014 macOS & Windows, free TTS, no server, your API keys only",
+  "sourceRepository": "phuc-nt/my-translator",
+  "upstreamOriginRepository": "phuc-nt/my-translator",
+  "sourceUrl": "https://github.com/phuc-nt/my-translator",
+  "author": "phuc-nt",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Repository configuration / CLI arguments (upstream tool reference)"
+  ],
+  "outputs": [
+    "Upstream library or multi-skill collection artifacts"
+  ],
+  "dependencies": [
+    "npm:@opencode-ai/plugin@>=0.1.0",
+    "pip:pyyaml>=6.0",
+    "npm:@tauri-apps/plugin-process@^2.3.1",
+    "npm:@tauri-apps/plugin-updater@^2.10.0",
+    "npm:@tauri-apps/cli@^2",
+    "crate:tauri",
+    "crate:tauri-plugin-opener",
+    "crate:serde",
+    "crate:serde_json",
+    "crate:dirs",
+    "crate:chrono",
+    "crate:cpal",
+    "crate:reqwest",
+    "crate:uuid",
+    "crate:base64",
+    "crate:tokio-tungstenite",
+    "crate:futures-util",
+    "crate:http",
+    "crate:sha2",
+    "crate:hex",
+    "crate:rand",
+    "crate:tokio",
+    "crate:rubato",
+    "crate:sherpa-onnx",
+    "crate:tauri-plugin-dialog",
+    "crate:tar",
+    "crate:bzip2"
+  ],
+  "runtimes": [
+    "Node.js",
+    "Python",
+    "Rust / Cargo"
+  ],
+  "hasSkillMd": false,
+  "markdownSections": [],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: github-repo",
+    "Repository metadata & architecture reference"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "upstream_engine_or_catalogue_repo",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Parent upstream repository index/reference rather than a single atomic skill."
+  },
+  "duplicateReconciliation": null
+}

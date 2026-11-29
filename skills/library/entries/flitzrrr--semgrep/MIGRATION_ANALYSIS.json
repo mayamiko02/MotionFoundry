@@ -1,0 +1,63 @@
+{
+  "stableId": "mf-ref-0907",
+  "originalRegistryId": "skill-1795954540525-12d64f",
+  "name": "semgrep",
+  "folderName": "flitzrrr--semgrep",
+  "category": "production-instructions",
+  "purpose": "Runs a Semgrep security scan over a codebase: detects languages, selects rulesets, presents the plan for explicit approval, then runs every approved ruleset through scripts/run-scans.sh, which batches the semgrep processes and writes scans.json, and merges the",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "trailofbits/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/trailofbits-skills/plugins/static-analysis/skills/semgrep",
+  "author": "Trail of Bits",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "CC-BY-SA-4.0",
+  "licenseClass": "sharealike-content",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "CC BY-SA 4.0 permits verbatim redistribution of unmodified skill documentation in its isolated directory with upstream attribution preserved.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 3 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Semgrep Security Scan",
+    "Essential Principles",
+    "When to Use",
+    "When NOT to Use",
+    "Output Directory",
+    "Resolve output directory",
+    "Prerequisites",
+    "--metrics=off because Principle 1 has no exceptions, and this is the first semgrep command",
+    "of a run. stderr is kept because \"OSS only\" has several causes (logged out, no subscription,",
+    "registry blocked) and the run downgrades silently for all of them."
+  ],
+  "helperScriptsCount": 3,
+  "helperScripts": [
+    "scripts/merge_sarif.py",
+    "scripts/run-scans.sh",
+    "scripts/test_merge_sarif.py"
+  ],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 3 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

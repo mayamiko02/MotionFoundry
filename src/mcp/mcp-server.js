@@ -56,23 +56,51 @@ class McpServer {
       {
         name: 'search_skills',
         scope: 'skills:read',
-        description: 'Search both verified MotionFoundry native skills and the audited reference skill catalogue.',
+        description:
+          'Search both verified MotionFoundry native skills and the 952-entry migrated skills library (filtering by query, category, disposition, or licence).',
         inputSchema: {
           type: 'object',
           required: ['query'],
           properties: {
             query: { type: 'string' },
+            category: { type: 'string' },
+            disposition: { type: 'string' },
+            license: { type: 'string' },
+            limit: { type: 'number', default: 20 },
             includeReferenceCatalogue: { type: 'boolean', default: true }
           }
         },
         handler: async (args) => {
-          const nativeMatches = this.skills.listNativeSkills({ query: args.query });
-          const refMatches =
+          const nativeMatches = this.skills.listNativeSkills({
+            query: args.query,
+            category: args.category || null
+          });
+          const libraryMatches =
             args.includeReferenceCatalogue !== false
-              ? this.skills.auditImportedCatalogue({ query: args.query, limit: 20 })
+              ? this.skills.queryMigratedLibrary({
+                  query: args.query,
+                  category: args.category || '',
+                  disposition: args.disposition || '',
+                  license: args.license || '',
+                  limit: Number(args.limit || 20)
+                })
               : null;
-          return { nativeMatches, referenceMatches: refMatches };
+          return { nativeMatches, referenceMatches: libraryMatches };
         }
+      },
+      {
+        name: 'inspect_library_skill',
+        scope: 'skills:read',
+        description:
+          'Inspect a migrated library skill by stableId (e.g. mf-ref-0001), original id, or folderName — returning provenance, verified licence, reverse-engineering analysis, file manifest, and SKILL.md / REFERENCE_STUB.md content.',
+        inputSchema: {
+          type: 'object',
+          required: ['id'],
+          properties: {
+            id: { type: 'string', description: 'stableId (mf-ref-XXXX), original skill id, or folderName.' }
+          }
+        },
+        handler: async (args) => this.skills.getMigratedLibraryEntry(args.id)
       },
       {
         name: 'inspect_tool',

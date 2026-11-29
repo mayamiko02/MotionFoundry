@@ -1,0 +1,57 @@
+{
+  "stableId": "mf-ref-0313",
+  "originalRegistryId": "skill-1795954540018-64b6fe",
+  "name": "curate-a-team-library",
+  "folderName": "flitzrrr--curate-a-team-library",
+  "category": "agent-skill",
+  "purpose": "Use when building a managed team skills library for a real stack. Map work to shelves, browse before curating, write meaningful `whyHere` notes, and create a starter pack once the first pass is solid.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "MoizIbnYousaf/Ai-Agent-Skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/MoizIbnYousaf-Ai-Agent-Skills/skills/curate-a-team-library",
+  "author": "Moiz Ibn Yousaf",
+  "version": "4.1.0",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Curate A Team Library",
+    "Goal",
+    "First Move",
+    "Shelf System",
+    "Discovery Loop",
+    "Mutation Rules",
+    "Writing Good `whyHere`",
+    "Featured Picks",
+    "Collections",
+    "Sanity Check"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

@@ -1,0 +1,64 @@
+{
+  "stableId": "mf-ref-0190",
+  "originalRegistryId": "skill-1795954432114-f8e686",
+  "name": "motion-doctrine",
+  "folderName": "hyperframes--motion-doctrine",
+  "category": "motion-template",
+  "purpose": "GATEWAY \u2014 load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like ONE continuous camera move instead of a stack of independently-animated slides. Covers the vector law (how you exit det",
+  "sourceRepository": "heygen-com/hyperframes",
+  "upstreamOriginRepository": "heygen-com/hyperframes",
+  "sourceUrl": "https://github.com/heygen-com/hyperframes/tree/HEAD/.claude/skills/motion-doctrine",
+  "author": "heygen-com",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source video/audio media path or composition parameters",
+    "CLI/script arguments for 2 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Edited video timeline, composition code, or rendered MP4/OTIO specification"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Node.js"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Motion Doctrine (Gateway)",
+    "Route map",
+    "Part 1 \u2014 The Seam Law",
+    "The Vector Law",
+    "The Current",
+    "The Vector Ledger",
+    "Carriers",
+    "Causal Motion",
+    "The Seam Gate (build gate \u2014 run the verifier, exit 0 or the seam is not done)",
+    "Part 2 \u2014 Performance (the scene keeps performing)"
+  ],
+  "helperScriptsCount": 2,
+  "helperScripts": [
+    "scripts/seam-gate.mjs",
+    "scripts/seam-stamp.mjs"
+  ],
+  "capabilities": [
+    "Category: motion-template",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 2 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "reimplemented_and_tested_in_native_engine",
+  "nativeCandidacy": {
+    "candidacy": "already_reimplemented_in_native_mf",
+    "nativeSkillId": "mf-kinetic-typography-animator",
+    "evidencePath": "scripts/py_creative_worker.py::cmd_animation_render_2d",
+    "rationale": "2D eased kinetic typography + synchronized audio independently implemented in `mf-kinetic-typography-animator`."
+  },
+  "duplicateReconciliation": null
+}

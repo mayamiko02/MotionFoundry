@@ -1,0 +1,46 @@
+{
+  "stableId": "mf-ref-0005",
+  "originalRegistryId": "skill-1795954490140-5170e0",
+  "name": "MediaInfo \u2014 Technical & Tag Metadata Inspector for Audio/Video",
+  "folderName": "mediainfo-technical-tag-metadata-inspector-for-audio-video",
+  "category": "github-repo",
+  "purpose": "Convenient unified display of the most relevant technical and tag data for video and audio files.",
+  "sourceRepository": "MediaArea/MediaInfo",
+  "upstreamOriginRepository": "MediaArea/MediaInfo",
+  "sourceUrl": "https://github.com/MediaArea/MediaInfo",
+  "author": "MediaArea",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "BSD-2-Clause",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Repository configuration / CLI arguments (upstream tool reference)"
+  ],
+  "outputs": [
+    "Upstream library or multi-skill collection artifacts"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": false,
+  "markdownSections": [],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: github-repo",
+    "Repository metadata & architecture reference"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "reimplemented_and_tested_in_native_engine",
+  "nativeCandidacy": {
+    "candidacy": "already_reimplemented_in_native_mf",
+    "nativeSkillId": "mf-media-qc-inspector",
+    "evidencePath": "scripts/py_creative_worker.py::cmd_video_inspect",
+    "rationale": "Deep MediaInfo + FFprobe + EBU R128 broadcast QC inspection implemented in `mf-media-qc-inspector`."
+  },
+  "duplicateReconciliation": null
+}

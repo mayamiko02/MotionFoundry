@@ -1,0 +1,61 @@
+{
+  "stableId": "mf-ref-0065",
+  "originalRegistryId": "skill-1795954367122-0f6eb8",
+  "name": "opencode-handoff-p2p",
+  "folderName": "opencode--opencode-handoff-p2p",
+  "category": "agent-skill",
+  "purpose": "Transfer OpenCode session share URLs (opncd.ai/share/* or opencode.ai/s/*) peer-to-peer between machines or collaborators via personal GitHub inbox repositories. Each user owns one private repo <username>/opencode-handoff-inbox that serves as their inbox; send",
+  "sourceRepository": "Castlebin/awesome-opencode-skills",
+  "upstreamOriginRepository": "Castlebin/awesome-opencode-skills",
+  "sourceUrl": "https://github.com/Castlebin/awesome-opencode-skills/tree/HEAD/opencode-handoff-p2p",
+  "author": "Castlebin",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 1 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "OpenCode Handoff (P2P-only)",
+    "Recommended hardening checklist (do this once before first use)",
+    "File format",
+    "Input validation rules (apply BEFORE any shell or API operation)",
+    "Dependencies",
+    "Python selection \u2014 probe-test, NOT just command -v. On Windows, python3 in",
+    "PATH is often a Microsoft Store stub.",
+    "Configuration (two files)",
+    "A. `~/.config/opencode/opencode.jsonc` \u2014 permission only",
+    "B. `~/.config/opencode/skills/opencode-handoff-p2p/config.json` \u2014 transport settings"
+  ],
+  "helperScriptsCount": 1,
+  "helperScripts": [
+    "verify_inbox.py"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 1 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0080",
+  "originalRegistryId": "skill-1795954367129-32dd5f",
+  "name": "twitter-algorithm-optimizer",
+  "folderName": "opencode--twitter-algorithm-optimizer",
+  "category": "agent-skill",
+  "purpose": "Analyze and optimize tweets for maximum reach using Twitter",
+  "sourceRepository": "Castlebin/awesome-opencode-skills",
+  "upstreamOriginRepository": "Castlebin/awesome-opencode-skills",
+  "sourceUrl": "https://github.com/Castlebin/awesome-opencode-skills/tree/HEAD/twitter-algorithm-optimizer",
+  "author": "Castlebin",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Twitter Algorithm Optimizer",
+    "When to Use This Skill",
+    "What This Skill Does",
+    "How It Works: Twitter's Algorithm Architecture",
+    "Core Ranking Models",
+    "Engagement Signals Tracked",
+    "The Feed Generation Process",
+    "Optimization Strategies Based on Algorithm Insights",
+    "1. Maximize Real-graph (Follower Engagement)",
+    "2. Leverage SimClusters (Community Resonance)"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0844",
+  "originalRegistryId": "skill-1795954540473-5d7504",
+  "name": "stripe-projects",
+  "folderName": "flitzrrr--stripe-projects",
+  "category": "agent-skill",
+  "purpose": "Use when the user wants to provision infrastructure or third-party services using Stripe Projects. Triggers: \"I need a database\", \"set up auth\", \"add caching\", \"give me a Postgres\", \"provision Redis\", \"I need hosting\", \"add a vector DB\", \"get me an API key for",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "stripe/ai",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/stripe-skills/skills/stripe-projects",
+  "author": "Stripe",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Choose a workflow",
+    "Stripe Projects \u2014 Service Provisioning",
+    "Workflow",
+    "Step 1: Ensure Stripe CLI + Projects Plugin",
+    "Step 2: Search the Catalog",
+    "Step 3: Initialize a Project",
+    "Step 4: Hand Off to stripe-projects-cli",
+    "Step 5: Summarize and Suggest",
+    "CLI as Source of Truth",
+    "Project Variables"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

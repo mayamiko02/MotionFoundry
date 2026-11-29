@@ -1,0 +1,51 @@
+{
+  "stableId": "mf-ref-0318",
+  "originalRegistryId": "skill-1795954540019-dbc6db",
+  "name": "review-a-skill",
+  "folderName": "flitzrrr--review-a-skill",
+  "category": "production-instructions",
+  "purpose": "Use when evaluating whether a skill belongs in a library. Preview content, check frontmatter, validate structure, and decide whether to keep, curate, or remove.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "MoizIbnYousaf/Ai-Agent-Skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/MoizIbnYousaf-Ai-Agent-Skills/skills/review-a-skill",
+  "author": "Moiz Ibn Yousaf",
+  "version": "4.1.0",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Review A Skill",
+    "Goal",
+    "Guardrails",
+    "Workflow",
+    "Decision Criteria",
+    "Gotchas"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

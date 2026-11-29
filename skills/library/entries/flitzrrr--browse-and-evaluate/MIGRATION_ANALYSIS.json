@@ -1,0 +1,50 @@
+{
+  "stableId": "mf-ref-0308",
+  "originalRegistryId": "skill-1795954540017-7b8867",
+  "name": "browse-and-evaluate",
+  "folderName": "flitzrrr--browse-and-evaluate",
+  "category": "agent-skill",
+  "purpose": "Use when exploring the ai-agent-skills catalog to find, compare, and evaluate skills before installing. Always use --fields to limit output size and --dry-run before committing to an install.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "MoizIbnYousaf/Ai-Agent-Skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/MoizIbnYousaf-Ai-Agent-Skills/skills/browse-and-evaluate",
+  "author": "Moiz Ibn Yousaf",
+  "version": "4.1.0",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Browse And Evaluate",
+    "Goal",
+    "Guardrails",
+    "Workflow",
+    "Gotchas"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

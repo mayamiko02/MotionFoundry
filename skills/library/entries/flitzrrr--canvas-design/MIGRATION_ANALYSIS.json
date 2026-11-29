@@ -1,0 +1,64 @@
+{
+  "stableId": "mf-ref-0431",
+  "originalRegistryId": "skill-1795954540105-59bda6",
+  "name": "canvas-design",
+  "folderName": "flitzrrr--canvas-design",
+  "category": "motion-template",
+  "purpose": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "anthropics/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/anthropic-skills/skills/canvas-design",
+  "author": "Anthropic",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "DESIGN PHILOSOPHY CREATION",
+    "THE CRITICAL UNDERSTANDING",
+    "HOW TO GENERATE A VISUAL PHILOSOPHY",
+    "PHILOSOPHY EXAMPLES",
+    "ESSENTIAL PRINCIPLES",
+    "DEDUCING THE SUBTLE REFERENCE",
+    "CANVAS CREATION",
+    "FINAL STEP",
+    "MULTI-PAGE OPTION"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: motion-template",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "reimplemented_and_tested_in_native_engine",
+  "nativeCandidacy": {
+    "candidacy": "already_reimplemented_in_native_mf",
+    "nativeSkillId": "mf-vector-poster-designer",
+    "evidencePath": "skills/native/mf-vector-poster-designer/manifest.json",
+    "rationale": "Independently implemented in `mf-vector-poster-designer`."
+  },
+  "duplicateReconciliation": {
+    "baseSlug": "canvas-design",
+    "isDuplicateSlug": true,
+    "canonicalFolderName": "flitzrrr--canvas-design",
+    "role": "canonical_primary",
+    "peerFolderNames": [
+      "opencode--canvas-design"
+    ]
+  }
+}

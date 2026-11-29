@@ -1,0 +1,62 @@
+{
+  "stableId": "mf-ref-0159",
+  "originalRegistryId": "skill-1795954369527-e03bb7",
+  "name": "ck:worktree",
+  "folderName": "translator--worktree",
+  "category": "agent-skill",
+  "purpose": "Create isolated git worktree for parallel development in monorepos.",
+  "sourceRepository": "phuc-nt/my-translator",
+  "upstreamOriginRepository": "phuc-nt/my-translator",
+  "sourceUrl": "https://github.com/phuc-nt/my-translator/tree/HEAD/.opencode/skills/worktree",
+  "author": "phuc-nt",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 2 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Node.js"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Git Worktree",
+    "Workflow",
+    "Step 1: Get Repo Info",
+    "Step 2: Detect Branch Prefix",
+    "Step 3: Convert to Slug",
+    "Step 4: Handle Monorepo",
+    "Step 5: Execute",
+    "Step 6: Install Dependencies",
+    "Commands",
+    "Notes"
+  ],
+  "helperScriptsCount": 2,
+  "helperScripts": [
+    "scripts/worktree.cjs",
+    "scripts/worktree.test.cjs"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 2 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

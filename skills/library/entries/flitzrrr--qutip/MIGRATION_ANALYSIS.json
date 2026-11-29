@@ -1,0 +1,67 @@
+{
+  "stableId": "mf-ref-0790",
+  "originalRegistryId": "skill-1795954540429-9ac5d3",
+  "name": "qutip",
+  "folderName": "flitzrrr--qutip",
+  "category": "agent-skill",
+  "purpose": "Simulate and audit closed and open quantum-system models with QuTiP 5, including deterministic, trajectory, steady-state, spectral, and phase-space workflows. Use for local quantum-dynamics work where physical assumptions, dimensions, and numerical convergence",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "K-Dense-AI/claude-scientific-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/scientific-skills/skills/qutip",
+  "author": "K-Dense AI",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 7 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "QuTiP 5",
+    "Scope",
+    "Reproducible uv snapshot",
+    "Non-negotiable model contract",
+    "Qobj, dimensions, and tensor order",
+    "Choose the solver by physics",
+    "Deterministic open-system example",
+    "Time-dependent systems",
+    "Trajectories and stochastic solvers",
+    "Steady states, spectra, and phase space"
+  ],
+  "helperScriptsCount": 7,
+  "helperScripts": [
+    "scripts/_common.py",
+    "scripts/convergence_sweep.py",
+    "scripts/qobj_model_validator.py",
+    "scripts/result_audit.py",
+    "scripts/solver_config_planner.py",
+    "scripts/steady_state_spectrum_planner.py",
+    "scripts/two_level_simulation.py"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 7 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

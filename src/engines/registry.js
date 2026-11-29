@@ -492,6 +492,68 @@ class CreativeEngineRegistry {
       return { outputRelPath: rel, format: res.format, sizeBytes: res.sizeBytes };
     });
 
+    this.jobs.registerHandler('video', 'trim_silences', async (job, { reportProgress }) => {
+      const inp = job.input || {};
+      const { absPath: srcAbs } = this.storage.resolveSafePath(inp.path || '');
+      if (!fs.existsSync(srcAbs)) {
+        throw new StorageError(`Video input not found: ${inp.path}`, 404, 'VIDEO_NOT_FOUND');
+      }
+      const base = safeSlug(inp.outputName || `${path.basename(srcAbs, path.extname(srcAbs))}-jumpcuts`);
+      const proj = job.projectId ? this.projects.getProject(job.projectId) : null;
+      const outDir = proj
+        ? path.join(this.config.paths.storageRoot, proj.rootRelPath, 'renders')
+        : path.join(this.config.paths.videosGenerated, 'jumpcuts');
+      const tlDir = proj
+        ? path.join(this.config.paths.storageRoot, proj.rootRelPath, 'timelines')
+        : path.join(this.config.paths.projects, 'otio-timelines');
+      fs.mkdirSync(outDir, { recursive: true });
+      fs.mkdirSync(tlDir, { recursive: true });
+
+      const dstMp4Abs = path.join(outDir, `${base}.mp4`);
+      const dstOtioAbs = path.join(tlDir, `${base}.otio`);
+
+      const res = await this.runPythonWorker(
+        'video_trim_silences',
+        {
+          inputAbsPath: srcAbs,
+          outputAbsPath: dstMp4Abs,
+          outputOtioAbsPath: dstOtioAbs,
+          noiseDb: inp.noiseDb ?? -34.0,
+          minSilenceSec: inp.minSilenceSec ?? 0.35,
+          paddingSec: inp.paddingSec ?? 0.06
+        },
+        reportProgress
+      );
+
+      const mp4Rel = this.storage.toRelPath(dstMp4Abs);
+      const otioRel = this.storage.toRelPath(dstOtioAbs);
+      if (proj) {
+        this.projects.registerExistingFile(proj.id, {
+          relPath: mp4Rel,
+          role: 'render',
+          editableType: 'rendered_output'
+        });
+        this.projects.registerExistingFile(proj.id, {
+          relPath: otioRel,
+          role: 'timeline',
+          editableType: 'interchange'
+        });
+      }
+      return {
+        videoPath: mp4Rel,
+        outputRelPath: mp4Rel,
+        otioPath: otioRel,
+        otioRelPath: otioRel,
+        originalDurationSec: res.originalDurationSec,
+        trimmedDurationSec: res.trimmedDurationSec,
+        removedSilenceSec: res.removedSilenceSec,
+        detectedSilenceCount: res.detectedSilenceCount,
+        keptSegmentCount: res.keptSegmentCount,
+        keptSegments: res.keptSegments,
+        sizeBytes: res.sizeBytes
+      };
+    });
+
     // --- GRAPHIC DESIGN ENGINE ---
     this.jobs.registerHandler('design', 'create_graphic', async (job, { reportProgress }) => {
       const inp = job.input || {};
@@ -646,6 +708,62 @@ class CreativeEngineRegistry {
         width: res.width,
         height: res.height,
         fps: res.fps,
+        sizeBytes: res.sizeBytes
+      };
+    });
+
+    this.jobs.registerHandler('animation', 'render_gif_badge', async (job, { reportProgress }) => {
+      const inp = job.input || {};
+      const proj = job.projectId ? this.projects.getProject(job.projectId) : null;
+      const base = safeSlug(inp.outputName || inp.label || 'animated-badge');
+      const outDir = proj
+        ? path.join(this.config.paths.storageRoot, proj.rootRelPath, 'renders')
+        : path.join(this.config.paths.images, 'renders');
+      const srcDir = proj
+        ? path.join(this.config.paths.storageRoot, proj.rootRelPath, 'designs')
+        : path.join(this.config.paths.images, 'designs');
+      fs.mkdirSync(outDir, { recursive: true });
+      fs.mkdirSync(srcDir, { recursive: true });
+
+      const gifAbs = path.join(outDir, `${base}.gif`);
+      const specAbs = path.join(srcDir, `${base}.gif-spec.json`);
+      fs.writeFileSync(
+        specAbs,
+        JSON.stringify({ generator: 'MotionFoundry Animated GIF Micro-Badge Engine', version: '1.0.0', spec: inp }, null, 2),
+        'utf8'
+      );
+
+      const res = await this.runPythonWorker(
+        'animation_render_gif_badge',
+        { ...inp, outputAbsPath: gifAbs },
+        reportProgress
+      );
+
+      const gifRel = this.storage.toRelPath(gifAbs);
+      const specRel = this.storage.toRelPath(specAbs);
+      if (proj) {
+        this.projects.registerExistingFile(proj.id, {
+          relPath: gifRel,
+          role: 'render',
+          editableType: 'rendered_output',
+          metadata: { format: 'Animated GIF', width: res.width, height: res.height, frames: res.frames }
+        });
+        this.projects.registerExistingFile(proj.id, {
+          relPath: specRel,
+          role: 'design',
+          editableType: 'native_editable'
+        });
+      }
+
+      return {
+        gifPath: gifRel,
+        outputRelPath: gifRel,
+        specPath: specRel,
+        width: res.width,
+        height: res.height,
+        fps: res.fps,
+        frames: res.frames,
+        durationSec: res.durationSec,
         sizeBytes: res.sizeBytes
       };
     });

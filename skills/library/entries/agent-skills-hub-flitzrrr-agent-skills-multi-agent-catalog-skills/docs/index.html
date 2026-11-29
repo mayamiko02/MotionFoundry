@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agent Skills Hub</title>
+  <meta name="description" content="A curated, security-scanned collection of AI agent skills. Updated weekly. Open source.">
+  <meta property="og:title" content="Agent Skills Hub">
+  <meta property="og:description" content="Curated skills for AI coding assistants.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/flitzrrr/agent-skills/main/.github/social-preview.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #08090c;
+      --bg-elevated: #0e1015;
+      --bg-card: #12151c;
+      --surface: #1a1e28;
+      --border: rgba(255,255,255,0.04);
+      --border-accent: rgba(186,146,255,0.15);
+      --text: #e8e4df;
+      --text-dim: #7a7672;
+      --text-muted: #454240;
+      --accent: #ba92ff;
+      --accent-glow: rgba(186,146,255,0.12);
+      --warm: #f5c97a;
+      --warm-dim: rgba(245,201,122,0.08);
+      --mint: #7ae8c4;
+      --mint-dim: rgba(122,232,196,0.08);
+      --rose: #ff7eb3;
+      --rose-dim: rgba(255,126,179,0.08);
+      --serif: 'Instrument Serif', Georgia, serif;
+      --sans: 'DM Sans', sans-serif;
+      --mono: 'JetBrains Mono', monospace;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--text-dim);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    ::selection { background: var(--accent); color: var(--bg); }
+
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 2rem; }
+
+    /* ─── Grain Overlay ─── */
+    body::after {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 9999;
+    }
+
+    /* ─── Animations ─── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes glow {
+      0%, 100% { opacity: 0.4; }
+      50% { opacity: 0.7; }
+    }
+    .reveal {
+      opacity: 0;
+      animation: fadeUp 0.8s cubic-bezier(0.16,1,0.3,1) forwards;
+    }
+    .d1 { animation-delay: 0.1s; }
+    .d2 { animation-delay: 0.2s; }
+    .d3 { animation-delay: 0.35s; }
+    .d4 { animation-delay: 0.5s; }
+    .d5 { animation-delay: 0.65s; }
+    .d6 { animation-delay: 0.8s; }
+
+    /* ─── Hero ─── */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      position: relative;
+      padding: 4rem 2rem;
+    }
+    .hero-glow {
+      position: absolute;
+      width: 700px;
+      height: 500px;
+      background: radial-gradient(ellipse, var(--accent-glow) 0%, transparent 70%);
+      top: 15%;
+      left: 50%;
+      transform: translateX(-50%);
+      pointer-events: none;
+      animation: glow 6s ease-in-out infinite;
+    }
+    .hero-label {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1.5rem;
+      position: relative;
+    }
+    .hero h1 {
+      font-family: var(--serif);
+      font-size: clamp(3rem, 8vw, 6.5rem);
+      font-weight: 400;
+      color: var(--text);
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      margin-bottom: 1.5rem;
+      position: relative;
+    }
+    .hero h1 em {
+      font-style: italic;
+      color: var(--accent);
+    }
+    .hero .lead {
+      font-size: 1.1rem;
+      max-width: 480px;
+      margin: 0 auto 3rem;
+      color: var(--text-dim);
+      position: relative;
+    }
+
+    .cta-row {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+      flex-wrap: wrap;
+      justify-content: center;
+      position: relative;
+    }
+    .cta-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.85rem 1.6rem;
+      background: var(--accent);
+      color: var(--bg);
+      font-family: var(--sans);
+      font-weight: 500;
+      font-size: 0.9rem;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: transform 0.15s, box-shadow 0.15s;
+      text-decoration: none;
+    }
+    .cta-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 32px var(--accent-glow);
+    }
+    .cta-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.6rem;
+      background: transparent;
+      color: var(--text-dim);
+      font-family: var(--sans);
+      font-weight: 500;
+      font-size: 0.9rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      cursor: pointer;
+      transition: border-color 0.2s, color 0.2s;
+      text-decoration: none;
+    }
+    .cta-secondary:hover {
+      border-color: var(--accent);
+      color: var(--text);
+    }
+
+    .install-cmd {
+      margin-top: 2rem;
+      font-family: var(--mono);
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      position: relative;
+      cursor: pointer;
+      padding: 0.75rem 1.25rem;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      transition: border-color 0.2s;
+    }
+    .install-cmd:hover { border-color: var(--border-accent); }
+    .install-cmd span { color: var(--accent); }
+    .install-cmd .hint {
+      font-size: 0.65rem;
+      color: var(--text-muted);
+      margin-left: 1rem;
+      opacity: 0.5;
+    }
+
+    /* ─── Stats Ticker ─── */
+    .stats-strip {
+      display: flex;
+      justify-content: center;
+      gap: 3rem;
+      padding: 2rem 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+    .stat { text-align: center; }
+    .stat-val {
+      font-family: var(--serif);
+      font-size: 2.5rem;
+      color: var(--text);
+      line-height: 1;
+    }
+    .stat-lbl {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
+      margin-top: 0.35rem;
+    }
+
+    /* ─── Sections ─── */
+    .section {
+      padding: 5rem 0;
+    }
+    .section-label {
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+    .section-title {
+      font-family: var(--serif);
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      color: var(--text);
+      font-weight: 400;
+      line-height: 1.15;
+      margin-bottom: 0.75rem;
+    }
+    .section-desc {
+      font-size: 0.95rem;
+      max-width: 540px;
+      margin-bottom: 2.5rem;
+    }
+
+    /* ─── How It Works ─── */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    @media (max-width: 768px) { .steps-grid { grid-template-columns: 1fr; } }
+    .step-cell {
+      background: var(--bg-card);
+      padding: 2rem;
+    }
+    .step-num {
+      font-family: var(--serif);
+      font-size: 2.5rem;
+      color: var(--accent);
+      opacity: 0.3;
+      line-height: 1;
+      margin-bottom: 1rem;
+    }
+    .step-cell h3 {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+    }
+    .step-cell p { font-size: 0.85rem; }
+    .step-cell code {
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      color: var(--warm);
+      background: var(--warm-dim);
+      padding: 0.1rem 0.35rem;
+      border-radius: 3px;
+    }
+
+    /* ─── Sources ─── */
+    .sources-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 1rem;
+    }
+    .source-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.5rem;
+      transition: border-color 0.25s, transform 0.2s;
+      text-decoration: none;
+      display: block;
+      color: inherit;
+    }
+    .source-item:hover {
+      border-color: var(--border-accent);
+      transform: translateY(-2px);
+    }
+    .source-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 0.5rem;
+    }
+    .source-name {
+      font-weight: 500;
+      color: var(--text);
+      font-size: 0.9rem;
+    }
+    .source-count {
+      font-family: var(--mono);
+      font-size: 0.7rem;
+      color: var(--accent);
+      background: var(--accent-glow);
+      padding: 0.2rem 0.5rem;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    .source-focus {
+      font-size: 0.75rem;
+      color: var(--warm);
+      margin-bottom: 0.5rem;
+    }
+    .source-desc {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* ─── Platforms ─── */
+    .platform-strip {
+      display: flex;
+      gap: 1px;
+      background: var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      flex-wrap: wrap;
+    }
+    .platform-cell {
+      flex: 1;
+      min-width: 150px;
+      background: var(--bg-card);
+      padding: 1.25rem;
+      text-align: center;
+    }
+    .platform-cell strong {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--text);
+      font-weight: 500;
+      margin-bottom: 0.25rem;
+    }
+    .platform-cell span {
+      font-family: var(--mono);
+      font-size: 0.65rem;
+      color: var(--text-muted);
+    }
+
+    /* ─── Catalog ─── */
+    .search-wrap {
+      position: relative;
+      margin-bottom: 1.25rem;
+    }
+    .search-wrap input {
+      width: 100%;
+      padding: 1rem 1rem 1rem 2.75rem;
+      font-family: var(--sans);
+      font-size: 0.9rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .search-wrap input:focus { border-color: var(--accent); }
+    .search-wrap input::placeholder { color: var(--text-muted); }
+    .search-wrap .icon {
+      position: absolute;
+      left: 1rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      width: 16px;
+    }
+    .result-count {
+      font-family: var(--mono);
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+    }
+
+    .cat-group h3 {
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin: 2rem 0 0.75rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 0.5rem;
+    }
+    .skill-pill {
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      color: var(--mint);
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.55rem 0.85rem;
+      transition: border-color 0.2s, background 0.2s;
+      cursor: default;
+      position: relative;
+    }
+    .skill-pill:hover {
+      border-color: var(--border-accent);
+      background: var(--surface);
+    }
+    .skill-name-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    .copy-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      cursor: pointer;
+      padding: 2px;
+      border-radius: 4px;
+      opacity: 0;
+      transform: scale(0.85);
+      transition: opacity 0.15s, transform 0.15s, color 0.15s, background 0.15s;
+      flex-shrink: 0;
+    }
+    .skill-pill:hover .copy-btn {
+      opacity: 1;
+      transform: scale(1);
+    }
+    .copy-btn:hover {
+      color: var(--accent);
+      background: var(--accent-glow);
+    }
+    .copy-btn svg { width: 14px; height: 14px; }
+    .copy-btn.copied {
+      opacity: 1;
+      color: var(--mint);
+    }
+    .skill-desc {
+      font-family: var(--sans);
+      font-size: 0.75rem;
+      color: #8a8682;
+      margin-top: 0.3rem;
+      white-space: normal;
+      line-height: 1.45;
+    }
+    /* Toast */
+    .copy-toast {
+      position: fixed;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--surface);
+      color: var(--mint);
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      border: 1px solid var(--border-accent);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s, transform 0.2s;
+      z-index: 1000;
+    }
+    .copy-toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* ─── Gates ─── */
+    .gates-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1px;
+      background: var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .gate {
+      background: var(--bg-card);
+      padding: 1.5rem;
+    }
+    .gate-name {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text);
+      margin-bottom: 0.35rem;
+    }
+    .gate-threshold {
+      font-family: var(--mono);
+      font-size: 0.7rem;
+      color: var(--warm);
+      margin-bottom: 0.35rem;
+    }
+    .gate p { font-size: 0.8rem; }
+
+    /* ─── Footer ─── */
+    footer {
+      padding: 4rem 0 3rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    footer .brand {
+      font-family: var(--serif);
+      font-size: 1.1rem;
+      color: var(--text);
+    }
+    footer nav { display: flex; gap: 1.5rem; }
+    footer a {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    footer a:hover { color: var(--accent); }
+    footer .copy {
+      width: 100%;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      margin-top: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-glow"></div>
+  <div class="container">
+    <p class="hero-label reveal d1">Open Source / MIT Licensed</p>
+    <h1 class="reveal d2">Agent Skills<br><em>Hub</em></h1>
+    <p class="lead reveal d3">
+      Curated, security-scanned skills for AI coding assistants.
+      Updated every Monday. Compatible with everything.
+    </p>
+    <div class="cta-row reveal d4">
+      <a href="https://github.com/flitzrrr/agent-skills" class="cta-primary">View on GitHub</a>
+      <a href="#catalog" class="cta-secondary">Browse Skills</a>
+    </div>
+    <div class="install-cmd reveal d5" onclick="navigator.clipboard.writeText('npx @flitzrrr/agent-skills install'); this.querySelector('.hint').textContent = 'copied'">
+      $ <span>npx @flitzrrr/agent-skills install</span>
+      <span class="hint">click to copy</span>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="stats-strip reveal d6">
+    <div class="stat"><div class="stat-val" id="s-skills">--</div><div class="stat-lbl">Skills</div></div>
+    <div class="stat"><div class="stat-val" id="s-sources">--</div><div class="stat-lbl">Sources</div></div>
+    <div class="stat"><div class="stat-val">6</div><div class="stat-lbl">Platforms</div></div>
+    <div class="stat"><div class="stat-val">Weekly</div><div class="stat-lbl">Discovery</div></div>
+  </div>
+</div>
+
+<!-- How It Works -->
+<div class="container">
+  <section class="section">
+    <p class="section-label">Getting Started</p>
+    <h2 class="section-title">Three steps, zero config</h2>
+    <p class="section-desc">Skills are markdown files that teach AI assistants specialized capabilities. Drop them in, reference by name.</p>
+    <div class="steps-grid">
+      <div class="step-cell">
+        <div class="step-num">01</div>
+        <h3>Install</h3>
+        <p>Run <code>npx @flitzrrr/agent-skills install</code> or clone the repo. Skills are symlinked to each platform's config directory automatically.</p>
+      </div>
+      <div class="step-cell">
+        <div class="step-num">02</div>
+        <h3>Reference</h3>
+        <p>Tell your AI assistant to use a skill by name. Example: "Use the <code>security-review</code> skill to audit this change."</p>
+      </div>
+      <div class="step-cell">
+        <div class="step-num">03</div>
+        <h3>Stay Current</h3>
+        <p>Run <code>npx @flitzrrr/agent-skills update</code> to pull latest. New sources are discovered, scanned, and integrated every Monday.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- Sources -->
+<div class="container">
+  <section class="section">
+    <p class="section-label">Provenance</p>
+    <h2 class="section-title">Industry-leading sources</h2>
+    <p class="section-desc">Every source is security-scanned and vetted before integration. Each submodule retains its original license.</p>
+    <div class="sources-list" id="sources"></div>
+  </section>
+</div>
+
+<!-- Platforms -->
+<div class="container">
+  <section class="section">
+    <p class="section-label">Compatibility</p>
+    <h2 class="section-title">Works everywhere</h2>
+    <p class="section-desc">The CLI detects installed platforms and configures skills automatically. Manual setup takes under a minute.</p>
+    <div class="platform-strip">
+      <div class="platform-cell"><strong>Claude Code</strong><span>CLAUDE.md</span></div>
+      <div class="platform-cell"><strong>Antigravity</strong><span>~/.gemini/.../skills</span></div>
+      <div class="platform-cell"><strong>Codex</strong><span>~/.codex/skills</span></div>
+      <div class="platform-cell"><strong>OpenCode</strong><span>~/.config/.../skills</span></div>
+      <div class="platform-cell"><strong>Cursor</strong><span>.cursorrules</span></div>
+      <div class="platform-cell"><strong>Lovable</strong><span>.lovable</span></div>
+    </div>
+  </section>
+</div>
+
+<!-- Catalog -->
+<div class="container">
+  <section class="section" id="catalog">
+    <p class="section-label">Catalog</p>
+    <h2 class="section-title">Browse all skills</h2>
+    <p class="section-desc">Each skill is a self-contained SKILL.md that an AI assistant follows to perform a specialized task.</p>
+    <div class="search-wrap">
+      <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor">
+        <path d="M11.5 7a4.5 4.5 0 1 1-9 0 4.5 4.5 0 0 1 9 0Zm-.82 4.74a6 6 0 1 1 1.06-1.06l3.04 3.04a.75.75 0 1 1-1.06 1.06l-3.04-3.04Z"/>
+      </svg>
+      <input type="text" id="search" placeholder="Filter by name or source..." autocomplete="off">
+    </div>
+    <div class="result-count" id="rcount"></div>
+    <div id="skill-list"></div>
+  </section>
+</div>
+
+<!-- Quality Gates -->
+<div class="container">
+  <section class="section">
+    <p class="section-label">Trust</p>
+    <h2 class="section-title">Quality gates</h2>
+    <p class="section-desc">Every candidate passes six automated checks before integration. Sources that fail any gate are rejected.</p>
+    <div class="gates-grid">
+      <div class="gate">
+        <div class="gate-name">Star Threshold</div>
+        <div class="gate-threshold">min 50</div>
+        <p>Community validation. Ensures the source has real-world adoption.</p>
+      </div>
+      <div class="gate">
+        <div class="gate-name">Skill Count</div>
+        <div class="gate-threshold">min 3 SKILL.md</div>
+        <p>No placeholder repos. Must provide meaningful skill coverage.</p>
+      </div>
+      <div class="gate">
+        <div class="gate-name">Content Ratio</div>
+        <div class="gate-threshold">min 30% markdown</div>
+        <p>Skills should be documentation, not code. High markdown ratio required.</p>
+      </div>
+      <div class="gate">
+        <div class="gate-name">Code Scan</div>
+        <div class="gate-threshold">no eval/exec/subprocess</div>
+        <p>Detects obfuscated or potentially malicious code patterns.</p>
+      </div>
+      <div class="gate">
+        <div class="gate-name">Credential Scan</div>
+        <div class="gate-threshold">no passwords or API keys</div>
+        <p>Ensures no hardcoded secrets in JSON or env files.</p>
+      </div>
+      <div class="gate">
+        <div class="gate-name">License</div>
+        <div class="gate-threshold">OSS required</div>
+        <p>Must have a recognized open-source license for redistribution.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="container">
+  <footer>
+    <div class="brand">Agent Skills Hub</div>
+    <nav>
+      <a href="https://github.com/flitzrrr/agent-skills">GitHub</a>
+      <a href="https://www.npmjs.com/package/@flitzrrr/agent-skills">npm</a>
+      <a href="https://github.com/flitzrrr/agent-skills/discussions">Discussions</a>
+      <a href="https://github.com/flitzrrr/agent-skills/blob/main/CONTRIBUTING.md">Contribute</a>
+      <a href="https://github.com/flitzrrr/agent-skills/blob/main/CHEATSHEET.md">Cheatsheet</a>
+    </nav>
+    <div class="copy">MIT License. Each vendored source retains its own license.</div>
+  </footer>
+</div>
+
+<script>
+const SOURCES = [
+  { name: "trailofbits/skills", n: 35, focus: "Security, fuzzing, analysis", desc: "Advanced security analysis, property-based testing, and fuzzing from Trail of Bits." },
+  { name: "getsentry/skills", n: 24, focus: "Security, code review, Git", desc: "Battle-tested security auditing, code review, and CI automation at scale." },
+  { name: "anthropics/skills", n: 17, focus: "Docs, design, dev tools", desc: "PDF/Word/Excel creation, frontend design, MCP servers, Playwright testing." },
+  { name: "DasDigitaleMomentum/opencode-processing-skills", n: 9, focus: "Planning, handover", desc: "Multi-session project planning with work packets and documentation." },
+  { name: "cloudflare/skills", n: 9, focus: "Workers, Wrangler", desc: "Cloudflare Workers deployment, Wrangler CLI, and edge computing." },
+  { name: "anthropics/financial-services-plugins", n: 7, focus: "Finance, IB, equity", desc: "Investment banking, private equity, wealth management, equity research." },
+  { name: "google-labs-code/stitch-skills", n: 7, focus: "Google Cloud, AI", desc: "Google Cloud integrations and Stitch AI engineering skills." },
+  { name: "vercel-labs/agent-skills", n: 5, focus: "React, Next.js, deploy", desc: "62 React perf rules, 100+ design guidelines, Vercel deployment." },
+  { name: "callstackincubator/agent-skills", n: 5, focus: "React Native, workflows", desc: "React Native best practices from the Callstack team." },
+  { name: "hashicorp/agent-skills", n: 3, focus: "Terraform, Vault", desc: "HashiCorp infrastructure-as-code and secrets management skills." },
+  { name: "stripe/ai", n: 2, focus: "Payments, integration", desc: "Stripe payment integration and checkout flow skills." },
+  { name: "K-Dense-AI/claude-scientific-skills", n: 1, focus: "Science, ML, bioinformatics", desc: "Scientific computing skills: bioinformatics, chemistry, data analysis." },
+  { name: "Bhanunamikaze/Agentic-SEO-Skill", n: 1, focus: "Technical SEO", desc: "Full audit toolkit: schema, Core Web Vitals, accessibility, reports." },
+  { name: "expo/skills", n: 1, focus: "Expo, React Native", desc: "Expo SDK and React Native mobile development skills." },
+  { name: "supabase/agent-skills", n: 1, focus: "Postgres", desc: "PostgreSQL optimization and Supabase integration." },
+];
+
+const CATALOG_URL = "catalog.json";
+const API_FALLBACK = "https://api.github.com/repos/flitzrrr/agent-skills/contents/skills";
+
+// Sources
+document.getElementById("sources").innerHTML = SOURCES
+  .sort((a, b) => b.n - a.n)
+  .map(s => `<a class="source-item" href="https://github.com/${s.name}" target="_blank" rel="noopener">
+    <div class="source-top">
+      <div class="source-name">${s.name.split('/').pop()}</div>
+      <div class="source-count">${s.n} skills</div>
+    </div>
+    <div class="source-focus">${s.focus}</div>
+    <div class="source-desc">${s.desc}</div>
+  </a>`).join("");
+
+// Skills — try catalog.json first, fall back to GitHub API
+let catalogData = null;
+
+async function init() {
+  // Try loading the pre-built catalog with descriptions
+  try {
+    const cr = await fetch(CATALOG_URL);
+    if (cr.ok) {
+      catalogData = await cr.json();
+      const skills = catalogData.skills;
+
+      document.getElementById("s-skills").textContent = catalogData.total;
+      const prefixes = new Set(skills.map(s => s.source));
+      document.getElementById("s-sources").textContent = prefixes.size;
+
+      render(skills);
+      document.getElementById("search").addEventListener("input", e => {
+        const q = e.target.value.toLowerCase();
+        render(skills.filter(s => s.name.includes(q) || (s.description && s.description.toLowerCase().includes(q))));
+      });
+      return;
+    }
+  } catch {}
+
+  // Fallback: GitHub API (no descriptions)
+  try {
+    const r = await fetch(API_FALLBACK);
+    const d = await r.json();
+    const skills = d.filter(f => f.type === "dir" || f.type === "symlink")
+      .map(f => ({ name: f.name, source: f.name.split("-")[0], description: null }))
+      .sort((a, b) => a.name.localeCompare(b.name));
+
+    document.getElementById("s-skills").textContent = skills.length;
+    const prefixes = new Set(skills.map(s => s.source));
+    document.getElementById("s-sources").textContent = prefixes.size;
+
+    render(skills);
+    document.getElementById("search").addEventListener("input", e => {
+      render(skills.filter(s => s.name.includes(e.target.value.toLowerCase())));
+    });
+  } catch {
+    document.getElementById("skill-list").innerHTML = '<p style="color:var(--text-muted)">Could not load catalog.</p>';
+  }
+}
+
+const COPY_SVG = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor"><path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"/><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"/></svg>';
+const CHECK_SVG = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.75.75 0 0 1 1.06-1.06L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg>';
+
+// Toast element
+const toast = document.createElement('div');
+toast.className = 'copy-toast';
+toast.textContent = 'Copied to clipboard';
+document.body.appendChild(toast);
+let toastTimer;
+
+function copySkill(name, btn) {
+  navigator.clipboard.writeText(name);
+  btn.innerHTML = CHECK_SVG;
+  btn.classList.add('copied');
+  clearTimeout(toastTimer);
+  toast.classList.add('show');
+  toastTimer = setTimeout(() => {
+    toast.classList.remove('show');
+    btn.innerHTML = COPY_SVG;
+    btn.classList.remove('copied');
+  }, 1500);
+}
+
+function render(skills) {
+  document.getElementById("rcount").textContent = `${skills.length} skills`;
+  const g = {};
+  skills.forEach(s => { (g[s.source] = g[s.source] || []).push(s); });
+  document.getElementById("skill-list").innerHTML = Object.entries(g)
+    .sort((a, b) => b[1].length - a[1].length)
+    .map(([k, v]) => `<div class="cat-group"><h3>${k} (${v.length})</h3><div class="cat-grid">
+      ${v.map(s => `<div class="skill-pill">
+        <div class="skill-name-row">
+          <span>${s.name}</span>
+          <button class="copy-btn" onclick="copySkill('${s.name}', this)" title="Copy skill name">${COPY_SVG}</button>
+        </div>
+        ${s.description ? `<div class="skill-desc">${s.description}</div>` : ''}
+      </div>`).join('')}
+    </div></div>`)
+    .join("");
+}
+
+init();
+</script>
+</body>
+</html>

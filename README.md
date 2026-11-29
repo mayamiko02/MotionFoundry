@@ -69,17 +69,21 @@ MotionFoundry’s `/api/capabilities` endpoint probes the host environment at ru
 MotionFoundry separates **executable platform skills** from **passive reference material**:
 
 1. **Original MotionFoundry Native Skills (`skills/native/mf-*/manifest.json`, MIT Licensed):**  
-   Eight independently implemented, JSON-Schema-validated skills wired directly to MotionFoundry’s Job Queue:
+   Ten independently implemented, JSON-Schema-validated skills wired directly to MotionFoundry’s Job Queue:
    - `mf-video-reel-composer` — Multi-clip social reel editor + `.otio`/`.mlt` exporter
    - `mf-scene-otio-extractor` — PySceneDetect cut detector + OpenTimelineIO builder
+   - `mf-silence-jumpcut-trimmer` — Automated dead-air FFmpeg `silencedetect` jump-cut trimmer + `.otio` exporter
    - `mf-vector-poster-designer` — Layered editable SVG + PNG/JPG/PDF designer
    - `mf-kinetic-typography-animator` — Procedural 2D motion renderer + Blender `bpy` generator
+   - `mf-animated-gif-badge` — 2x supersampled looping GIF89a micro-badge & reaction creator + `.gif-spec.json`
    - `mf-voiceover-mastering-chain` — Spectral denoise & `-14 LUFS` dialogue/audio mastering
    - `mf-reverse-video-recipe` — Reference video deconstructor & editing recipe generator
    - `mf-reverse-design-spec` — Reference graphic palette, WCAG contrast & layout analyzer
    - `mf-project-packager` — Portable `.mfpkg.tar.gz` project archiver
-2. **Imported Reference Catalogue & Auditor (`/api/skills/audit`):**  
-   External GitHub repositories or skill archives imported into `storage/skills/` are passively inspected (never auto-executed) and classified by licence (`permissive`, `weak-copyleft`, `strong-copyleft`, `custom-commercial`), duplicate overlap, and execution disposition.
+2. **Migrated 952-Entry Skills Library & Central Registry (`skills/library/`, `skills/registry/`, `/api/skills/library`, `/api/skills/audit`):**  
+   All **952** audited registry entries (`21` parent GitHub repository records + `711` pure `SKILL.md` skills + `220` helper-script skill folders) are indexed in [`skills/registry/skills-catalog.json`](skills/registry/skills-catalog.json) with stable unique IDs (`mf-ref-0001`..`mf-ref-0952`), verified upstream SPDX licences, duplicate slug reconciliation (`30` duplicate base slugs across `62` entries), passive static security scan reports, and per-entry reverse-engineering analysis records (`MIGRATION_ANALYSIS.json`):
+   - **856 openly redistributable entries** (`MIT`, `Apache-2.0`, `CC-BY-SA-4.0`, `MPL-2.0`, `CC0-1.0`, `BSD`, `Unlicense`) are preserved with full source trees and `770` non-executable (`0644`) helper scripts under `skills/library/entries/`.
+   - **96 licence-restricted or strong-copyleft entries** (`Anthropic-Proprietary-2025`, `Remotion-License`, `GSAP-Standard-No-Charge`, `GPL-3.0`, `GPL-2.0+`, `LGPL-2.1+`) are preserved as clean external-reference & reverse-engineering records under `skills/library/external/` without redistributing restricted or GPL-contaminating source files.
 
 ---
 
@@ -91,7 +95,7 @@ MotionFoundry implements the **Model Context Protocol (`2025-03-26`, JSON-RPC 2.
 - **Streamable HTTP (`POST /mcp` & `GET /mcp`):** Networked JSON-RPC + SSE endpoint protected by Bearer API tokens (`Authorization: Bearer mf_...`).
 
 **Exposed MCP Tools (automatically filtered by caller’s token scopes):**
-`list_capabilities`, `list_skills`, `search_skills`, `inspect_tool`, `create_project`, `inspect_project`, `list_project_assets`, `analyse_reference`, `create_video`, `create_graphic`, `create_animation`, `execute_workflow`, `get_job_status`, `review_output`, `export_project`, and `install_approved_dependency`.
+`list_capabilities`, `list_skills`, `search_skills`, `inspect_library_skill`, `inspect_tool`, `create_project`, `inspect_project`, `list_project_assets`, `analyse_reference`, `create_video`, `create_graphic`, `create_animation`, `execute_workflow`, `get_job_status`, `review_output`, `export_project`, and `install_approved_dependency`.
 
 ---
 

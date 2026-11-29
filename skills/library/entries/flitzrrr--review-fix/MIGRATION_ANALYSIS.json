@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0651",
+  "originalRegistryId": "skill-1795954540297-340cd0",
+  "name": "review-fix",
+  "folderName": "flitzrrr--review-fix",
+  "category": "production-instructions",
+  "purpose": "Apply explicitly accepted, evidence-backed defect fixes in the eligible existing session that produced the review or diagnosis, preserving secured evidence.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "DasDigitaleMomentum/opencode-processing-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/opencode-processing-skills/skills/review-fix",
+  "author": "DasDigitaleMomentum",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Skill: Review Fix",
+    "When to Use",
+    "Required Inputs",
+    "Session eligibility and fallback",
+    "Protocol",
+    "Remediation posture",
+    "Write Boundary",
+    "Output Contract",
+    "Independent Re-review",
+    "Rules"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

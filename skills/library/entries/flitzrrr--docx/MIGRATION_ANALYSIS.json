@@ -1,0 +1,78 @@
+{
+  "stableId": "mf-ref-0435",
+  "originalRegistryId": "skill-1795954540116-9ba896",
+  "name": "docx",
+  "folderName": "flitzrrr--docx",
+  "category": "documentation",
+  "purpose": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "anthropics/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/anthropic-skills/skills/docx",
+  "author": "Anthropic",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source document file or structured text/tabular content",
+    "CLI/script arguments for 8 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Formatted document/presentation/spreadsheet artifact"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "DOCX creation, editing, and analysis",
+    "Creating with docx-js \u2014 gotchas",
+    "Verify the output",
+    "Editing existing documents",
+    "edit unpacked/word/document.xml in place \u2014 do NOT reformat or pretty-print",
+    "redlining? add --author \"<the name you redlined under>\" to check every edit is tracked",
+    "Comments",
+    "Against an already-unpacked directory (preferred when also placing markers)",
+    "Against a .docx directly",
+    "Dependencies"
+  ],
+  "helperScriptsCount": 8,
+  "helperScripts": [
+    "scripts/__init__.py",
+    "scripts/accept_changes.py",
+    "scripts/comment.py",
+    "scripts/merge_runs.py",
+    "scripts/office/helpers/__init__.py",
+    "scripts/office/helpers/pptx_chart.py",
+    "scripts/office/helpers/pptx_slide.py",
+    "scripts/office/helpers/pptx_theme.py"
+  ],
+  "capabilities": [
+    "Category: documentation",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 8 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": {
+    "baseSlug": "docx",
+    "isDuplicateSlug": true,
+    "canonicalFolderName": "flitzrrr--docx",
+    "role": "canonical_primary",
+    "peerFolderNames": [
+      "opencode--docx"
+    ]
+  }
+}

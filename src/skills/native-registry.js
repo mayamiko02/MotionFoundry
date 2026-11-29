@@ -361,6 +361,119 @@ const NATIVE_SKILLS_SPEC = [
     provenance: { author: 'MotionFoundry Core Engineering', origin: 'Original implementation (MIT)' },
     license: 'MIT',
     installRequirements: 'POSIX `tar` utility.'
+  },
+  {
+    id: 'mf-silence-jumpcut-trimmer',
+    name: 'Automated Dead-Air Silence Detector & Jump-Cut Trimmer',
+    category: 'video-production',
+    description:
+      'Clean-room native MotionFoundry reimplementation inspired by reverse engineering `herk--cut-silences`: scans audio dB thresholds via FFmpeg `silencedetect`, removes dead air with configurable breath padding, renders a seamless H.264/AAC jump-cut MP4, and exports an OpenTimelineIO (`.otio`) cut list.',
+    version: '1.0.0',
+    executionMode: 'executable',
+    handlerKey: 'video:trim_silences',
+    requiredEngines: ['video'],
+    dependencies: ['imageio-ffmpeg', 'opencv-python-headless', 'opentimelineio'],
+    inputSchema: {
+      type: 'object',
+      required: ['path'],
+      properties: {
+        projectId: { type: 'string' },
+        path: { type: 'string' },
+        outputName: { type: 'string' },
+        noiseDb: { type: 'number', default: -34.0 },
+        minSilenceSec: { type: 'number', default: 0.35 },
+        paddingSec: { type: 'number', default: 0.06 }
+      }
+    },
+    outputSchema: {
+      type: 'object',
+      required: ['videoPath', 'otioPath', 'keptSegmentCount'],
+      properties: {
+        videoPath: { type: 'string' },
+        otioPath: { type: 'string' },
+        originalDurationSec: { type: 'number' },
+        trimmedDurationSec: { type: 'number' },
+        removedSilenceSec: { type: 'number' },
+        detectedSilenceCount: { type: 'integer' },
+        keptSegmentCount: { type: 'integer' }
+      }
+    },
+    instructions:
+      'Invoke on raw talking-head or screen-cast footage to automatically remove pauses longer than `minSilenceSec` while preserving natural breath padding and generating an editable `.otio` timeline.',
+    qualityCriteria: [
+      'Removes dead-air intervals below `noiseDb` while keeping `paddingSec` speech transitions.',
+      'Outputs both a playable H.264 `.mp4` and an NLE-editable `.otio` timeline.'
+    ],
+    testCases: [
+      {
+        name: 'Trim 1.0s middle silence from 3.0s speech-silence-speech clip',
+        assertion: 'detectedSilenceCount >= 1, trimmedDurationSec < originalDurationSec, and .otio written'
+      }
+    ],
+    provenance: {
+      author: 'MotionFoundry Core Engineering',
+      origin: 'Clean-room original MIT implementation informed by Phase 2 reverse-engineering of `herk--cut-silences`'
+    },
+    license: 'MIT',
+    installRequirements: 'Included in MotionFoundry local Python `.venv`.'
+  },
+  {
+    id: 'mf-animated-gif-badge',
+    name: 'Procedural Animated GIF Micro-Badge & Reaction Creator',
+    category: 'animation',
+    description:
+      'Clean-room native MotionFoundry reimplementation inspired by reverse engineering `flitzrrr--slack-gif-creator` and `opencode--slack-gif-creator`: generates 2x supersampled, 128-colour quantized looping `.gif` micro-animations and reaction badges (< 2 MB) plus editable `.gif-spec.json` parameters.',
+    version: '1.0.0',
+    executionMode: 'executable',
+    handlerKey: 'animation:render_gif_badge',
+    requiredEngines: ['animation'],
+    dependencies: ['pillow'],
+    inputSchema: {
+      type: 'object',
+      required: ['label'],
+      properties: {
+        projectId: { type: 'string' },
+        label: { type: 'string' },
+        sublabel: { type: 'string', default: 'MOTIONFOUNDRY' },
+        style: { type: 'string', enum: ['pulse_ring', 'radar_sweep'], default: 'pulse_ring' },
+        width: { type: 'integer', default: 256 },
+        height: { type: 'integer', default: 256 },
+        fps: { type: 'integer', default: 15 },
+        durationSec: { type: 'number', default: 1.6 },
+        backgroundColor: { type: 'string', default: '#0D0F17' },
+        foregroundColor: { type: 'string', default: '#FFFFFF' },
+        accentColor: { type: 'string', default: '#EC268A' }
+      }
+    },
+    outputSchema: {
+      type: 'object',
+      required: ['gifPath', 'specPath', 'frames'],
+      properties: {
+        gifPath: { type: 'string' },
+        specPath: { type: 'string' },
+        width: { type: 'integer' },
+        height: { type: 'integer' },
+        frames: { type: 'integer' },
+        sizeBytes: { type: 'integer' }
+      }
+    },
+    instructions:
+      'Use when creating looping animated Slack/Discord/GitHub status badges, callout stickers, or lightweight social GIF reactions without requiring heavy MP4 players.',
+    qualityCriteria: [
+      'Valid GIF89a looping header (`loop=0`), 2x Lanczos supersampling, and compact file size (< 2 MB).'
+    ],
+    testCases: [
+      {
+        name: 'Render 200x200 looping pulse GIF badge',
+        assertion: 'Produces valid GIF89a file with frames >= 10 and .gif-spec.json'
+      }
+    ],
+    provenance: {
+      author: 'MotionFoundry Core Engineering',
+      origin: 'Clean-room original MIT implementation informed by Phase 2 reverse-engineering of `slack-gif-creator`'
+    },
+    license: 'MIT',
+    installRequirements: 'Included in MotionFoundry local Python `.venv`.'
   }
 ];
 
@@ -501,12 +614,136 @@ class NativeSkillRegistry {
   }
 
   /**
-   * Structured engineering audit across all 952+ imported entries in `storage/.meta/skills-registry.json`.
-   * Classifies every single entry by actual implementation type, license permissions, overlap/duplication,
-   * security risk, and disposition (`retain_reference` | `deduplicate_alias` | `superseded_by_native` | `isolated_copyleft`).
+   * Load the Git-tracked central skills catalogue (`skills/registry/skills-catalog.json`)
+   * plus reverse-engineering, duplicate-reconciliation, parent-repository, and security-audit indexes.
+   */
+  loadMigratedLibraryCatalog() {
+    const regRoot = path.join(this.config.repoRoot, 'skills', 'registry');
+    const catPath = path.join(regRoot, 'skills-catalog.json');
+    if (!fs.existsSync(catPath)) {
+      return null;
+    }
+    return JSON.parse(fs.readFileSync(catPath, 'utf8'));
+  }
+
+  /**
+   * Query the central 952-entry migrated skills library in `skills/registry/skills-catalog.json`
+   * with filtering by search query, category, migrationDisposition, license, or nativeCandidacy.
+   */
+  queryMigratedLibrary({
+    query = '',
+    category = '',
+    disposition = '',
+    license = '',
+    candidacy = '',
+    limit = 100,
+    offset = 0
+  } = {}) {
+    const catalog = this.loadMigratedLibraryCatalog();
+    if (!catalog) {
+      return { summary: null, totalFiltered: 0, entries: [] };
+    }
+    let items = catalog.entries || [];
+    if (category) {
+      items = items.filter((e) => e.category === category);
+    }
+    if (disposition) {
+      items = items.filter((e) => e.migrationDisposition === disposition);
+    }
+    if (license) {
+      const lq = String(license).toLowerCase();
+      items = items.filter((e) => String(e.verifiedLicense || '').toLowerCase().includes(lq));
+    }
+    if (candidacy) {
+      items = items.filter((e) => e.nativeCandidacy === candidacy || e.reverseEngineeringStatus === candidacy);
+    }
+    if (query) {
+      const q = String(query).toLowerCase();
+      items = items.filter(
+        (e) =>
+          e.stableId.toLowerCase().includes(q) ||
+          e.id.toLowerCase().includes(q) ||
+          e.name.toLowerCase().includes(q) ||
+          e.folderName.toLowerCase().includes(q) ||
+          e.description.toLowerCase().includes(q) ||
+          String(e.githubRepo || '').toLowerCase().includes(q) ||
+          String(e.upstreamOriginRepo || '').toLowerCase().includes(q)
+      );
+    }
+    const off = Math.max(0, Number(offset) || 0);
+    const lim = Math.max(1, Math.min(1000, Number(limit) || 100));
+    return {
+      schemaVersion: catalog.schemaVersion,
+      summary: catalog.summary,
+      nativeExecutableSkills: catalog.nativeExecutableSkills,
+      totalFiltered: items.length,
+      entries: items.slice(off, off + lim)
+    };
+  }
+
+  /**
+   * Inspect a single migrated skill entry by `stableId` (`mf-ref-0001`), original `id`, or `folderName`,
+   * returning its catalog metadata, full `MIGRATION_ANALYSIS.json`, file listing, and `SKILL.md` / `REFERENCE_STUB.md`.
+   */
+  getMigratedLibraryEntry(identifier) {
+    const catalog = this.loadMigratedLibraryCatalog();
+    if (!catalog) {
+      throw new StorageError('Migrated skills catalog is not initialized.', 404, 'CATALOG_MISSING');
+    }
+    const key = String(identifier || '').trim();
+    const entry = (catalog.entries || []).find(
+      (e) => e.stableId === key || e.id === key || e.folderName === key
+    );
+    if (!entry) {
+      throw new StorageError(`Migrated skill entry "${key}" not found.`, 404, 'SKILL_NOT_FOUND');
+    }
+    const absDir = path.join(this.config.repoRoot, entry.libraryRelPath);
+    let analysis = null;
+    let markdownContent = '';
+    let files = [];
+    if (fs.existsSync(absDir)) {
+      const analysisPath = path.join(absDir, 'MIGRATION_ANALYSIS.json');
+      if (fs.existsSync(analysisPath)) {
+        analysis = JSON.parse(fs.readFileSync(analysisPath, 'utf8'));
+      }
+      const mdCandidate = fs.existsSync(path.join(absDir, 'SKILL.md'))
+        ? path.join(absDir, 'SKILL.md')
+        : fs.existsSync(path.join(absDir, 'skill.md'))
+          ? path.join(absDir, 'skill.md')
+          : fs.existsSync(path.join(absDir, 'REFERENCE_STUB.md'))
+            ? path.join(absDir, 'REFERENCE_STUB.md')
+            : null;
+      if (mdCandidate) {
+        markdownContent = fs.readFileSync(mdCandidate, 'utf8');
+      }
+      const walkRel = (dir) => {
+        for (const d of fs.readdirSync(dir, { withFileTypes: true })) {
+          const full = path.join(dir, d.name);
+          if (d.isDirectory()) walkRel(full);
+          else files.push(path.relative(absDir, full).replace(/\\/g, '/'));
+        }
+      };
+      walkRel(absDir);
+      files.sort();
+    }
+    return { entry, analysis, files, markdownContent };
+  }
+
+  /**
+   * Structured engineering audit across all 952+ imported entries.
+   * Uses `storage/.meta/skills-registry.json` if populated with imported entries, or seamlessly falls back
+   * to the Git-tracked `skills/registry/skills-catalog.json` on fresh repository clones!
    */
   auditImportedCatalogue({ query = '', limit = 100, offset = 0 } = {}) {
-    const rawList = this.legacySkills.listSkills();
+    let rawList = this.legacySkills.listSkills();
+    const gitCatalog = this.loadMigratedLibraryCatalog();
+    const useGitCatalog = gitCatalog && Array.isArray(gitCatalog.entries) && rawList.length < gitCatalog.entries.length;
+    if (useGitCatalog) {
+      rawList = gitCatalog.entries.map((e) => ({
+        ...e,
+        license: e.verifiedLicense || e.originalLicenseField || 'Unspecified'
+      }));
+    }
     const baseGroups = new Map();
     for (const s of rawList) {
       const base = s.folderName.includes('--') ? s.folderName.split('--').slice(1).join('--') : s.folderName;
@@ -518,12 +755,14 @@ class NativeSkillRegistry {
       const base = s.folderName.includes('--') ? s.folderName.split('--').slice(1).join('--') : s.folderName;
       const peers = baseGroups.get(base) || [];
       const isDuplicate = peers.length > 1;
-      const licClass = classifyLicense(s.license);
-      const absDir = path.join(this.config.paths.skills, s.folderName);
+      const licClass = s.licenseClass || classifyLicense(s.license);
+      const absDir = s.libraryRelPath
+        ? path.join(this.config.repoRoot, s.libraryRelPath)
+        : path.join(this.config.paths.skills, s.folderName);
 
-      let hasScripts = false;
+      let hasScripts = Number(s.helperScriptsCount || 0) > 0;
       let isCompactedRepo = false;
-      if (fs.existsSync(absDir)) {
+      if (!useGitCatalog && fs.existsSync(absDir)) {
         if (fs.existsSync(path.join(absDir, 'REPOSITORY_STRUCTURE_INDEX.md'))) {
           isCompactedRepo = true;
         }
@@ -543,26 +782,41 @@ class NativeSkillRegistry {
       let securityRisk = 'low';
       if (hasScripts) securityRisk = 'medium_untrusted_scripts_do_not_auto_exec';
       if (licClass === 'strong-copyleft') securityRisk = 'copyleft_isolation_required';
+      if (licClass === 'proprietary-restricted' || licClass === 'source-available-restricted') {
+        securityRisk = 'restricted_license_external_reference_only';
+      }
 
       let decision = 'retain_as_reference_prompt';
-      if (s.category === 'github-repo') decision = 'retain_as_upstream_repo_reference';
-      else if (licClass === 'strong-copyleft') decision = 'isolate_copyleft_reference_only';
-      else if (isDuplicate && peers[0] !== s.folderName) decision = `deduplicate_overlap_with_${peers[0]}`;
-      else if (['remotion-render', 'hyperframes', 'reverse-engineer-any-video', 'canvas-design'].includes(base)) {
+      if (s.migrationDisposition === 'external_reference_restricted') {
+        decision = 'linked_externally_license_restricted';
+      } else if (s.category === 'github-repo') {
+        decision = 'retain_as_upstream_repo_reference';
+      } else if (licClass === 'strong-copyleft' || s.migrationDisposition === 'external_reference_copyleft') {
+        decision = 'isolate_copyleft_reference_only';
+      } else if (s.mappedNativeSkillId) {
+        decision = 'independently_implemented_in_native_mf_skills';
+      } else if (isDuplicate && peers[0] !== s.folderName) {
+        decision = `deduplicate_overlap_with_${peers[0]}`;
+      } else if (['remotion-render', 'hyperframes', 'reverse-engineer-any-video', 'canvas-design'].includes(base)) {
         decision = 'independently_implemented_in_native_mf_skills';
       }
 
       return {
+        stableId: s.stableId || null,
         id: s.id,
         name: s.name,
         folderName: s.folderName,
         baseSlug: base,
         category: s.category,
         sourceRepo: s.githubRepo || 'local',
+        upstreamOriginRepo: s.upstreamOriginRepo || s.githubRepo || 'local',
         license: s.license || 'Unspecified',
         licenseClass: licClass,
+        migrationDisposition: s.migrationDisposition || 'workspace_local',
+        libraryRelPath: s.libraryRelPath || null,
         implementationType,
         executableInCore: false,
+        mappedNativeSkillId: s.mappedNativeSkillId || null,
         overlappingPeers: isDuplicate ? peers.filter((p) => p !== s.folderName) : [],
         securityRisk,
         dispositionDecision: decision

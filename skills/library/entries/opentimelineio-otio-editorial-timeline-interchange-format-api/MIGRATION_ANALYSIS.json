@@ -1,0 +1,54 @@
+{
+  "stableId": "mf-ref-0004",
+  "originalRegistryId": "skill-1795954495891-055cdd",
+  "name": "OpenTimelineIO (OTIO) \u2014 Editorial Timeline Interchange Format & API",
+  "folderName": "opentimelineio-otio-editorial-timeline-interchange-format-api",
+  "category": "github-repo",
+  "purpose": "Open Source API and interchange format for editorial timeline information.",
+  "sourceRepository": "AcademySoftwareFoundation/OpenTimelineIO",
+  "upstreamOriginRepository": "AcademySoftwareFoundation/OpenTimelineIO",
+  "sourceUrl": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO",
+  "author": "AcademySoftwareFoundation",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Repository configuration / CLI arguments (upstream tool reference)"
+  ],
+  "outputs": [
+    "Upstream library or multi-skill collection artifacts"
+  ],
+  "dependencies": [
+    "pip:sphinx==8.1.3",
+    "pip:readthedocs-sphinx-ext==2.2.5",
+    "pip:sphinx-rtd-theme",
+    "pip:myst-parser==4.0.1"
+  ],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": false,
+  "markdownSections": [],
+  "helperScriptsCount": 1,
+  "helperScripts": [
+    "setup.py"
+  ],
+  "capabilities": [
+    "Category: github-repo",
+    "Repository metadata & architecture reference",
+    "Includes 1 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "reimplemented_and_tested_in_native_engine",
+  "nativeCandidacy": {
+    "candidacy": "already_reimplemented_in_native_mf",
+    "nativeSkillId": "mf-scene-otio-extractor",
+    "evidencePath": "scripts/py_creative_worker.py::cmd_video_detect_scenes",
+    "rationale": "OpenTimelineIO (.otio) editorial export wired natively in `mf-scene-otio-extractor` and `mf-video-reel-composer`."
+  },
+  "duplicateReconciliation": null
+}

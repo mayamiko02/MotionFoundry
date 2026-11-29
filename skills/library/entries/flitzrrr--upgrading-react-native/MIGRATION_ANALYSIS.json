@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0455",
+  "originalRegistryId": "skill-1795954540141-c2ff7b",
+  "name": "upgrading-react-native",
+  "folderName": "flitzrrr--upgrading-react-native",
+  "category": "agent-skill",
+  "purpose": "Upgrades React Native apps to newer versions by applying rn-diff-purge template diffs, updating package.json dependencies, migrating native iOS and Android configuration, resolving CocoaPods and Gradle changes, and handling breaking API updates. Use when upgra",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "callstackincubator/agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/callstack-skills/skills/upgrading-react-native",
+  "author": "Callstack",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Upgrading React Native",
+    "Overview",
+    "Typical Upgrade Sequence",
+    "Quick start: detect current version and fetch diff",
+    "Example: upgrading from 0.76.9 to 0.78.2",
+    "1. Fetch the template diff",
+    "2. Review changed files",
+    "3. Update package.json, apply native changes, then install + rebuild",
+    "4. Validate: both platforms must build successfully",
+    "When to Apply"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

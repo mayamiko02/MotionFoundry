@@ -1,0 +1,72 @@
+{
+  "stableId": "mf-ref-0051",
+  "originalRegistryId": "skill-1795954367115-095253",
+  "name": "xlsx",
+  "folderName": "opencode--xlsx",
+  "category": "documentation",
+  "purpose": "Comprehensive spreadsheet creation, editing, and analysis with support for formulas, formatting, data analysis, and visualization. When OpenCode needs to work with spreadsheets (.xlsx, .xlsm, .csv, .tsv, etc) for: (1) Creating new spreadsheets with formulas an",
+  "sourceRepository": "Castlebin/awesome-opencode-skills",
+  "upstreamOriginRepository": "Castlebin/awesome-opencode-skills",
+  "sourceUrl": "https://github.com/Castlebin/awesome-opencode-skills/tree/HEAD/document-skills/xlsx",
+  "author": "Anthropic, PBC (via Castlebin/awesome-opencode-skills)",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Anthropic-Proprietary-2025",
+  "licenseClass": "proprietary-restricted",
+  "migrationDisposition": "external_reference_restricted",
+  "dispositionReason": "Skill directory contains LICENSE.txt stating '\u00a9 2025 Anthropic, PBC. All rights reserved' governed by Anthropic Terms. Excluded from public redistribution; note that Apache-2.0 licensed equivalents (`flitzrrr--docx`, `flitzrrr--pdf`, `flitzrrr--pptx`, `flitzrrr--xlsx`) ARE included.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source document file or structured text/tabular content",
+    "CLI/script arguments for 1 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Formatted document/presentation/spreadsheet artifact"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Requirements for Outputs",
+    "All Excel files",
+    "Zero Formula Errors",
+    "Preserve Existing Templates (when updating templates)",
+    "Financial models",
+    "Color Coding Standards",
+    "Number Formatting Standards",
+    "Formula Construction Rules",
+    "XLSX creation, editing, and analysis",
+    "Overview"
+  ],
+  "helperScriptsCount": 1,
+  "helperScripts": [
+    "recalc.py"
+  ],
+  "capabilities": [
+    "Category: documentation",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 1 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`.",
+    "Source files excluded from public repository due to licence terms; linked to upstream URL."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": {
+    "baseSlug": "xlsx",
+    "isDuplicateSlug": true,
+    "canonicalFolderName": "flitzrrr--xlsx",
+    "role": "namespaced_variant",
+    "peerFolderNames": [
+      "flitzrrr--xlsx"
+    ]
+  }
+}

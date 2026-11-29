@@ -1,0 +1,68 @@
+{
+  "stableId": "mf-ref-0743",
+  "originalRegistryId": "skill-1795954540381-013b84",
+  "name": "neuropixels-analysis",
+  "folderName": "flitzrrr--neuropixels-analysis",
+  "category": "agent-skill",
+  "purpose": "Analyzes Neuropixels extracellular recordings end-to-end with SpikeInterface. Covers loading SpikeGLX/Open Ephys/NWB data, preprocessing, drift/motion correction, Kilosort4 (and CPU) spike sorting, quality metrics, and unit curation (threshold-based, model-bas",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "K-Dense-AI/claude-scientific-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/scientific-skills/skills/neuropixels-analysis",
+  "author": "K-Dense AI",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 8 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Neuropixels Data Analysis",
+    "Overview",
+    "When to Use This Skill",
+    "Supported Hardware & Formats",
+    "Quick Start",
+    "Import and configure parallel processing",
+    "Global job kwargs are reused by all parallelizable steps",
+    "Loading data",
+    "Inspect available streams first",
+    "SpikeGLX (most common) \u2014 select the AP stream by name"
+  ],
+  "helperScriptsCount": 8,
+  "helperScripts": [
+    "assets/analysis_template.py",
+    "scripts/_common.py",
+    "scripts/compute_metrics.py",
+    "scripts/explore_recording.py",
+    "scripts/export_to_phy.py",
+    "scripts/neuropixels_pipeline.py",
+    "scripts/preprocess_recording.py",
+    "scripts/run_sorting.py"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 8 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

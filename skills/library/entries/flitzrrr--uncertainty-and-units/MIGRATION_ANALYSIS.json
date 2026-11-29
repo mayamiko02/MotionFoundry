@@ -1,0 +1,67 @@
+{
+  "stableId": "mf-ref-0827",
+  "originalRegistryId": "skill-1795954540462-9b85e7",
+  "name": "uncertainty-and-units",
+  "folderName": "flitzrrr--uncertainty-and-units",
+  "category": "agent-skill",
+  "purpose": "Tracks physical units and propagates measurement uncertainty in scientific calculations using pint and uncertainties. Use for unit conversion and dimensional checking, GUM uncertainty budgets, Type A and Type B evaluation, coverage factors and expanded uncerta",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "K-Dense-AI/claude-scientific-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/scientific-skills/skills/uncertainty-and-units",
+  "author": "K-Dense AI",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 7 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Uncertainty and units",
+    "Scope",
+    "Current release and installation",
+    "Non-negotiable workflow",
+    "The failures this skill exists to prevent",
+    "A unit stripped at an unknown scale",
+    "Offset temperature arithmetic",
+    "Logarithmic units that add by multiplying",
+    "A correlation destroyed by a round trip",
+    "A covariance matrix silently rescaled"
+  ],
+  "helperScriptsCount": 7,
+  "helperScripts": [
+    "scripts/_common.py",
+    "scripts/audit_units.py",
+    "scripts/check_plausibility.py",
+    "scripts/convert_units.py",
+    "scripts/format_result.py",
+    "scripts/propagate_uncertainty.py",
+    "scripts/uncertainty_budget.py"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 7 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

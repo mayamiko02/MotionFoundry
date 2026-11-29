@@ -1,0 +1,75 @@
+{
+  "stableId": "mf-ref-0093",
+  "originalRegistryId": "skill-1795954369458-77f3d2",
+  "name": "ck:chrome-devtools",
+  "folderName": "translator--chrome-devtools",
+  "category": "agent-skill",
+  "purpose": "Automate browsers with Puppeteer CLI scripts and persistent sessions. Use for screenshots, performance analysis, network monitoring, web scraping, form automation, JavaScript debugging.",
+  "sourceRepository": "phuc-nt/my-translator",
+  "upstreamOriginRepository": "phuc-nt/my-translator",
+  "sourceUrl": "https://github.com/phuc-nt/my-translator/tree/HEAD/.opencode/skills/chrome-devtools",
+  "author": "phuc-nt",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 9 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [
+    "npm:debug@^4.4.0",
+    "npm:puppeteer@^24.15.0",
+    "npm:sharp@^0.33.5",
+    "npm:yargs@^17.7.2"
+  ],
+  "runtimes": [
+    "Node.js",
+    "Node >=18.0.0"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Chrome DevTools Agent Skill",
+    "Skill Location",
+    "Detect skill location (no cd needed - scripts use __dirname for paths)",
+    "Run scripts with full path: node \"$SKILL_DIR/script.js\" --args",
+    "Choosing Your Approach",
+    "Automation Browsing Running Mode",
+    "ARIA Snapshot (Element Discovery)",
+    "Get ARIA Snapshot",
+    "Generate ARIA snapshot and output to stdout",
+    "Save to file in snapshots directory"
+  ],
+  "helperScriptsCount": 9,
+  "helperScripts": [
+    "scripts/aria-snapshot.js",
+    "scripts/click.js",
+    "scripts/connect-chrome.js",
+    "scripts/console.js",
+    "scripts/evaluate.js",
+    "scripts/fill.js",
+    "scripts/import-cookies.js",
+    "scripts/inject-auth.js",
+    "scripts/install-deps.sh"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 9 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

@@ -1,0 +1,74 @@
+{
+  "stableId": "mf-ref-0070",
+  "originalRegistryId": "skill-1795954367124-b5d22f",
+  "name": "skill-creator",
+  "folderName": "opencode--skill-creator",
+  "category": "agent-skill",
+  "purpose": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends OpenCode capabilities with specialized knowledge, workflows, or tool integrations.",
+  "sourceRepository": "Castlebin/awesome-opencode-skills",
+  "upstreamOriginRepository": "Castlebin/awesome-opencode-skills",
+  "sourceUrl": "https://github.com/Castlebin/awesome-opencode-skills/tree/HEAD/skill-creator",
+  "author": "Castlebin",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree",
+    "CLI/script arguments for 3 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Skill Creator",
+    "About Skills",
+    "What Skills Provide",
+    "Anatomy of a Skill",
+    "Progressive Disclosure Design Principle",
+    "Skill Creation Process",
+    "Step 1: Understanding the Skill with Concrete Examples",
+    "Step 2: Planning the Reusable Skill Contents",
+    "Step 3: Initializing the Skill",
+    "Step 4: Edit the Skill"
+  ],
+  "helperScriptsCount": 3,
+  "helperScripts": [
+    "scripts/init_skill.py",
+    "scripts/package_skill.py",
+    "scripts/quick_validate.py"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 3 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": {
+    "baseSlug": "skill-creator",
+    "isDuplicateSlug": true,
+    "canonicalFolderName": "translator--skill-creator",
+    "role": "namespaced_variant",
+    "peerFolderNames": [
+      "translator--skill-creator",
+      "flitzrrr--skill-creator"
+    ]
+  }
+}

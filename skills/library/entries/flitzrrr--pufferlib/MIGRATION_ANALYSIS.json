@@ -1,0 +1,71 @@
+{
+  "stableId": "mf-ref-0773",
+  "originalRegistryId": "skill-1795954540414-9da783",
+  "name": "pufferlib",
+  "folderName": "flitzrrr--pufferlib",
+  "category": "production-instructions",
+  "purpose": "Version-aware guidance for PufferLib reinforcement-learning environments, vectorization, policies, PuffeRL training, evaluation, and safe checkpoint review. Covers the native 5.0 build and environment API, published 3.0.0 Gymnasium/PettingZoo adaptation, and a",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "K-Dense-AI/claude-scientific-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/scientific-skills/skills/pufferlib",
+  "author": "K-Dense AI",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree",
+    "CLI/script arguments for 9 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "PufferLib",
+    "Safe defaults",
+    "First local checks",
+    "Installation and provenance",
+    "Published 3.0.0",
+    "Pinned 4.0 source",
+    "Environment workflow",
+    "1. Validate the contract",
+    "2. Adapt only after review",
+    "3. Native environments"
+  ],
+  "helperScriptsCount": 9,
+  "helperScripts": [
+    "scripts/__init__.py",
+    "scripts/_common.py",
+    "scripts/benchmark_vectorization.py",
+    "scripts/env_contract_validator.py",
+    "scripts/env_template.py",
+    "scripts/inspect_checkpoint.py",
+    "scripts/repro_plan.py",
+    "scripts/train_template.py",
+    "scripts/validate_plan.py"
+  ],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 9 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

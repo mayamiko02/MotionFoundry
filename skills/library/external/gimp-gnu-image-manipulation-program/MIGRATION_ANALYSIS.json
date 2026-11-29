@@ -1,0 +1,47 @@
+{
+  "stableId": "mf-ref-0015",
+  "originalRegistryId": "skill-1795954396111-6511c8",
+  "name": "GIMP \u2014 GNU Image Manipulation Program",
+  "folderName": "gimp-gnu-image-manipulation-program",
+  "category": "github-repo",
+  "purpose": "Read-only mirror of https://gitlab.gnome.org/GNOME/gimp",
+  "sourceRepository": "GNOME/gimp",
+  "upstreamOriginRepository": "GNOME/gimp",
+  "sourceUrl": "https://github.com/GNOME/gimp",
+  "author": "GNOME",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "GPL-3.0+",
+  "licenseClass": "strong-copyleft",
+  "migrationDisposition": "external_reference_copyleft",
+  "dispositionReason": "Governed by strong copyleft (GPL-3.0+). Source files are linked externally rather than embedded in the MIT-licensed MotionFoundry repository to prevent GPL copyleft contamination.",
+  "inputs": [
+    "Repository configuration / CLI arguments (upstream tool reference)"
+  ],
+  "outputs": [
+    "Upstream library or multi-skill collection artifacts"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": false,
+  "markdownSections": [],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: github-repo",
+    "Repository metadata & architecture reference"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`.",
+    "Source files excluded from public repository due to licence terms; linked to upstream URL."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

@@ -1,0 +1,57 @@
+{
+  "stableId": "mf-ref-0529",
+  "originalRegistryId": "skill-1795954540188-c056c3",
+  "name": "skill-writer",
+  "folderName": "flitzrrr--skill-writer",
+  "category": "agent-skill",
+  "purpose": "Create, synthesize, and iteratively improve agent skills following the Agent Skills specification. Use when asked to",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "getsentry/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/getsentry-skills/skills/skill-writer",
+  "author": "Sentry",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Skill Writer",
+    "Core Workflow References",
+    "Artifact Layout References",
+    "Workflow Mechanic References",
+    "Claude Code References",
+    "Example Profiles",
+    "Step 1: Resolve target, path, and shape",
+    "Step 2: Run synthesis when needed",
+    "Step 3: Run iteration first when improving from outcomes/examples",
+    "Step 4: Author or update skill artifacts"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

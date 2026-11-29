@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0706",
+  "originalRegistryId": "skill-1795954540341-c5ed1b",
+  "name": "genomic-intelligence",
+  "folderName": "flitzrrr--genomic-intelligence",
+  "category": "agent-skill",
+  "purpose": "Predicts regulatory features, gene structure, and expression directly from DNA sequence using Genomic Intelligence",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "K-Dense-AI/claude-scientific-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/scientific-skills/skills/genomic-intelligence",
+  "author": "K-Dense AI",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Genomic Intelligence \u2014 DNA Sequence Models",
+    "When to use this skill",
+    "Two ways to call GI",
+    "Hosted MCP server (keyless; preferred on MCP hosts)",
+    "REST API (universal)",
+    "Access and authentication",
+    "The six tasks",
+    "Sequence acquisition",
+    "Core REST workflow",
+    "After acquiring and checking an appropriate promoter sequence:"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

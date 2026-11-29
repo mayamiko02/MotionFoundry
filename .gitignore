@@ -44,6 +44,9 @@ backups/
 *.blend
 *.xcf
 
+# Exception: allow small, permissively licensed CC0/Pixabay/Apache-2.0 sample assets inside skills/library/
+!skills/library/**
+
 # Environment, private configuration, tokens & credentials
 .env
 .env.*

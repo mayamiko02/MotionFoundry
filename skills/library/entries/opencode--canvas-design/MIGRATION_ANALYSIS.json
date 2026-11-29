@@ -1,0 +1,64 @@
+{
+  "stableId": "mf-ref-0042",
+  "originalRegistryId": "skill-1795954367105-763d60",
+  "name": "canvas-design",
+  "folderName": "opencode--canvas-design",
+  "category": "motion-template",
+  "purpose": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists",
+  "sourceRepository": "Castlebin/awesome-opencode-skills",
+  "upstreamOriginRepository": "Castlebin/awesome-opencode-skills",
+  "sourceUrl": "https://github.com/Castlebin/awesome-opencode-skills/tree/HEAD/canvas-design",
+  "author": "Castlebin",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "DESIGN PHILOSOPHY CREATION",
+    "THE CRITICAL UNDERSTANDING",
+    "HOW TO GENERATE A VISUAL PHILOSOPHY",
+    "PHILOSOPHY EXAMPLES",
+    "ESSENTIAL PRINCIPLES",
+    "DEDUCING THE SUBTLE REFERENCE",
+    "CANVAS CREATION",
+    "FINAL STEP",
+    "MULTI-PAGE OPTION"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: motion-template",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "reimplemented_and_tested_in_native_engine",
+  "nativeCandidacy": {
+    "candidacy": "already_reimplemented_in_native_mf",
+    "nativeSkillId": "mf-vector-poster-designer",
+    "evidencePath": "src/engines/registry.js::generateEditableSvgDocument",
+    "rationale": "Poster & geometric graphic composition independently implemented as layered W3C SVG 1.1 + Pillow PNG/JPG/PDF in `mf-vector-poster-designer`."
+  },
+  "duplicateReconciliation": {
+    "baseSlug": "canvas-design",
+    "isDuplicateSlug": true,
+    "canonicalFolderName": "flitzrrr--canvas-design",
+    "role": "namespaced_variant",
+    "peerFolderNames": [
+      "flitzrrr--canvas-design"
+    ]
+  }
+}

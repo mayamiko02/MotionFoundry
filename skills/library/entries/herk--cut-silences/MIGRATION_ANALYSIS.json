@@ -1,0 +1,63 @@
+{
+  "stableId": "mf-ref-0024",
+  "originalRegistryId": "skill-1795954365373-3a4f63",
+  "name": "cut-silences",
+  "folderName": "herk--cut-silences",
+  "category": "video-workflow",
+  "purpose": "Agent 1 of the video editing pipeline. Removes silences and dead air from a talking-head recording. Use when asked to cut silences, trim pauses, remove dead air / gaps, or tighten the pacing of a raw video, given a word-level transcript. Produces an edit list ",
+  "sourceRepository": "nateherkai/herk-edit-kit",
+  "upstreamOriginRepository": "nateherkai/herk-edit-kit",
+  "sourceUrl": "https://github.com/nateherkai/herk-edit-kit/tree/HEAD/.claude/skills/cut-silences",
+  "author": "nateherkai",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source video/audio media path or composition parameters",
+    "CLI/script arguments for 1 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Edited video timeline, composition code, or rendered MP4/OTIO specification"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Node.js"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Cut Silences (Pipeline Agent 1)",
+    "When to use",
+    "Prerequisites",
+    "Usage",
+    "1) Plan only \u2014 compute the cut, write EDL + re-timed transcript (no video touched)",
+    "2) With a video \u2014 also write the ffmpeg command (still does not render yet)",
+    "3) Render the cut video (local ffmpeg, re-encode, A/V kept in sync)",
+    "add --apply to actually run ffmpeg",
+    "Options",
+    "How it decides (the silence rules)"
+  ],
+  "helperScriptsCount": 1,
+  "helperScripts": [
+    "scripts/cut-silences.mjs"
+  ],
+  "capabilities": [
+    "Category: video-workflow",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 1 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "reimplemented_and_tested_in_native_engine",
+  "nativeCandidacy": {
+    "candidacy": "already_reimplemented_in_native_mf",
+    "nativeSkillId": "mf-silence-jumpcut-trimmer",
+    "evidencePath": "scripts/py_creative_worker.py::cmd_video_trim_silences",
+    "rationale": "Phase 2 clean-room reimplementation: FFmpeg `silencedetect` + breath-padded active segment concat + OpenTimelineIO `.otio` export."
+  },
+  "duplicateReconciliation": null
+}

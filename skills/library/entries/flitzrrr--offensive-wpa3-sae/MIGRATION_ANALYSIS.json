@@ -1,0 +1,56 @@
+{
+  "stableId": "mf-ref-0397",
+  "originalRegistryId": "skill-1795954540076-39ea01",
+  "name": "offensive-wpa3-sae",
+  "folderName": "flitzrrr--offensive-wpa3-sae",
+  "category": "agent-skill",
+  "purpose": "WPA3 / SAE (Simultaneous Authentication of Equals) attack methodology \u2014 transition-mode (mixed WPA2/WPA3) downgrade, Dragonblood side-channel attacks (CVE-2019-9494, 9495, 13377, 13456), SAE auth flooding for AP CPU exhaustion, Hash-to-Element (H2E) timing ana",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "SnailSploit/Claude-Red",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/SnailSploit-Claude-Red/Skills/wireless/offensive-wpa3-sae",
+  "author": "SnailSploit",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "WPA3 / SAE Attacks",
+    "Quick Workflow",
+    "Transition-Mode Downgrade",
+    "Identify transition mode in beacon frames",
+    "Encryption column shows WPA2 WPA3 (both)",
+    "Use hostapd-mana or airbase-ng for the WPA2-only AP advertisement",
+    "-W 1 enables WPA, configure for WPA2-only RSN element",
+    "Dragonblood (CVE-2019-9494 / 9495 / 13377 / 13456)",
+    "Cache-Based Side-Channel",
+    "Cache-based attack (requires co-located malicious code on target host \u2014 limited)"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`.",
+    "Security assessment / red-team reference documentation \u2014 for authorized defensive auditing only."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}
