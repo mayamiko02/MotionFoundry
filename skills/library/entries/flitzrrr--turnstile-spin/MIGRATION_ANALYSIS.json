@@ -1,0 +1,64 @@
+{
+  "stableId": "mf-ref-0475",
+  "originalRegistryId": "skill-1795954540158-7f0f29",
+  "name": "turnstile-spin",
+  "folderName": "flitzrrr--turnstile-spin",
+  "category": "agent-skill",
+  "purpose": "Set up, repair, or migrate to Cloudflare Turnstile bot verification in an existing frontend and backend, including server-side Siteverify.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "cloudflare/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/cloudflare-skills/skills/turnstile-spin",
+  "author": "Cloudflare",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 4 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Turnstile Spin skill",
+    "Framework references",
+    "When to load this skill",
+    "Choose the flow before responding",
+    "Conversation flow",
+    "Things you must NOT do",
+    "Hard scope boundary: DO NOT ask the user about",
+    "Existing-widget flow: retrieve and store the secret without chat",
+    "The frontend-edit contract",
+    "Migrating from another CAPTCHA"
+  ],
+  "helperScriptsCount": 4,
+  "helperScripts": [
+    "scripts/auth-probe.sh",
+    "scripts/persist-skill.sh",
+    "scripts/validate.sh",
+    "scripts/widget-create.sh"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 4 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

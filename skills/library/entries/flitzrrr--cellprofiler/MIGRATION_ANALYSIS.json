@@ -1,0 +1,58 @@
+{
+  "stableId": "mf-ref-0674",
+  "originalRegistryId": "skill-1795954540314-77fa13",
+  "name": "cellprofiler",
+  "folderName": "flitzrrr--cellprofiler",
+  "category": "agent-skill",
+  "purpose": "Runs reproducible CellProfiler microscopy pipelines for nuclear segmentation, cell counts, and per-object fluorescence measurements. Supports image/channel manifests, headless batch execution, segmentation overlays, and measurement QC for 2D fluorescence assay",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "K-Dense-AI/claude-scientific-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/scientific-skills/skills/cellprofiler",
+  "author": "K-Dense AI",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source video/audio media path or composition parameters",
+    "CLI/script arguments for 1 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Edited video timeline, composition code, or rendered MP4/OTIO specification"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "CellProfiler quantitative microscopy",
+    "Workflow",
+    "Run the bounded assay",
+    "Interpret the outputs",
+    "Sources"
+  ],
+  "helperScriptsCount": 1,
+  "helperScripts": [
+    "scripts/nuclei_assay.py"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 1 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

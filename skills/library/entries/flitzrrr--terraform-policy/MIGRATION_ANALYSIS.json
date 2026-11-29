@@ -1,0 +1,51 @@
+{
+  "stableId": "mf-ref-0565",
+  "originalRegistryId": "skill-1795954540238-3bd903",
+  "name": "terraform-policy",
+  "folderName": "flitzrrr--terraform-policy",
+  "category": "agent-skill",
+  "purpose": "Write, test, or convert Terraform Policy files (.policy.hcl, .policytest.hcl, Sentinel\u2192tfpolicy). Triggers: policy.hcl, policytest, convert sentinel, tfpolicy, write a policy.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "hashicorp/agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/hashicorp-skills/plugins/terraform/skills/terraform-policy",
+  "author": "HashiCorp",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MPL-2.0",
+  "licenseClass": "weak-copyleft-file-level",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Mozilla Public License 2.0 permits unmodified file-level redistribution alongside MIT software when attribution and source notices are preserved.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "terraform-policy",
+    "USE FOR:",
+    "DO NOT USE FOR:",
+    "Routing",
+    "Examples",
+    "Troubleshooting"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

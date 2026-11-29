@@ -1,0 +1,56 @@
+{
+  "stableId": "mf-ref-0390",
+  "originalRegistryId": "skill-1795954540074-6f997c",
+  "name": "offensive-evil-twin",
+  "folderName": "flitzrrr--offensive-evil-twin",
+  "category": "agent-skill",
+  "purpose": "Evil Twin / KARMA / Mana access point methodology \u2014 rogue AP construction with hostapd-mana / wifiphisher / airgeddon, KARMA universal probe response, Mana selective probe response, captive portal phishing, deauth-driven client coercion to attacker AP, MAC ran",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "SnailSploit/Claude-Red",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/SnailSploit-Claude-Red/Skills/wireless/offensive-evil-twin",
+  "author": "SnailSploit",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Evil Twin / KARMA / Mana",
+    "Quick Workflow",
+    "Variants",
+    "Open / PSK-Known Evil Twin",
+    "wifiphisher \u2014 opinionated automation including portal templates",
+    "airgeddon (interactive menu, good for one-off)",
+    "\u2192 Evil Twin attacks menu \u2192 Captive Portal",
+    "Manual: hostapd + dnsmasq + iptables redirect",
+    "DHCP/DNS via dnsmasq",
+    "KARMA \u2014 Universal Probe Response"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`.",
+    "Security assessment / red-team reference documentation \u2014 for authorized defensive auditing only."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

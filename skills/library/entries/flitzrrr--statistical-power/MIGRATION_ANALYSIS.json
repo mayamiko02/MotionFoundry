@@ -1,0 +1,62 @@
+{
+  "stableId": "mf-ref-0815",
+  "originalRegistryId": "skill-1795954540452-dd41da",
+  "name": "statistical-power",
+  "folderName": "flitzrrr--statistical-power",
+  "category": "agent-skill",
+  "purpose": "Calculates sample sizes and statistical power for study planning. Applies when someone asks",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "K-Dense-AI/claude-scientific-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/scientific-skills/skills/statistical-power",
+  "author": "K-Dense AI",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 2 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Statistical Power & Sample Size",
+    "Overview",
+    "When to Use This Skill",
+    "Installation",
+    "Optional comparison / survival methods (also checked for current API use):",
+    "The one decision that drives everything: the effect size",
+    "Quick recipes (closed-form)",
+    "1. How many per group to detect Cohen's d = 0.5, two-sided, 80% power?",
+    "-> 64 in sample 1; equal allocation gives 64 in sample 2",
+    "2. Two groups, 3:1 allocation (e.g. more controls than cases)"
+  ],
+  "helperScriptsCount": 2,
+  "helperScripts": [
+    "scripts/power.py",
+    "scripts/simulate_power.py"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 2 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

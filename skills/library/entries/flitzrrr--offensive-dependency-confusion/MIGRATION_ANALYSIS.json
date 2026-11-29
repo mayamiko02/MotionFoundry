@@ -1,0 +1,56 @@
+{
+  "stableId": "mf-ref-0367",
+  "originalRegistryId": "skill-1795954540064-001742",
+  "name": "offensive-dependency-confusion",
+  "folderName": "flitzrrr--offensive-dependency-confusion",
+  "category": "agent-skill",
+  "purpose": "Deep-dive offensive methodology for dependency confusion and namespace attacks across all major package ecosystems. Covers npm scope confusion exploiting the gap between public and private scoped packages and .npmrc misconfigurations where registry mappings fa",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "SnailSploit/Claude-Red",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/SnailSploit-Claude-Red/Skills/supply-chain/offensive-dependency-confusion",
+  "author": "SnailSploit",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Offensive Dependency Confusion and Namespace Attacks",
+    "Quick Workflow",
+    "Reconnaissance for Internal Package Names",
+    "Lock File Analysis",
+    "npm: package-lock.json reveals resolved URLs",
+    "Internal packages often resolve to a private registry",
+    "yarn: yarn.lock includes registry URLs inline",
+    "pip: requirements.txt may reference internal packages",
+    "Look for packages not found on public PyPI",
+    "Pipfile.lock contains source information"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`.",
+    "Security assessment / red-team reference documentation \u2014 for authorized defensive auditing only."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

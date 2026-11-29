@@ -1,0 +1,72 @@
+{
+  "stableId": "mf-ref-0950",
+  "originalRegistryId": "skill-1795954540568-cce1d4",
+  "name": "vercel-optimize",
+  "folderName": "flitzrrr--vercel-optimize",
+  "category": "agent-skill",
+  "purpose": "Use for Vercel cost and performance optimization on deployed projects, especially Next.js, SvelteKit, Nuxt, and limited Astro apps. Collect Vercel metrics, usage, project config, and code scan results first; investigate only metric-backed candidates; produce r",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "vercel-labs/agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/vercel-agent-skills/skills/vercel-optimize",
+  "author": "Vercel Labs",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 12 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Node.js"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Vercel Optimize",
+    "Prerequisites",
+    "Framework Support",
+    "Run Directory",
+    "Pipeline",
+    "1. Collect, scan, and merge signals",
+    "1.1 Stop on blockers",
+    "add --team <team-id-or-slug> when known",
+    "2. Gate candidates",
+    "2.1 Ask about audit scope when needed"
+  ],
+  "helperScriptsCount": 12,
+  "helperScripts": [
+    "lib/auth-route.mjs",
+    "lib/budget-summary.mjs",
+    "lib/citations.mjs",
+    "lib/cost-coverage.mjs",
+    "lib/dedup-recs.mjs",
+    "lib/deep-dive.mjs",
+    "lib/display-labels.mjs",
+    "lib/extract-claims.mjs",
+    "lib/framework-support.mjs",
+    "lib/gates/build-minutes-fanout.mjs",
+    "lib/gates/cold-start.mjs",
+    "lib/gates/contract.mjs"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 12 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

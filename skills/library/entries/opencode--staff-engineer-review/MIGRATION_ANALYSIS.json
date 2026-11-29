@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0074",
+  "originalRegistryId": "skill-1795954367126-46372d",
+  "name": "staff-engineer-review",
+  "folderName": "opencode--staff-engineer-review",
+  "category": "production-instructions",
+  "purpose": "Performs deep code review of pull requests as a Staff+ level engineer. This skill should be used when reviewing PRs, evaluating implementation against plans, assessing architectural decisions, code quality, and providing actionable feedback.",
+  "sourceRepository": "Castlebin/awesome-opencode-skills",
+  "upstreamOriginRepository": "Castlebin/awesome-opencode-skills",
+  "sourceUrl": "https://github.com/Castlebin/awesome-opencode-skills/tree/HEAD/staff-engineer-review",
+  "author": "Castlebin",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Staff Engineer Review",
+    "Overview",
+    "When to Use This Skill",
+    "Review Workflow",
+    "1. Gather Inputs",
+    "2. Plan vs Implementation Alignment",
+    "3. Architectural & Design Review",
+    "4. Code Quality Review",
+    "5. Correctness & Risk Analysis",
+    "6. Performance Considerations"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

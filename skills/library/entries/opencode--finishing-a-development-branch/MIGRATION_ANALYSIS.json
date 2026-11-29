@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0054",
+  "originalRegistryId": "skill-1795954367115-0e09a5",
+  "name": "finishing-a-development-branch",
+  "folderName": "opencode--finishing-a-development-branch",
+  "category": "agent-skill",
+  "purpose": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work",
+  "sourceRepository": "Castlebin/awesome-opencode-skills",
+  "upstreamOriginRepository": "Castlebin/awesome-opencode-skills",
+  "sourceUrl": "https://github.com/Castlebin/awesome-opencode-skills/tree/HEAD/finishing-a-development-branch",
+  "author": "Castlebin",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Finishing a Development Branch",
+    "Overview",
+    "Step 1: Verify Tests",
+    "Step 2: Detect Environment",
+    "Capture now, while still inside the workspace \u2014 Step 5 changes directory",
+    "before cleanup (Step 6) needs this value",
+    "Step 3: Determine Base Branch",
+    "Step 4: Present Options",
+    "Step 5: Execute Choice",
+    "Option 1: Merge Locally"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

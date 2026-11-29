@@ -1,0 +1,57 @@
+{
+  "stableId": "mf-ref-0085",
+  "originalRegistryId": "skill-1795954369450-5f6830",
+  "name": "ck:agent-browser",
+  "folderName": "translator--agent-browser",
+  "category": "agent-skill",
+  "purpose": "AI-optimized browser automation CLI with context-efficient snapshots. Use for long autonomous sessions, self-verifying workflows, video recording, and cloud browser testing (Browserbase).",
+  "sourceRepository": "phuc-nt/my-translator",
+  "upstreamOriginRepository": "phuc-nt/my-translator",
+  "sourceUrl": "https://github.com/phuc-nt/my-translator/tree/HEAD/.opencode/skills/agent-browser",
+  "author": "phuc-nt",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source video/audio media path or composition parameters"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Edited video timeline, composition code, or rendered MP4/OTIO specification"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "agent-browser Skill",
+    "Quick Start",
+    "Install globally",
+    "Download Chromium (one-time)",
+    "Linux: include system deps",
+    "Verify",
+    "Core Workflow",
+    "1. Navigate",
+    "2. Snapshot (get interactive elements with refs)",
+    "Output: button \"Sign In\" @e1, textbox \"Email\" @e2, ..."
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

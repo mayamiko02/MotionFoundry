@@ -1,0 +1,67 @@
+{
+  "stableId": "mf-ref-0541",
+  "originalRegistryId": "skill-1795954540212-af472b",
+  "name": "stitch::extract-static-html",
+  "folderName": "flitzrrr--extract-static-html",
+  "category": "agent-skill",
+  "purpose": "Extract self-contained static HTML from a built web application or React components by inlining CSS and images. Use this skill whenever you need to capture a specific UI state, share a static version of a page, or prepare assets for Stitch upload, even if the ",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "google-labs-code/stitch-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/google-stitch-skills/plugins/stitch-design/skills/extract-static-html",
+  "author": "Google Labs",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree",
+    "CLI/script arguments for 5 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Node.js"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Extract Static HTML",
+    "Which Strategy to Use",
+    "Strategy A: Puppeteer Snapshot (Recommended)",
+    "Prerequisites",
+    "Workflow",
+    "Script Flags",
+    "What It Does Automatically",
+    "Framework Notes",
+    "Troubleshooting",
+    "Auth-Gated Pages"
+  ],
+  "helperScriptsCount": 5,
+  "helperScripts": [
+    "scripts/extract_inline_html.ts",
+    "scripts/frame_policy.ts",
+    "scripts/html_serialize.ts",
+    "scripts/post_process.ts",
+    "scripts/snapshot.ts"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 5 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

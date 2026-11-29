@@ -1,0 +1,70 @@
+{
+  "stableId": "mf-ref-0777",
+  "originalRegistryId": "skill-1795954540417-1505af",
+  "name": "pydicom",
+  "folderName": "flitzrrr--pydicom",
+  "category": "production-instructions",
+  "purpose": "Reads, inspects, writes, transforms, and preflights local DICOM datasets and pixel data. Applies to DICOM metadata, transfer syntaxes, compression plugins, frames, private elements, JSON, and bounded de-identification review.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "K-Dense-AI/claude-scientific-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/scientific-skills/skills/pydicom",
+  "author": "K-Dense AI",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 10 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "pydicom",
+    "Mandatory safety boundary",
+    "Installation",
+    "JPEG/JPEG-LS, JPEG 2000/HTJ2K, and faster RLE through pylibjpeg",
+    "JPEG-LS encoder/decoder",
+    "Alternative decoder with platform-specific wheels",
+    "Choose the workflow",
+    "Read datasets safely",
+    "Dataset, DataElement, and sequences",
+    "Add all attributes required by the selected IOD before writing."
+  ],
+  "helperScriptsCount": 10,
+  "helperScripts": [
+    "scripts/__init__.py",
+    "scripts/_common.py",
+    "scripts/anonymize_dicom.py",
+    "scripts/deidentification_audit.py",
+    "scripts/dicom_inventory.py",
+    "scripts/dicom_to_image.py",
+    "scripts/extract_metadata.py",
+    "scripts/pixel_frame_planner.py",
+    "scripts/transfer_syntax_inspector.py",
+    "scripts/uid_mapping_validator.py"
+  ],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 10 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

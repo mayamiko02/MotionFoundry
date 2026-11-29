@@ -1,0 +1,56 @@
+{
+  "stableId": "mf-ref-0898",
+  "originalRegistryId": "skill-1795954540516-a3fe87",
+  "name": "review-walkthrough",
+  "folderName": "flitzrrr--review-walkthrough",
+  "category": "production-instructions",
+  "purpose": "Generates an interactive HTML walkthrough for reviewing code changes. Use only when explicitly called.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "trailofbits/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/trailofbits-skills/plugins/review-walkthrough/skills/review-walkthrough",
+  "author": "Trail of Bits",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "CC-BY-SA-4.0",
+  "licenseClass": "sharealike-content",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "CC BY-SA 4.0 permits verbatim redistribution of unmodified skill documentation in its isolated directory with upstream attribution preserved.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 1 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python",
+    "Python >=3.11"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Review Walkthrough",
+    "Capture the branch diff",
+    "Shape the review",
+    "Render the artifact"
+  ],
+  "helperScriptsCount": 1,
+  "helperScripts": [
+    "scripts/render_walkthrough.py"
+  ],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 1 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

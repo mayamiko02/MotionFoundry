@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0866",
+  "originalRegistryId": "skill-1795954540489-914c30",
+  "name": "constant-time-analysis",
+  "folderName": "flitzrrr--constant-time-analysis",
+  "category": "production-instructions",
+  "purpose": "Detects timing side-channel vulnerabilities in cryptographic code. Use when implementing or reviewing crypto code, encountering division on secrets, secret-dependent branches, or constant-time programming questions in C, C++, Go, Rust, Swift, Java, Kotlin, C#,",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "trailofbits/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/trailofbits-skills/plugins/constant-time-analysis/skills/constant-time-analysis",
+  "author": "Trail of Bits",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "CC-BY-SA-4.0",
+  "licenseClass": "sharealike-content",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "CC BY-SA 4.0 permits verbatim redistribution of unmodified skill documentation in its isolated directory with upstream attribution preserved.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Constant-Time Analysis",
+    "When to Use",
+    "When NOT to Use",
+    "Language Routing",
+    "Running the Analyzer",
+    "Per-language coverage limits",
+    "Prerequisites",
+    "Interpreting Results",
+    "Triaging Findings",
+    "Limitations"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

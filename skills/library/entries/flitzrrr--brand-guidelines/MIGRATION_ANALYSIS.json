@@ -1,0 +1,65 @@
+{
+  "stableId": "mf-ref-0430",
+  "originalRegistryId": "skill-1795954540099-822db3",
+  "name": "brand-guidelines",
+  "folderName": "flitzrrr--brand-guidelines",
+  "category": "motion-template",
+  "purpose": "Applies Anthropic",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "anthropics/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/anthropic-skills/skills/brand-guidelines",
+  "author": "Anthropic",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Anthropic Brand Styling",
+    "Overview",
+    "Brand Guidelines",
+    "Colors",
+    "Typography",
+    "Features",
+    "Smart Font Application",
+    "Text Styling",
+    "Shape and Accent Colors",
+    "Technical Details"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: motion-template",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": {
+    "baseSlug": "brand-guidelines",
+    "isDuplicateSlug": true,
+    "canonicalFolderName": "flitzrrr--brand-guidelines",
+    "role": "canonical_primary",
+    "peerFolderNames": [
+      "opencode--brand-guidelines"
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "stableId": "mf-ref-0174",
+  "originalRegistryId": "skill-1795954385937-c4e442",
+  "name": "plan-review-criteria",
+  "folderName": "penpot--plan-review-criteria",
+  "category": "production-instructions",
+  "purpose": "Criteria for reviewing implementation plans, including evidence, severity and verdicts. Loaded by the review-plan subagent.",
+  "sourceRepository": "penpot/penpot",
+  "upstreamOriginRepository": "penpot/penpot",
+  "sourceUrl": "https://github.com/penpot/penpot/tree/HEAD/.agents/skills/plan-review-criteria",
+  "author": "penpot",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MPL-2.0",
+  "licenseClass": "weak-copyleft-file-level",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Mozilla Public License 2.0 permits unmodified file-level redistribution alongside MIT software when attribution and source notices are preserved.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Plan Review Criteria",
+    "Evidence and scope",
+    "Six review axes",
+    "1. Completeness",
+    "2. Task quality",
+    "3. Architecture and sequencing",
+    "4. Risk coverage",
+    "5. Actionability and verification",
+    "6. Proposed solution quality",
+    "Findings and verdict"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

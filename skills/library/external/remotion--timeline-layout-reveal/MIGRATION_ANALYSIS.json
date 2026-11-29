@@ -1,0 +1,52 @@
+{
+  "stableId": "mf-ref-0257",
+  "originalRegistryId": "skill-1795954464156-809fd6",
+  "name": "timeline-layout-reveal",
+  "folderName": "remotion--timeline-layout-reveal",
+  "category": "video-workflow",
+  "purpose": "Capture matching 2x Remotion Studio timeline screenshots and make a before/after crop reveal in packages/brand. Use for timeline layout comparison videos, including recapturing a historical layout.",
+  "sourceRepository": "remotion-dev/remotion",
+  "upstreamOriginRepository": "remotion-dev/remotion",
+  "sourceUrl": "https://github.com/remotion-dev/remotion/tree/HEAD/.agents/skills/timeline-layout-reveal",
+  "author": "Remotion AG",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Remotion-License",
+  "licenseClass": "source-available-restricted",
+  "migrationDisposition": "external_reference_restricted",
+  "dispositionReason": "Governed by the dual-tier Remotion License (`LICENSE.md`), which prohibits copying or redistributing code for relicensing/sublicensing without explicit permission. Preserved as a complete metadata & analysis record linking directly to upstream `remotion-dev/remotion`.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source video/audio media path or composition parameters"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Edited video timeline, composition code, or rendered MP4/OTIO specification"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Timeline Layout Reveal",
+    "Matching captures",
+    "Historical before view",
+    "Reveal and delivery"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: video-workflow",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`.",
+    "Source files excluded from public repository due to licence terms; linked to upstream URL."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

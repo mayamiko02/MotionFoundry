@@ -1,0 +1,56 @@
+{
+  "stableId": "mf-ref-0329",
+  "originalRegistryId": "skill-1795954540025-70d26a",
+  "name": "offensive-cicd-pipeline",
+  "folderName": "flitzrrr--offensive-cicd-pipeline",
+  "category": "agent-skill",
+  "purpose": "Comprehensive CI/CD pipeline exploitation methodology covering GitHub Actions injection vectors (expression injection via PR titles and issue bodies, workflow_run event abuse, GITHUB_TOKEN over-scoping, composite action supply chain compromise), Jenkins attack",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "SnailSploit/Claude-Red",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/SnailSploit-Claude-Red/Skills/cicd/offensive-cicd-pipeline",
+  "author": "SnailSploit",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Offensive CI/CD Pipeline Exploitation",
+    "Quick Workflow",
+    "GitHub Actions Expression Injection",
+    "Search for expression injection sinks in workflow files",
+    "Vulnerable: PR title flows directly into shell execution",
+    "Attacker's PR modifies the artifact upload step",
+    "The workflow_run handler in the default branch processes artifacts unsafely",
+    "Inside a compromised workflow step, dump token permissions",
+    "Check if the token can push to the repository",
+    "Vulnerable: references a tag that can be force-pushed"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`.",
+    "Security assessment / red-team reference documentation \u2014 for authorized defensive auditing only."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

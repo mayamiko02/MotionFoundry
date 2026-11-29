@@ -1,0 +1,73 @@
+{
+  "stableId": "mf-ref-0125",
+  "originalRegistryId": "skill-1795954369489-3a971c",
+  "name": "ck:media-processing",
+  "folderName": "translator--media-processing",
+  "category": "video-workflow",
+  "purpose": "Process media with FFmpeg (video/audio), ImageMagick (images), RMBG (AI background removal). Use for encoding, format conversion, filters, thumbnails, batch processing, HLS/DASH streaming.",
+  "sourceRepository": "phuc-nt/my-translator",
+  "upstreamOriginRepository": "phuc-nt/my-translator",
+  "sourceUrl": "https://github.com/phuc-nt/my-translator/tree/HEAD/.opencode/skills/media-processing",
+  "author": "phuc-nt",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source video/audio media path or composition parameters",
+    "CLI/script arguments for 6 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Edited video timeline, composition code, or rendered MP4/OTIO specification"
+  ],
+  "dependencies": [
+    "pip:pytest>=8.0.0",
+    "pip:pytest-cov>=4.1.0",
+    "pip:pytest-mock>=3.12.0",
+    "pip:pytest>=7.4.0"
+  ],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Media Processing Skill",
+    "Tool Selection",
+    "Installation",
+    "macOS",
+    "Ubuntu/Debian",
+    "Verify",
+    "Essential Commands",
+    "Video: Convert/re-encode",
+    "Video: Extract audio",
+    "Image: Convert/resize"
+  ],
+  "helperScriptsCount": 6,
+  "helperScripts": [
+    "scripts/batch-remove-background.sh",
+    "scripts/batch_resize.py",
+    "scripts/media_convert.py",
+    "scripts/remove-background.sh",
+    "scripts/remove-bg-node.js",
+    "scripts/video_optimize.py"
+  ],
+  "capabilities": [
+    "Category: video-workflow",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 6 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

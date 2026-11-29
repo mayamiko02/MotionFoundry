@@ -1,0 +1,57 @@
+{
+  "stableId": "mf-ref-0569",
+  "originalRegistryId": "skill-1795954540240-585d43",
+  "name": "terraform-test",
+  "folderName": "flitzrrr--terraform-test",
+  "category": "agent-skill",
+  "purpose": "Comprehensive guide for writing and running Terraform tests. Use when creating test files (.tftest.hcl), writing test scenarios with run blocks, validating infrastructure behavior with assertions, mocking providers and data sources, testing module outputs and ",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "hashicorp/agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/hashicorp-skills/plugins/terraform/skills/terraform-test",
+  "author": "HashiCorp",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MPL-2.0",
+  "licenseClass": "weak-copyleft-file-level",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Mozilla Public License 2.0 permits unmodified file-level redistribution alongside MIT software when attribution and source notices are preserved.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Terraform Test",
+    "Reference Files",
+    "Core Concepts",
+    "File Structure",
+    "Test File Structure",
+    "Optional: test-wide settings",
+    "Optional: file-level variables (highest precedence, override all other sources)",
+    "Optional: provider configuration",
+    "Required: at least one run block",
+    "Run Block"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

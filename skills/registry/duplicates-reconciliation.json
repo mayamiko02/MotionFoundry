@@ -1,0 +1,896 @@
+{
+  "duplicateBaseSlugsCount": 30,
+  "totalEntriesInvolved": 62,
+  "groups": [
+    {
+      "baseSlug": "backend-development",
+      "entryCount": 2,
+      "canonicalFolderName": "flitzrrr--backend-development",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-flitzrrr--backend-development",
+          "originalId": "skill-1795954540015-14a84f",
+          "folderName": "flitzrrr--backend-development",
+          "sourceRepo": "flitzrrr/agent-skills",
+          "verifiedLicense": "MIT",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "b093e8bf1a6bed57",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-translator--backend-development",
+          "originalId": "skill-1795954369455-a5bb1c",
+          "folderName": "translator--backend-development",
+          "sourceRepo": "phuc-nt/my-translator",
+          "verifiedLicense": "MIT",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "44590ca22cb0e680",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "brand-guidelines",
+      "entryCount": 2,
+      "canonicalFolderName": "flitzrrr--brand-guidelines",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-flitzrrr--brand-guidelines",
+          "originalId": "skill-1795954540099-822db3",
+          "folderName": "flitzrrr--brand-guidelines",
+          "sourceRepo": "flitzrrr/agent-skills",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "1120b3769e2985ce",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-opencode--brand-guidelines",
+          "originalId": "skill-1795954367098-7d30f6",
+          "folderName": "opencode--brand-guidelines",
+          "sourceRepo": "Castlebin/awesome-opencode-skills",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "045332ab502986e9",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "canvas-design",
+      "entryCount": 2,
+      "canonicalFolderName": "flitzrrr--canvas-design",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-flitzrrr--canvas-design",
+          "originalId": "skill-1795954540105-59bda6",
+          "folderName": "flitzrrr--canvas-design",
+          "sourceRepo": "flitzrrr/agent-skills",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "a1f288079624402f",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-opencode--canvas-design",
+          "originalId": "skill-1795954367105-763d60",
+          "folderName": "opencode--canvas-design",
+          "sourceRepo": "Castlebin/awesome-opencode-skills",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "15cb25f70e48c6a8",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "changelog-generator",
+      "entryCount": 2,
+      "canonicalFolderName": "flitzrrr--changelog-generator",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-flitzrrr--changelog-generator",
+          "originalId": "skill-1795954540017-669898",
+          "folderName": "flitzrrr--changelog-generator",
+          "sourceRepo": "flitzrrr/agent-skills",
+          "verifiedLicense": "MIT",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "c1bed2ffa66b764b",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-opencode--changelog-generator",
+          "originalId": "skill-1795954367105-7ce7c8",
+          "folderName": "opencode--changelog-generator",
+          "sourceRepo": "Castlebin/awesome-opencode-skills",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "2ec2d8f4847e9aac",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "code-review",
+      "entryCount": 2,
+      "canonicalFolderName": "flitzrrr--code-review",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-flitzrrr--code-review",
+          "originalId": "skill-1795954540014-4ebea5",
+          "folderName": "flitzrrr--code-review",
+          "sourceRepo": "flitzrrr/agent-skills",
+          "verifiedLicense": "CC0-1.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "d7a8599406b76e80",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-translator--code-review",
+          "originalId": "skill-1795954369464-56bf57",
+          "folderName": "translator--code-review",
+          "sourceRepo": "phuc-nt/my-translator",
+          "verifiedLicense": "MIT",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "a5ac2bd82922db87",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "content-research-writer",
+      "entryCount": 2,
+      "canonicalFolderName": "flitzrrr--content-research-writer",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-flitzrrr--content-research-writer",
+          "originalId": "skill-1795954540018-33fa7d",
+          "folderName": "flitzrrr--content-research-writer",
+          "sourceRepo": "flitzrrr/agent-skills",
+          "verifiedLicense": "MIT",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "3ab99ee76b1a0600",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-opencode--content-research-writer",
+          "originalId": "skill-1795954367106-62c165",
+          "folderName": "opencode--content-research-writer",
+          "sourceRepo": "Castlebin/awesome-opencode-skills",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "7e52aa437189eb56",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "context-engineering",
+      "entryCount": 2,
+      "canonicalFolderName": "translator--context-engineering",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-translator--context-engineering",
+          "originalId": "skill-1795954369466-947d26",
+          "folderName": "translator--context-engineering",
+          "sourceRepo": "phuc-nt/my-translator",
+          "verifiedLicense": "MIT",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "359e08a5843da91e",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-flitzrrr--context-engineering",
+          "originalId": "skill-1795954540081-b087a6",
+          "folderName": "flitzrrr--context-engineering",
+          "sourceRepo": "flitzrrr/agent-skills",
+          "verifiedLicense": "MIT",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "5ee2929d3aded015",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "copywriting",
+      "entryCount": 2,
+      "canonicalFolderName": "translator--copywriting",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-translator--copywriting",
+          "originalId": "skill-1795954369467-20efe2",
+          "folderName": "translator--copywriting",
+          "sourceRepo": "phuc-nt/my-translator",
+          "verifiedLicense": "MIT",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "8babcf803814ae54",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-flitzrrr--copywriting",
+          "originalId": "skill-1795954540264-d643fa",
+          "folderName": "flitzrrr--copywriting",
+          "sourceRepo": "flitzrrr/agent-skills",
+          "verifiedLicense": "MIT",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "86dc0466493e8ac5",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "docs",
+      "entryCount": 2,
+      "canonicalFolderName": "translator--docs",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-translator--docs",
+          "originalId": "skill-1795954369474-e00776",
+          "folderName": "translator--docs",
+          "sourceRepo": "phuc-nt/my-translator",
+          "verifiedLicense": "MIT",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "813ab5eae3a9f151",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-remotion--docs",
+          "originalId": "skill-1795954464146-2156ea",
+          "folderName": "remotion--docs",
+          "sourceRepo": "remotion-dev/remotion",
+          "verifiedLicense": "Remotion-License",
+          "migrationDisposition": "external_reference_restricted",
+          "skillMdSha256": "d5c599adf9e506b8",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "docx",
+      "entryCount": 2,
+      "canonicalFolderName": "flitzrrr--docx",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-flitzrrr--docx",
+          "originalId": "skill-1795954540116-9ba896",
+          "folderName": "flitzrrr--docx",
+          "sourceRepo": "flitzrrr/agent-skills",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "895d5aa6c4cd98e4",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-opencode--docx",
+          "originalId": "skill-1795954367110-2c1491",
+          "folderName": "opencode--docx",
+          "sourceRepo": "Castlebin/awesome-opencode-skills",
+          "verifiedLicense": "Anthropic-Proprietary-2025",
+          "migrationDisposition": "external_reference_restricted",
+          "skillMdSha256": "bdabcf1e31435199",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "frontend-design",
+      "entryCount": 2,
+      "canonicalFolderName": "flitzrrr--frontend-design",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-flitzrrr--frontend-design",
+          "originalId": "skill-1795954540117-c2cb5c",
+          "folderName": "flitzrrr--frontend-design",
+          "sourceRepo": "flitzrrr/agent-skills",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "d91970639e9f5c37",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-translator--frontend-design",
+          "originalId": "skill-1795954369479-115dde",
+          "folderName": "translator--frontend-design",
+          "sourceRepo": "phuc-nt/my-translator",
+          "verifiedLicense": "MIT",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "f878ad095074e150",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "hyperframes",
+      "entryCount": 2,
+      "canonicalFolderName": "hyperframes--hyperframes",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-hyperframes--hyperframes",
+          "originalId": "skill-1795954432121-57f30e",
+          "folderName": "hyperframes--hyperframes",
+          "sourceRepo": "heygen-com/hyperframes",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "6c67ce2bea9d0078",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-herk--hyperframes",
+          "originalId": "skill-1795954365378-187cb5",
+          "folderName": "herk--hyperframes",
+          "sourceRepo": "nateherkai/herk-edit-kit",
+          "verifiedLicense": "MIT",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "c6331e984e08b312",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "hyperframes-cli",
+      "entryCount": 2,
+      "canonicalFolderName": "hyperframes--hyperframes-cli",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-hyperframes--hyperframes-cli",
+          "originalId": "skill-1795954432123-a91eb6",
+          "folderName": "hyperframes--hyperframes-cli",
+          "sourceRepo": "heygen-com/hyperframes",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "f9666e4c9e23908c",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-herk--hyperframes-cli",
+          "originalId": "skill-1795954365378-393ee4",
+          "folderName": "herk--hyperframes-cli",
+          "sourceRepo": "nateherkai/herk-edit-kit",
+          "verifiedLicense": "MIT",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "e4c9c24005ed5da3",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "hyperframes-registry",
+      "entryCount": 2,
+      "canonicalFolderName": "hyperframes--hyperframes-registry",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-hyperframes--hyperframes-registry",
+          "originalId": "skill-1795954432126-b063f4",
+          "folderName": "hyperframes--hyperframes-registry",
+          "sourceRepo": "heygen-com/hyperframes",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "dc17b1d44ad2cf99",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-herk--hyperframes-registry",
+          "originalId": "skill-1795954365379-7518e1",
+          "folderName": "herk--hyperframes-registry",
+          "sourceRepo": "nateherkai/herk-edit-kit",
+          "verifiedLicense": "MIT",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "0248bfb9968d53ea",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "internal-comms",
+      "entryCount": 2,
+      "canonicalFolderName": "flitzrrr--internal-comms",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-flitzrrr--internal-comms",
+          "originalId": "skill-1795954540117-126443",
+          "folderName": "flitzrrr--internal-comms",
+          "sourceRepo": "flitzrrr/agent-skills",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "067b7587a344a928",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-opencode--internal-comms",
+          "originalId": "skill-1795954367116-92aec7",
+          "folderName": "opencode--internal-comms",
+          "sourceRepo": "Castlebin/awesome-opencode-skills",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "4939557f03431c25",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "mcp-builder",
+      "entryCount": 3,
+      "canonicalFolderName": "flitzrrr--mcp-builder",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-flitzrrr--mcp-builder",
+          "originalId": "skill-1795954540118-f6e059",
+          "folderName": "flitzrrr--mcp-builder",
+          "sourceRepo": "flitzrrr/agent-skills",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "b483b56d66731344",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-opencode--mcp-builder",
+          "originalId": "skill-1795954367121-12d042",
+          "folderName": "opencode--mcp-builder",
+          "sourceRepo": "Castlebin/awesome-opencode-skills",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "b1010e90adcb8fd6",
+          "roleInGroup": "namespaced_variant"
+        },
+        {
+          "stableId": "mf-cat-0003-translator--mcp-builder",
+          "originalId": "skill-1795954369486-5b6686",
+          "folderName": "translator--mcp-builder",
+          "sourceRepo": "phuc-nt/my-translator",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "b468fc065d57e46f",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "pdf",
+      "entryCount": 2,
+      "canonicalFolderName": "flitzrrr--pdf",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-flitzrrr--pdf",
+          "originalId": "skill-1795954540119-bfbf9e",
+          "folderName": "flitzrrr--pdf",
+          "sourceRepo": "flitzrrr/agent-skills",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "d1c7caf5f35eb7d3",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-opencode--pdf",
+          "originalId": "skill-1795954367110-adb347",
+          "folderName": "opencode--pdf",
+          "sourceRepo": "Castlebin/awesome-opencode-skills",
+          "verifiedLicense": "Anthropic-Proprietary-2025",
+          "migrationDisposition": "external_reference_restricted",
+          "skillMdSha256": "050877e00821474c",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "pptx",
+      "entryCount": 2,
+      "canonicalFolderName": "flitzrrr--pptx",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-flitzrrr--pptx",
+          "originalId": "skill-1795954540122-c90389",
+          "folderName": "flitzrrr--pptx",
+          "sourceRepo": "flitzrrr/agent-skills",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "598c981d93f2173b",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-opencode--pptx",
+          "originalId": "skill-1795954367114-c08265",
+          "folderName": "opencode--pptx",
+          "sourceRepo": "Castlebin/awesome-opencode-skills",
+          "verifiedLicense": "Anthropic-Proprietary-2025",
+          "migrationDisposition": "external_reference_restricted",
+          "skillMdSha256": "057d6d89eb9fd8aa",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "react-best-practices",
+      "entryCount": 2,
+      "canonicalFolderName": "flitzrrr--react-best-practices",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-flitzrrr--react-best-practices",
+          "originalId": "skill-1795954540559-c0913a",
+          "folderName": "flitzrrr--react-best-practices",
+          "sourceRepo": "flitzrrr/agent-skills",
+          "verifiedLicense": "MIT",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "71ed7794962fa6e8",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-translator--react-best-practices",
+          "originalId": "skill-1795954369500-6e11bb",
+          "folderName": "translator--react-best-practices",
+          "sourceRepo": "phuc-nt/my-translator",
+          "verifiedLicense": "MIT",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "1f62108effb1e039",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "remotion",
+      "entryCount": 2,
+      "canonicalFolderName": "flitzrrr--remotion",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-flitzrrr--remotion",
+          "originalId": "skill-1795954540202-ea7062",
+          "folderName": "flitzrrr--remotion",
+          "sourceRepo": "flitzrrr/agent-skills",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "7147fc5a627081fc",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-translator--remotion",
+          "originalId": "skill-1795954369501-4278f7",
+          "folderName": "translator--remotion",
+          "sourceRepo": "phuc-nt/my-translator",
+          "verifiedLicense": "MIT",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "9097dd05eaff81f6",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "review-plan",
+      "entryCount": 2,
+      "canonicalFolderName": "flitzrrr--review-plan",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-flitzrrr--review-plan",
+          "originalId": "skill-1795954540299-f4ad5d",
+          "folderName": "flitzrrr--review-plan",
+          "sourceRepo": "flitzrrr/agent-skills",
+          "verifiedLicense": "MIT",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "950938a667efea5e",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-penpot--review-plan",
+          "originalId": "skill-1795954385938-ff3d4a",
+          "folderName": "penpot--review-plan",
+          "sourceRepo": "penpot/penpot",
+          "verifiedLicense": "MPL-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "6a43e2a73a6826fc",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "security-and-hardening",
+      "entryCount": 2,
+      "canonicalFolderName": "flitzrrr--security-and-hardening",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-flitzrrr--security-and-hardening",
+          "originalId": "skill-1795954540088-00544c",
+          "folderName": "flitzrrr--security-and-hardening",
+          "sourceRepo": "flitzrrr/agent-skills",
+          "verifiedLicense": "MIT",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "61eb8050566ffab5",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-penpot--security-and-hardening",
+          "originalId": "skill-1795954385939-3a0707",
+          "folderName": "penpot--security-and-hardening",
+          "sourceRepo": "penpot/penpot",
+          "verifiedLicense": "MPL-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "91bd453a30afb5d4",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "skill-creator",
+      "entryCount": 3,
+      "canonicalFolderName": "translator--skill-creator",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-translator--skill-creator",
+          "originalId": "skill-1795954369509-939ab4",
+          "folderName": "translator--skill-creator",
+          "sourceRepo": "phuc-nt/my-translator",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "94e4ecffa585a0ab",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-flitzrrr--skill-creator",
+          "originalId": "skill-1795954540123-5b410d",
+          "folderName": "flitzrrr--skill-creator",
+          "sourceRepo": "flitzrrr/agent-skills",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "dcd4803e61e913e6",
+          "roleInGroup": "namespaced_variant"
+        },
+        {
+          "stableId": "mf-cat-0003-opencode--skill-creator",
+          "originalId": "skill-1795954367124-b5d22f",
+          "folderName": "opencode--skill-creator",
+          "sourceRepo": "Castlebin/awesome-opencode-skills",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "b84561d278c515d2",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "slack-gif-creator",
+      "entryCount": 2,
+      "canonicalFolderName": "flitzrrr--slack-gif-creator",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-flitzrrr--slack-gif-creator",
+          "originalId": "skill-1795954540124-67498f",
+          "folderName": "flitzrrr--slack-gif-creator",
+          "sourceRepo": "flitzrrr/agent-skills",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "2efca615ce55a3ed",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-opencode--slack-gif-creator",
+          "originalId": "skill-1795954367126-c34725",
+          "folderName": "opencode--slack-gif-creator",
+          "sourceRepo": "Castlebin/awesome-opencode-skills",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "e5ce81d3dc40e778",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "template-skill",
+      "entryCount": 2,
+      "canonicalFolderName": "opencode--template-skill",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-opencode--template-skill",
+          "originalId": "skill-1795954367127-4534a0",
+          "folderName": "opencode--template-skill",
+          "sourceRepo": "Castlebin/awesome-opencode-skills",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "a0e90c1bb48851b0",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-translator--template-skill",
+          "originalId": "skill-1795954369513-21683d",
+          "folderName": "translator--template-skill",
+          "sourceRepo": "phuc-nt/my-translator",
+          "verifiedLicense": "MIT",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "ca724d5f91b070eb",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "test-driven-development",
+      "entryCount": 2,
+      "canonicalFolderName": "flitzrrr--test-driven-development",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-flitzrrr--test-driven-development",
+          "originalId": "skill-1795954540090-55b3c5",
+          "folderName": "flitzrrr--test-driven-development",
+          "sourceRepo": "flitzrrr/agent-skills",
+          "verifiedLicense": "MIT",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "e091e4569a448c03",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-opencode--test-driven-development",
+          "originalId": "skill-1795954367127-f8d73c",
+          "folderName": "opencode--test-driven-development",
+          "sourceRepo": "Castlebin/awesome-opencode-skills",
+          "verifiedLicense": "MIT",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "bf1b8216e523851a",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "theme-factory",
+      "entryCount": 2,
+      "canonicalFolderName": "flitzrrr--theme-factory",
+      "byteIdenticalSkillMd": true,
+      "reconciliationStrategy": "Byte-identical upstream mirror preserved under distinct namespace prefix with cross-reference to canonical entry.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-flitzrrr--theme-factory",
+          "originalId": "skill-1795954540125-1ae4e7",
+          "folderName": "flitzrrr--theme-factory",
+          "sourceRepo": "flitzrrr/agent-skills",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "c35893e221e28895",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-opencode--theme-factory",
+          "originalId": "skill-1795954367128-12d931",
+          "folderName": "opencode--theme-factory",
+          "sourceRepo": "Castlebin/awesome-opencode-skills",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "c35893e221e28895",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "web-design-guidelines",
+      "entryCount": 2,
+      "canonicalFolderName": "flitzrrr--web-design-guidelines",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-flitzrrr--web-design-guidelines",
+          "originalId": "skill-1795954540568-cfacc4",
+          "folderName": "flitzrrr--web-design-guidelines",
+          "sourceRepo": "flitzrrr/agent-skills",
+          "verifiedLicense": "MIT",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "360b1240acfffa95",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-translator--web-design-guidelines",
+          "originalId": "skill-1795954369525-ba7952",
+          "folderName": "translator--web-design-guidelines",
+          "sourceRepo": "phuc-nt/my-translator",
+          "verifiedLicense": "MIT",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "35660280b40cbe68",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "webapp-testing",
+      "entryCount": 2,
+      "canonicalFolderName": "flitzrrr--webapp-testing",
+      "byteIdenticalSkillMd": true,
+      "reconciliationStrategy": "Byte-identical upstream mirror preserved under distinct namespace prefix with cross-reference to canonical entry.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-flitzrrr--webapp-testing",
+          "originalId": "skill-1795954540126-dfc54f",
+          "folderName": "flitzrrr--webapp-testing",
+          "sourceRepo": "flitzrrr/agent-skills",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "51b7349e77ec63b7",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-opencode--webapp-testing",
+          "originalId": "skill-1795954367130-9960ea",
+          "folderName": "opencode--webapp-testing",
+          "sourceRepo": "Castlebin/awesome-opencode-skills",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "51b7349e77ec63b7",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    },
+    {
+      "baseSlug": "xlsx",
+      "entryCount": 2,
+      "canonicalFolderName": "flitzrrr--xlsx",
+      "byteIdenticalSkillMd": false,
+      "reconciliationStrategy": "Distinct upstream implementations sharing a common topic slug; preserved under namespace-prefixed IDs with canonical recommendation.",
+      "members": [
+        {
+          "stableId": "mf-cat-0001-flitzrrr--xlsx",
+          "originalId": "skill-1795954540129-c1403c",
+          "folderName": "flitzrrr--xlsx",
+          "sourceRepo": "flitzrrr/agent-skills",
+          "verifiedLicense": "Apache-2.0",
+          "migrationDisposition": "included_in_github",
+          "skillMdSha256": "f32b1c2b5d5d31e0",
+          "roleInGroup": "canonical_primary"
+        },
+        {
+          "stableId": "mf-cat-0002-opencode--xlsx",
+          "originalId": "skill-1795954367115-095253",
+          "folderName": "opencode--xlsx",
+          "sourceRepo": "Castlebin/awesome-opencode-skills",
+          "verifiedLicense": "Anthropic-Proprietary-2025",
+          "migrationDisposition": "external_reference_restricted",
+          "skillMdSha256": "1c90815352616b25",
+          "roleInGroup": "namespaced_variant"
+        }
+      ]
+    }
+  ]
+}

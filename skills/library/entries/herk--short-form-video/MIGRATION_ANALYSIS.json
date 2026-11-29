@@ -1,0 +1,57 @@
+{
+  "stableId": "mf-ref-0034",
+  "originalRegistryId": "skill-1795954365383-2a7db1",
+  "name": "short-form-video",
+  "folderName": "herk--short-form-video",
+  "category": "video-workflow",
+  "purpose": "Maintain the existing May Shorts teaching compositions using their legacy face-mode, scene-overlay, and karaoke-caption patterns. Use only when working on those examples or explicitly requesting this legacy scaffold. For new reels, Shorts, or short advertiseme",
+  "sourceRepository": "nateherkai/herk-edit-kit",
+  "upstreamOriginRepository": "nateherkai/herk-edit-kit",
+  "sourceUrl": "https://github.com/nateherkai/herk-edit-kit/tree/HEAD/.claude/skills/short-form-video",
+  "author": "nateherkai",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source video/audio media path or composition parameters"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Edited video timeline, composition code, or rendered MP4/OTIO specification"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Short-Form Vertical Video (Hyperframes)",
+    "When this skill fires",
+    "The playbook (high-level)",
+    "Composition scaffold (the 4 always-on layers)",
+    "Face-mode choreography (the signature move of short-form)",
+    "Face grading (every short, no exceptions)",
+    "Seam treatment (required for bottom-half scenes)",
+    "Audio-sync protocol (DO NOT skip)",
+    "Scene authoring",
+    "Scene pacing rules (from the 10 principles)"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: video-workflow",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "reimplemented_and_tested_in_native_engine",
+  "nativeCandidacy": {
+    "candidacy": "already_reimplemented_in_native_mf",
+    "nativeSkillId": "mf-video-reel-composer",
+    "evidencePath": "skills/native/mf-video-reel-composer/manifest.json",
+    "rationale": "Short-form social reel production workflow independently implemented in `mf-video-reel-composer`."
+  },
+  "duplicateReconciliation": null
+}

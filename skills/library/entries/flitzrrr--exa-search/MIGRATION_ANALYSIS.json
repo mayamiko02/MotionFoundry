@@ -1,0 +1,64 @@
+{
+  "stableId": "mf-ref-0695",
+  "originalRegistryId": "skill-1795954540333-abbd11",
+  "name": "exa-search",
+  "folderName": "flitzrrr--exa-search",
+  "category": "documentation",
+  "purpose": "Searches scientific and technical web content with Exa and extracts page or PDF text from URLs in batches. Supports scholarly discovery with the publication category and academic domain filters. Applies to requests to search the web, look up current research, ",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "K-Dense-AI/claude-scientific-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/scientific-skills/skills/exa-search",
+  "author": "K-Dense AI",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source document file or structured text/tabular content",
+    "CLI/script arguments for 2 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Formatted document/presentation/spreadsheet artifact"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Exa Web Toolkit",
+    "Routing \u2014 pick the right capability",
+    "Decision guide",
+    "Academic source priority",
+    "Setup",
+    "Authentication",
+    "Extraction limits and freshness",
+    "Verified API and SDK scope",
+    "Tracking header",
+    "Files in this skill"
+  ],
+  "helperScriptsCount": 2,
+  "helperScripts": [
+    "scripts/exa_extract.py",
+    "scripts/exa_search.py"
+  ],
+  "capabilities": [
+    "Category: documentation",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 2 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

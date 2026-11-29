@@ -1,0 +1,71 @@
+{
+  "stableId": "mf-ref-0130",
+  "originalRegistryId": "skill-1795954369495-518ae6",
+  "name": "ck:plans-kanban",
+  "folderName": "translator--plans-kanban",
+  "category": "agent-skill",
+  "purpose": "View plans dashboard with progress tracking and timeline visualization. Use for kanban boards, plan status overview, phase progress, milestone tracking, project visibility.",
+  "sourceRepository": "phuc-nt/my-translator",
+  "upstreamOriginRepository": "phuc-nt/my-translator",
+  "sourceUrl": "https://github.com/phuc-nt/my-translator/tree/HEAD/.opencode/skills/plans-kanban",
+  "author": "phuc-nt",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 9 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [
+    "npm:gray-matter@^4.0.3"
+  ],
+  "runtimes": [
+    "Node.js"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "plans-kanban",
+    "\u26a0\ufe0f Installation Required",
+    "Option 1: Install via ClaudeKit CLI (recommended)",
+    "Option 2: Manual installation",
+    "Purpose",
+    "Quick Start",
+    "View plans dashboard",
+    "Remote access (all interfaces)",
+    "Background mode",
+    "Stop all running servers"
+  ],
+  "helperScriptsCount": 9,
+  "helperScripts": [
+    "assets/dashboard.js",
+    "scripts/server.cjs",
+    "scripts/lib/dashboard-renderer.cjs",
+    "scripts/lib/http-server.cjs",
+    "scripts/lib/plan-metadata-extractor.cjs",
+    "scripts/lib/plan-parser.cjs",
+    "scripts/lib/plan-scanner.cjs",
+    "scripts/lib/port-finder.cjs",
+    "scripts/lib/process-mgr.cjs"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 9 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

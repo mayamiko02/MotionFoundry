@@ -1,0 +1,57 @@
+{
+  "stableId": "mf-ref-0189",
+  "originalRegistryId": "skill-1795954432113-7914f5",
+  "name": "cut-the-curve",
+  "folderName": "hyperframes--cut-the-curve",
+  "category": "agent-skill",
+  "purpose": "The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) plus the two in-scene techniques \u2014 waterfall ENTRY (staggered arrival cascades for title cards / segment openers) and the",
+  "sourceRepository": "heygen-com/hyperframes",
+  "upstreamOriginRepository": "heygen-com/hyperframes",
+  "sourceUrl": "https://github.com/heygen-com/hyperframes/tree/HEAD/.claude/skills/cut-the-curve",
+  "author": "heygen-com",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source video/audio media path or composition parameters"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Edited video timeline, composition code, or rendered MP4/OTIO specification"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Cut the Curve \u2014 the technique catalog",
+    "Catalog",
+    "Z direction is a sign",
+    "Blur logic (all Z variants)",
+    "1. Zoom-Through (forward)",
+    "2. Inverse Zoom-Through (backward)",
+    "3. Cut the Curve (default scene boundary)",
+    "4. Waterfall Cut (word-by-word cut-the-curve)",
+    "5. Rack-Focus Blur-Cut (the visible cut)",
+    "6. Waterfall Entry (in-scene arrival \u2014 not a seam)"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

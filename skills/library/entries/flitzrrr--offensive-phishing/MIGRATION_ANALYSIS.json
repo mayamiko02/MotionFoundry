@@ -1,0 +1,58 @@
+{
+  "stableId": "mf-ref-0365",
+  "originalRegistryId": "skill-1795954540063-166403",
+  "name": "offensive-phishing",
+  "folderName": "flitzrrr--offensive-phishing",
+  "category": "agent-skill",
+  "purpose": "Phishing campaign execution methodology for authorized red team engagements. Covers end-to-end campaign lifecycle: infrastructure provisioning (GoPhish, SMTP relay configuration, domain acquisition and aging, SPF/DKIM/DMARC alignment), payload delivery vectors",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "SnailSploit/Claude-Red",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/SnailSploit-Claude-Red/Skills/social-engineering/offensive-phishing",
+  "author": "SnailSploit",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source video/audio media path or composition parameters"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Edited video timeline, composition code, or rendered MP4/OTIO specification"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Offensive Phishing",
+    "Quick Workflow",
+    "Infrastructure Setup",
+    "Domain Acquisition and Aging",
+    "Check domain availability and WHOIS history",
+    "Verify no existing reputation flags",
+    "Generate homoglyph candidates with dnstwist",
+    "DNS and Email Authentication Records",
+    "SPF record -- authorize your sending IP",
+    "Add as TXT record on your phishing domain:"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`.",
+    "Security assessment / red-team reference documentation \u2014 for authorized defensive auditing only."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

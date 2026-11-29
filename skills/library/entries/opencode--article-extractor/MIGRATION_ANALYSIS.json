@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0038",
+  "originalRegistryId": "skill-1795954367097-3ae5e1",
+  "name": "article-extractor",
+  "folderName": "opencode--article-extractor",
+  "category": "documentation",
+  "purpose": "Extract clean article content from URLs (blog posts, articles, tutorials) and save as readable text. Use when user wants to download, extract, or save an article/blog post from a URL without ads, navigation, or clutter.",
+  "sourceRepository": "Castlebin/awesome-opencode-skills",
+  "upstreamOriginRepository": "Castlebin/awesome-opencode-skills",
+  "sourceUrl": "https://github.com/Castlebin/awesome-opencode-skills/tree/HEAD/article-extractor",
+  "author": "Castlebin",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Article Extractor",
+    "When to Use This Skill",
+    "How It Works",
+    "Priority Order:",
+    "Installation Check",
+    "Option 1: reader (Recommended - Mozilla's Readability)",
+    "or",
+    "Option 2: trafilatura (Python-based, very good)",
+    "Option 3: Fallback (curl + simple parsing)",
+    "Extraction Methods"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: documentation",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

@@ -1,0 +1,62 @@
+{
+  "stableId": "mf-ref-0020",
+  "originalRegistryId": "skill-1795954367093-a6f58e",
+  "name": "Awesome OpenCode Skills (Full Repository)",
+  "folderName": "awesome-opencode-skills-full-repository",
+  "category": "github-repo",
+  "purpose": "A curated list of awesome Opencode Skills, resources, and tools for customizing Opencode AI workflows",
+  "sourceRepository": "Castlebin/awesome-opencode-skills",
+  "upstreamOriginRepository": "Castlebin/awesome-opencode-skills",
+  "sourceUrl": "https://github.com/Castlebin/awesome-opencode-skills",
+  "author": "Castlebin",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Repository configuration / CLI arguments (upstream tool reference)"
+  ],
+  "outputs": [
+    "Upstream library or multi-skill collection artifacts"
+  ],
+  "dependencies": [
+    "pip:anthropic>=0.39.0",
+    "pip:mcp>=1.1.0",
+    "npm:@modelcontextprotocol/sdk@^1.0.0",
+    "npm:zod@^3.22.0",
+    "npm:@types/node@^20.10.0",
+    "npm:typescript@^5.3.0",
+    "npm:playwright@^1.57.0",
+    "pip:pillow>=10.0.0",
+    "pip:imageio>=2.31.0",
+    "pip:imageio-ffmpeg>=0.4.9",
+    "pip:numpy>=1.24.0"
+  ],
+  "runtimes": [
+    "Node.js",
+    "Python",
+    "Python >=3.9",
+    "Node >=20.0.0",
+    "Node >=14.0.0"
+  ],
+  "hasSkillMd": false,
+  "markdownSections": [],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: github-repo",
+    "Repository metadata & architecture reference"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "upstream_engine_or_catalogue_repo",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Parent upstream repository index/reference rather than a single atomic skill."
+  },
+  "duplicateReconciliation": null
+}

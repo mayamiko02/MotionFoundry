@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0417",
+  "originalRegistryId": "skill-1795954540085-292e4a",
+  "name": "interview-me",
+  "folderName": "flitzrrr--interview-me",
+  "category": "agent-skill",
+  "purpose": "Extracts what the user actually wants instead of what they think they should want. Achieves this through one-question-at-a-time interview until ~95% confidence about the underlying intent. Use when an ask is underspecified (",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "addyosmani/agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/addyosmani-agent-skills/skills/interview-me",
+  "author": "Addy Osmani",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Interview Me",
+    "Overview",
+    "When to Use",
+    "Loading Constraints",
+    "The Process",
+    "Step 1: Hypothesize, with a confidence number",
+    "Step 2: Ask one question at a time, each with a guess attached",
+    "Step 3: Listen for \"want vs. should want\"",
+    "Step 4: Restate intent in the user's own words",
+    "Step 5: Confirm \u2014 explicit yes, not \"whatever you think\""
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

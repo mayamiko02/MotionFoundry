@@ -1,0 +1,71 @@
+{
+  "stableId": "mf-ref-0446",
+  "originalRegistryId": "skill-1795954540129-c1403c",
+  "name": "xlsx",
+  "folderName": "flitzrrr--xlsx",
+  "category": "documentation",
+  "purpose": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "anthropics/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/anthropic-skills/skills/xlsx",
+  "author": "Anthropic",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source document file or structured text/tabular content",
+    "CLI/script arguments for 4 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Formatted document/presentation/spreadsheet artifact"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "XLSX creation, editing, and analysis",
+    "Requirements for every output",
+    "Recalculate (mandatory whenever the file contains formulas)",
+    "Choosing formulas that survive verification",
+    "openpyxl gotchas",
+    "Financial models",
+    "Dependencies"
+  ],
+  "helperScriptsCount": 4,
+  "helperScripts": [
+    "scripts/office/helpers/__init__.py",
+    "scripts/office/helpers/pptx_chart.py",
+    "scripts/office/helpers/pptx_slide.py",
+    "scripts/office/helpers/pptx_theme.py"
+  ],
+  "capabilities": [
+    "Category: documentation",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 4 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": {
+    "baseSlug": "xlsx",
+    "isDuplicateSlug": true,
+    "canonicalFolderName": "flitzrrr--xlsx",
+    "role": "canonical_primary",
+    "peerFolderNames": [
+      "opencode--xlsx"
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "mf-silence-jumpcut-trimmer",
+  "name": "Automated Dead-Air Silence Detector & Jump-Cut Trimmer",
+  "category": "video-production",
+  "description": "Clean-room native MotionFoundry reimplementation inspired by reverse engineering `herk--cut-silences`: scans audio dB thresholds via FFmpeg `silencedetect`, removes dead air with configurable breath padding, renders a seamless H.264/AAC jump-cut MP4, and exports an OpenTimelineIO (`.otio`) cut list.",
+  "version": "1.0.0",
+  "executionMode": "executable",
+  "handlerKey": "video:trim_silences",
+  "requiredEngines": [
+    "video"
+  ],
+  "dependencies": [
+    "imageio-ffmpeg",
+    "opencv-python-headless",
+    "opentimelineio"
+  ],
+  "inputSchema": {
+    "type": "object",
+    "required": [
+      "path"
+    ],
+    "properties": {
+      "projectId": {
+        "type": "string"
+      },
+      "path": {
+        "type": "string"
+      },
+      "outputName": {
+        "type": "string"
+      },
+      "noiseDb": {
+        "type": "number",
+        "default": -34
+      },
+      "minSilenceSec": {
+        "type": "number",
+        "default": 0.35
+      },
+      "paddingSec": {
+        "type": "number",
+        "default": 0.06
+      }
+    }
+  },
+  "outputSchema": {
+    "type": "object",
+    "required": [
+      "videoPath",
+      "otioPath",
+      "keptSegmentCount"
+    ],
+    "properties": {
+      "videoPath": {
+        "type": "string"
+      },
+      "otioPath": {
+        "type": "string"
+      },
+      "originalDurationSec": {
+        "type": "number"
+      },
+      "trimmedDurationSec": {
+        "type": "number"
+      },
+      "removedSilenceSec": {
+        "type": "number"
+      },
+      "detectedSilenceCount": {
+        "type": "integer"
+      },
+      "keptSegmentCount": {
+        "type": "integer"
+      }
+    }
+  },
+  "instructions": "Invoke on raw talking-head or screen-cast footage to automatically remove pauses longer than `minSilenceSec` while preserving natural breath padding and generating an editable `.otio` timeline.",
+  "qualityCriteria": [
+    "Removes dead-air intervals below `noiseDb` while keeping `paddingSec` speech transitions.",
+    "Outputs both a playable H.264 `.mp4` and an NLE-editable `.otio` timeline."
+  ],
+  "testCases": [
+    {
+      "name": "Trim 1.0s middle silence from 3.0s speech-silence-speech clip",
+      "assertion": "detectedSilenceCount >= 1, trimmedDurationSec < originalDurationSec, and .otio written"
+    }
+  ],
+  "provenance": {
+    "author": "MotionFoundry Core Engineering",
+    "origin": "Clean-room original MIT implementation informed by Phase 2 reverse-engineering of `herk--cut-silences`"
+  },
+  "license": "MIT",
+  "installRequirements": "Included in MotionFoundry local Python `.venv`."
+}

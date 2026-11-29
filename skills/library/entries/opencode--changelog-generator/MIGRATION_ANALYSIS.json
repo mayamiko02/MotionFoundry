@@ -1,0 +1,63 @@
+{
+  "stableId": "mf-ref-0043",
+  "originalRegistryId": "skill-1795954367105-7ce7c8",
+  "name": "changelog-generator",
+  "folderName": "opencode--changelog-generator",
+  "category": "documentation",
+  "purpose": "Automatically creates user-facing changelogs from git commits by analyzing commit history, categorizing changes, and transforming technical commits into clear, customer-friendly release notes. Turns hours of manual changelog writing into minutes of automated g",
+  "sourceRepository": "Castlebin/awesome-opencode-skills",
+  "upstreamOriginRepository": "Castlebin/awesome-opencode-skills",
+  "sourceUrl": "https://github.com/Castlebin/awesome-opencode-skills/tree/HEAD/changelog-generator",
+  "author": "Castlebin",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Changelog Generator",
+    "Prerequisites",
+    "When to Use This Skill",
+    "What This Skill Does",
+    "How to Use",
+    "Basic Usage",
+    "With Specific Date Range",
+    "With Custom Guidelines",
+    "Example",
+    "Updates - Week of March 10, 2024"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: documentation",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": {
+    "baseSlug": "changelog-generator",
+    "isDuplicateSlug": true,
+    "canonicalFolderName": "flitzrrr--changelog-generator",
+    "role": "namespaced_variant",
+    "peerFolderNames": [
+      "flitzrrr--changelog-generator"
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "stableId": "mf-ref-0552",
+  "originalRegistryId": "skill-1795954540223-bec282",
+  "name": "push-to-registry",
+  "folderName": "flitzrrr--push-to-registry",
+  "category": "agent-skill",
+  "purpose": "Push Packer build metadata to HCP Packer registry for tracking and managing image lifecycle. Use when integrating Packer builds with HCP Packer for version control and governance.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "hashicorp/agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/hashicorp-skills/plugins/packer/skills/push-to-registry",
+  "author": "HashiCorp",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MPL-2.0",
+  "licenseClass": "weak-copyleft-file-level",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Mozilla Public License 2.0 permits unmodified file-level redistribution alongside MIT software when attribution and source notices are preserved.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Push to HCP Packer Registry",
+    "Basic Registry Configuration",
+    "Authentication",
+    "Create HCP Service Principal",
+    "Registry Configuration Options",
+    "bucket_name (required)",
+    "bucket_labels (optional)",
+    "build_labels (optional)",
+    "CI/CD Integration",
+    "GitHub Actions"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

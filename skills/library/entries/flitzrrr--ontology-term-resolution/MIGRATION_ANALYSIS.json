@@ -1,0 +1,67 @@
+{
+  "stableId": "mf-ref-0749",
+  "originalRegistryId": "skill-1795954540386-557116",
+  "name": "ontology-term-resolution",
+  "folderName": "flitzrrr--ontology-term-resolution",
+  "category": "agent-skill",
+  "purpose": "Resolves free-text scientific labels to ontology term IDs and validates existing CURIEs against the EBI Ontology Lookup Service (OLS4). Also looks up prefixes in Bioregistry, resolves compact identifiers via Identifiers.org, maps lab shorthand with ZOOMA, and ",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "K-Dense-AI/claude-scientific-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/scientific-skills/skills/ontology-term-resolution",
+  "author": "K-Dense AI",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 7 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Ontology Term Resolution",
+    "When to use",
+    "The rule",
+    "Which service",
+    "Resolve text to terms",
+    "one string, constrained to the ontology that should define it",
+    "a column of tissue names; anything not an exact hit is reported, not guessed",
+    "accept fuzzy fallbacks, then review the partial hits by hand",
+    "Validate existing IDs",
+    "id + label columns; catches IDs that exist but are labelled as something else"
+  ],
+  "helperScriptsCount": 7,
+  "helperScripts": [
+    "scripts/id_client.py",
+    "scripts/lookup_prefix.py",
+    "scripts/map_terms.py",
+    "scripts/ols_client.py",
+    "scripts/resolve_terms.py",
+    "scripts/validate_terms.py",
+    "scripts/zooma_client.py"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 7 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

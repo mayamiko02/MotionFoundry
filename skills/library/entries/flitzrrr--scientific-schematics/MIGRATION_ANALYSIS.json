@@ -1,0 +1,63 @@
+{
+  "stableId": "mf-ref-0801",
+  "originalRegistryId": "skill-1795954540439-1022bc",
+  "name": "scientific-schematics",
+  "folderName": "flitzrrr--scientific-schematics",
+  "category": "production-instructions",
+  "purpose": "Generates scientific diagram drafts using Nano Banana 2 AI with smart iterative refinement. Uses Gemini 3.7 Flash for quality review. Refines when the review requests improvement, with at most two generations. Specialized in neural network architectures, syste",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "K-Dense-AI/claude-scientific-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/scientific-skills/skills/scientific-schematics",
+  "author": "K-Dense AI",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 3 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Scientific Schematics and Diagrams",
+    "Overview",
+    "Quick Start: Generate Any Diagram",
+    "Generate for journal paper (highest quality threshold: 8.5/10)",
+    "Generate for presentation (lower threshold: 6.5/10 - faster)",
+    "Generate for poster (moderate threshold: 7.0/10)",
+    "Custom max iterations (max 2)",
+    "Configuration",
+    "Current API contract",
+    "AI Generation Best Practices"
+  ],
+  "helperScriptsCount": 3,
+  "helperScripts": [
+    "scripts/example_usage.sh",
+    "scripts/generate_schematic.py",
+    "scripts/generate_schematic_ai.py"
+  ],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 3 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

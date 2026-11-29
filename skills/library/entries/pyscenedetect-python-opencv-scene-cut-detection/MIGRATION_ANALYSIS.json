@@ -1,0 +1,63 @@
+{
+  "stableId": "mf-ref-0007",
+  "originalRegistryId": "skill-1795954486505-2e4e93",
+  "name": "PySceneDetect \u2014 Python & OpenCV Scene Cut Detection",
+  "folderName": "pyscenedetect-python-opencv-scene-cut-detection",
+  "category": "github-repo",
+  "purpose": ":movie_camera: Python and OpenCV-based scene cut/transition detection program & library.",
+  "sourceRepository": "Breakthrough/PySceneDetect",
+  "upstreamOriginRepository": "Breakthrough/PySceneDetect",
+  "sourceUrl": "https://github.com/Breakthrough/PySceneDetect",
+  "author": "Breakthrough",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Repository configuration / CLI arguments (upstream tool reference)"
+  ],
+  "outputs": [
+    "Upstream library or multi-skill collection artifacts"
+  ],
+  "dependencies": [
+    "pip:av==19.0.2",
+    "pip:click==8.5.1",
+    "pip:imageio-ffmpeg==0.8.1",
+    "pip:moviepy==2.2.1",
+    "pip:opencv-python-headless==5.0.0.93",
+    "pip:numpy==2.5.4",
+    "pip:platformdirs==4.14.5",
+    "pip:tqdm==4.70.1",
+    "pip:pyinstaller",
+    "pip:pytest",
+    "pip:pytest-rerunfailures",
+    "pip:jinja2==3.1.6",
+    "pip:markdown==3.9",
+    "pip:markupsafe==3.0.2",
+    "pip:pygments==2.21.0"
+  ],
+  "runtimes": [
+    "Python",
+    "Python >=3.10"
+  ],
+  "hasSkillMd": false,
+  "markdownSections": [],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: github-repo",
+    "Repository metadata & architecture reference"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "reimplemented_and_tested_in_native_engine",
+  "nativeCandidacy": {
+    "candidacy": "already_reimplemented_in_native_mf",
+    "nativeSkillId": "mf-scene-otio-extractor",
+    "evidencePath": "scripts/py_creative_worker.py::cmd_video_detect_scenes",
+    "rationale": "Scene-cut detection & OTIO timeline export wired natively in `mf-scene-otio-extractor`."
+  },
+  "duplicateReconciliation": null
+}

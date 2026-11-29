@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0576",
+  "originalRegistryId": "skill-1795954540243-027752",
+  "name": "ec2",
+  "folderName": "flitzrrr--ec2",
+  "category": "production-instructions",
+  "purpose": "AWS EC2 virtual machine management \u2014 instances, security groups, key pairs, AMIs, EBS volumes, Auto Scaling Groups, Spot Instances, Session Manager, placement groups, and instance lifecycle automation.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "itsmostafa/aws-agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/itsmostafa-aws-agent-skills/skills/ec2",
+  "author": "Mostafa",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "AWS EC2",
+    "Table of Contents",
+    "Core Concepts",
+    "Instance Types",
+    "Purchasing Options",
+    "AMI (Amazon Machine Image)",
+    "Latest Amazon Linux 2 AMI",
+    "Latest Amazon Linux 2023",
+    "Latest Ubuntu 22.04",
+    "Security Groups"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

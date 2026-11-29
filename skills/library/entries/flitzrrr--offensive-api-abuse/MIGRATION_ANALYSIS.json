@@ -1,0 +1,56 @@
+{
+  "stableId": "mf-ref-0325",
+  "originalRegistryId": "skill-1795954540023-68e99e",
+  "name": "offensive-api-abuse",
+  "folderName": "flitzrrr--offensive-api-abuse",
+  "category": "production-instructions",
+  "purpose": "Advanced API exploitation methodology focused on business logic abuse and sophisticated attack patterns that bypass traditional security controls. Covers business logic bypass through API call chaining and workflow manipulation. Addresses GraphQL-specific atta",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "SnailSploit/Claude-Red",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/SnailSploit-Claude-Red/Skills/api/offensive-api-abuse",
+  "author": "SnailSploit",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Offensive API Abuse and Advanced Exploitation",
+    "Quick Workflow",
+    "Business Logic Bypass via API Chaining",
+    "E-commerce checkout bypass",
+    "Normal flow: add_to_cart -> apply_coupon -> calculate_total -> pay -> confirm",
+    "Attack: skip payment and go directly to confirm",
+    "Skip payment -- attempt direct order confirmation",
+    "Price manipulation: add expensive item for free shipping, calculate, remove it",
+    "State manipulation, negative quantities, currency confusion",
+    "GraphQL Batching and Abuse"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`.",
+    "Security assessment / red-team reference documentation \u2014 for authorized defensive auditing only."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

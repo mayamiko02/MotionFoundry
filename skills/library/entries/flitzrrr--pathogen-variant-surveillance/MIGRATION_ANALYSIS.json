@@ -1,0 +1,65 @@
+{
+  "stableId": "mf-ref-0760",
+  "originalRegistryId": "skill-1795954540399-53f166",
+  "name": "pathogen-variant-surveillance",
+  "folderName": "flitzrrr--pathogen-variant-surveillance",
+  "category": "agent-skill",
+  "purpose": "Queries public GenSpectrum LAPIS data for pathogen genomic surveillance, current lineage nomenclature, weekly sequence proportions, reporting delays, and descriptive mutation frequencies. Use for variant surveillance, Pango lineage validation, dominant submitt",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "K-Dense-AI/claude-scientific-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/scientific-skills/skills/pathogen-variant-surveillance",
+  "author": "K-Dense AI",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 5 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Pathogen Variant Surveillance",
+    "When to use",
+    "Verified scope",
+    "Workflow",
+    "Describe observed reporting delay",
+    "Discover and describe weekly proportions",
+    "Verify current names",
+    "Describe site-wise mutation frequencies",
+    "Provenance and failure handling",
+    "References"
+  ],
+  "helperScriptsCount": 5,
+  "helperScripts": [
+    "scripts/lapis_client.py",
+    "scripts/lineage_prevalence.py",
+    "scripts/mutation_profile.py",
+    "scripts/reporting_lag.py",
+    "scripts/resolve_lineage.py"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 5 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

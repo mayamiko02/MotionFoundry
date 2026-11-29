@@ -1,0 +1,54 @@
+{
+  "stableId": "mf-ref-0524",
+  "originalRegistryId": "skill-1795954540183-e14208",
+  "name": "prompt-optimizer",
+  "folderName": "flitzrrr--prompt-optimizer",
+  "category": "agent-skill",
+  "purpose": "Creates, optimizes, and iteratively refines agent prompts, system prompts, developer prompts, and reusable prompt templates. Use when asked to improve a prompt, optimize a system prompt, rewrite an agent prompt, tune prompt wording, make a prompt more reliable",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "getsentry/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/getsentry-skills/skills/prompt-optimizer",
+  "author": "Sentry",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Prompt Optimizer",
+    "Load Only What You Need",
+    "Step 1: Capture Contract",
+    "Step 2: Inventory External Context",
+    "Step 3: Choose Model Strategy",
+    "Step 4: Shape Prompt",
+    "Step 5: Optimize",
+    "Step 6: Return Package",
+    "Failure Modes"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

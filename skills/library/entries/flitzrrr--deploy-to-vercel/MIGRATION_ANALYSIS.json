@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0945",
+  "originalRegistryId": "skill-1795954540556-4b1639",
+  "name": "deploy-to-vercel",
+  "folderName": "flitzrrr--deploy-to-vercel",
+  "category": "agent-skill",
+  "purpose": "Deploy applications and websites to Vercel. Use when the user requests deployment actions like",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "vercel-labs/agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/vercel-agent-skills/skills/deploy-to-vercel",
+  "author": "Vercel Labs",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Deploy to Vercel",
+    "Step 1: Gather Project State",
+    "1. Check for a git remote",
+    "2. Check if locally linked to a Vercel project (either file means linked)",
+    "3. Check if the Vercel CLI is installed and authenticated",
+    "4. List available teams (if authenticated)",
+    "Team selection",
+    "Step 2: Choose a Deploy Method",
+    "Linked (`.vercel/` exists) + has git remote \u2192 Git Push",
+    "Linked (`.vercel/` exists) + no git remote \u2192 `vercel deploy`"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

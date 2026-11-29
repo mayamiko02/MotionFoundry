@@ -1,0 +1,78 @@
+{
+  "stableId": "mf-ref-0440",
+  "originalRegistryId": "skill-1795954540122-c90389",
+  "name": "pptx",
+  "folderName": "flitzrrr--pptx",
+  "category": "documentation",
+  "purpose": "Use this skill any time a .pptx or .potx file is involved in any way \u2014 as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted conte",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "anthropics/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/anthropic-skills/skills/pptx",
+  "author": "Anthropic",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source document file or structured text/tabular content",
+    "CLI/script arguments for 8 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Formatted document/presentation/spreadsheet artifact"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "PPTX creation, editing, and analysis",
+    "Scripts",
+    "Creating with pptxgenjs \u2014 gotchas",
+    "Structured decks",
+    "Editing existing decks and templates",
+    "reorder / delete slides = edit <p:sldIdLst> in ppt/presentation.xml",
+    "edit slide content in ppt/slides/slideN.xml",
+    "Deck content and flow",
+    "Design Ideas",
+    "Before Starting"
+  ],
+  "helperScriptsCount": 8,
+  "helperScripts": [
+    "scripts/__init__.py",
+    "scripts/add_slide.py",
+    "scripts/apply_theme.js",
+    "scripts/clean.py",
+    "scripts/office/helpers/__init__.py",
+    "scripts/office/helpers/pptx_chart.py",
+    "scripts/office/helpers/pptx_slide.py",
+    "scripts/office/helpers/pptx_theme.py"
+  ],
+  "capabilities": [
+    "Category: documentation",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 8 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": {
+    "baseSlug": "pptx",
+    "isDuplicateSlug": true,
+    "canonicalFolderName": "flitzrrr--pptx",
+    "role": "canonical_primary",
+    "peerFolderNames": [
+      "opencode--pptx"
+    ]
+  }
+}

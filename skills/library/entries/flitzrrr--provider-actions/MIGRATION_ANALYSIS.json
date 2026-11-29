@@ -1,0 +1,57 @@
+{
+  "stableId": "mf-ref-0556",
+  "originalRegistryId": "skill-1795954540226-9104a3",
+  "name": "provider-actions",
+  "folderName": "flitzrrr--provider-actions",
+  "category": "agent-skill",
+  "purpose": "Implement Terraform Provider actions using the Plugin Framework. Use when developing imperative operations that execute at lifecycle events (before/after create, update, destroy).",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "hashicorp/agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/hashicorp-skills/plugins/terraform/skills/provider-actions",
+  "author": "HashiCorp",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MPL-2.0",
+  "licenseClass": "weak-copyleft-file-level",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Mozilla Public License 2.0 permits unmodified file-level redistribution alongside MIT software when attribution and source notices are preserved.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source video/audio media path or composition parameters"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Edited video timeline, composition code, or rendered MP4/OTIO specification"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Terraform Provider Actions Implementation Guide",
+    "Overview",
+    "First Action Setup",
+    "File Structure",
+    "Action Schema Definition",
+    "Common Schema Issues",
+    "Schema Validation Checklist",
+    "Action Invoke Method",
+    "Key Implementation Requirements",
+    "1. Progress Reporting"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

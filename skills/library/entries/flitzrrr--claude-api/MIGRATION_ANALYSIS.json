@@ -1,0 +1,58 @@
+{
+  "stableId": "mf-ref-0432",
+  "originalRegistryId": "skill-1795954540112-b405d2",
+  "name": "claude-api",
+  "folderName": "flitzrrr--claude-api",
+  "category": "agent-skill",
+  "purpose": "Reference for the Claude API / Anthropic SDK \u2014 model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER \u2014 read BEFORE opening the target file; don't skip because it \"looks like a one-liner\" \u2014 whenever: the",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "anthropics/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/anthropic-skills/skills/claude-api",
+  "author": "Anthropic",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Node.js",
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Building LLM-Powered Applications with Claude",
+    "Before You Start",
+    "Output Requirement",
+    "Defaults",
+    "Warning: API Drift - Your Training Prior May Be Stale",
+    "Subcommands",
+    "Language Detection",
+    "Language-Specific Feature Support",
+    "Which Surface Should I Use?",
+    "Building an Agent: Four Approaches"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

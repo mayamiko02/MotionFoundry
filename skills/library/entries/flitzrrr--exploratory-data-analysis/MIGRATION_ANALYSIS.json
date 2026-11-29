@@ -1,0 +1,73 @@
+{
+  "stableId": "mf-ref-0697",
+  "originalRegistryId": "skill-1795954540335-2b08be",
+  "name": "exploratory-data-analysis",
+  "folderName": "flitzrrr--exploratory-data-analysis",
+  "category": "agent-skill",
+  "purpose": "Performs bounded, local exploratory analysis of explicitly supported scientific files. Supports redacted CSV/TSV/JSON profiles; optional NumPy, HDF5, FASTA/FASTQ, and basic image metadata inspection; missingness/leakage audits; outlier and transformation sensi",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "K-Dense-AI/claude-scientific-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/scientific-skills/skills/exploratory-data-analysis",
+  "author": "K-Dense AI",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 13 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Exploratory Data Analysis",
+    "Scope and non-negotiable boundary",
+    "Version baseline (verified 2026-09-30)",
+    "Exact capability matrix",
+    "Safe local I/O contract",
+    "Required EDA reasoning",
+    "Workflow",
+    "1. Confirm authorization and root",
+    "2. Manifest before content analysis",
+    "3. Run the narrowest automated tool"
+  ],
+  "helperScriptsCount": 13,
+  "helperScripts": [
+    "scripts/__init__.py",
+    "scripts/_capabilities.py",
+    "scripts/_common.py",
+    "scripts/_structured.py",
+    "scripts/_tabular.py",
+    "scripts/capability_manifest.py",
+    "scripts/distribution_sensitivity.py",
+    "scripts/eda_analyzer.py",
+    "scripts/image_inspector.py",
+    "scripts/missingness_leakage_audit.py",
+    "scripts/report_scaffold.py",
+    "scripts/sequence_inspector.py",
+    "scripts/tabular_profile.py"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 13 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

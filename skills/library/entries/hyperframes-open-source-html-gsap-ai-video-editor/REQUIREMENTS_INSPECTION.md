@@ -1,0 +1,761 @@
+# Skill Inspection Report: HyperFrames — Open-Source HTML/GSAP AI Video Editor
+
+> **Safety Notice:** MotionFoundry never executes downloaded or imported scripts automatically. Review all files and dependencies below before running any external code.
+
+## Registry Metadata
+- **Skill Name:** HyperFrames — Open-Source HTML/GSAP AI Video Editor
+- **Category:** github-repo
+- **Original GitHub Repository:** heygen-com/hyperframes
+- **Source URL:** https://github.com/heygen-com/hyperframes
+- **Installation Date:** 2026-11-29T12:13:52.069Z
+- **Licence:** Apache-2.0
+- **Installation Status:** inspected
+
+## Detected Requirements & Environment
+- **Detected Runtimes / Hosts:** Node.js, Node >=22, Python
+- **Total Inspected Files:** 10828
+
+### Dependencies
+- `npm:yaml@^2.9.0`
+- `npm:@commitlint/cli@^20.5.0`
+- `npm:@commitlint/config-conventional@^20.5.0`
+- `npm:@hyperframes/player@workspace:*`
+- `npm:@types/node@^25.0.10`
+- `npm:esbuild@^0.28.2`
+- `npm:fallow@^3.34.1`
+- `npm:happy-dom@^21.0.4`
+- `npm:knip@^6.0.3`
+- `npm:lefthook@^2.1.4`
+- `npm:oxfmt@^0.41.0`
+- `npm:oxlint@^1.56.0`
+- `npm:picomatch@^4.0.4`
+- `npm:tsx@^4.21.0`
+- `npm:typescript@^5.0.0`
+- `npm:vitest@^4.1.12`
+- `npm:@aws-sdk/client-ecr@^3.1146.0`
+- `npm:@aws-sdk/client-lambda@^3.1146.0`
+- `npm:@aws-sdk/client-s3@^3.1146.0`
+- `npm:@aws-sdk/client-sfn@^3.1146.0`
+- `npm:@aws-sdk/s3-request-presigner@3.1146.0`
+- `npm:@hyperframes/producer@workspace:^`
+- `npm:@sparticuz/chromium@153.0.0`
+- `npm:ffmpeg-static@^5.2.0`
+- `npm:ffprobe-static@^3.1.0`
+- `npm:puppeteer-core@^25.8.0`
+- `npm:tar@^7.5.22`
+- `npm:@hyperframes/engine@workspace:*`
+- `npm:@types/tar@^6.1.13`
+- `npm:aws-cdk-lib@^2.130.0`
+- `npm:constructs@^10.3.0`
+- `npm:typescript@^5.7.2`
+- `npm:@hono/node-server@^2.1.6`
+- `npm:@puppeteer/browsers@^3.2.2`
+- `npm:acorn@^8.17.0`
+- `npm:adm-zip@^0.6.1`
+- `npm:citty@^0.2.1`
+- `npm:compare-versions@^6.1.1`
+- `npm:css-tree@^3.2.1`
+- `npm:debug@^4.4.0`
+- `npm:fontkit@^2.0.4`
+- `npm:giget@^3.2.0`
+- `npm:hono@^4.13.16`
+- `npm:ignore@^5.3.2`
+- `npm:open@^10.0.0`
+- `npm:postcss@^8.5.8`
+- `npm:puppeteer-core@^25.10.0`
+- `npm:undici@7.30.1`
+- `npm:yauzl@^3.4.0`
+- `npm:@clack/prompts@^1.1.0`
+- `npm:@google/genai@1.52.0`
+- `npm:@hyperframes/aws-lambda@workspace:*`
+- `npm:@hyperframes/core@workspace:*`
+- `npm:@hyperframes/gcp-cloud-run@workspace:*`
+- `npm:@hyperframes/inspector@workspace:*`
+- `npm:@hyperframes/lint@workspace:*`
+- `npm:@hyperframes/parsers@workspace:*`
+- `npm:@hyperframes/producer@workspace:*`
+- `npm:@hyperframes/share@workspace:*`
+- `npm:@hyperframes/studio@workspace:*`
+
+### Unexecuted Scripts & Build Files
+- `.agents/skills/changelog-video/scripts/align-captions.mjs` *(not executed)*
+- `.agents/skills/motion-doctrine/scripts/seam-gate.mjs` *(not executed)*
+- `.agents/skills/motion-doctrine/scripts/seam-stamp.mjs` *(not executed)*
+- `.claude/skills/changelog-video/scripts/align-captions.mjs` *(not executed)*
+- `.claude/skills/motion-doctrine/scripts/seam-gate.mjs` *(not executed)*
+- `.claude/skills/motion-doctrine/scripts/seam-stamp.mjs` *(not executed)*
+- `.github/scripts/windows-window-probe.ps1` *(not executed)*
+- `examples/aws-lambda/scripts/_aws-isolation.sh` *(not executed)*
+- `examples/aws-lambda/scripts/_s3-purge.sh` *(not executed)*
+- `examples/aws-lambda/scripts/_smoke-config.sh` *(not executed)*
+- `examples/aws-lambda/scripts/aws-isolation.test.sh` *(not executed)*
+- `examples/aws-lambda/scripts/check-sam-deploy.sh` *(not executed)*
+- `examples/aws-lambda/scripts/eval.sh` *(not executed)*
+- `examples/aws-lambda/scripts/s3-purge.test.sh` *(not executed)*
+- `examples/aws-lambda/scripts/smoke.sh` *(not executed)*
+- `examples/gcp-cloud-run/scripts/smoke.sh` *(not executed)*
+- `packages/aws-lambda/build.mjs` *(not executed)*
+- `packages/aws-lambda/image/Dockerfile` *(not executed)*
+- `packages/aws-lambda/image/build-ffmpeg.sh` *(not executed)*
+- `packages/aws-lambda/image/check-ffmpeg.sh` *(not executed)*
+- `packages/aws-lambda/image/fetch.sh` *(not executed)*
+- `packages/aws-lambda/image/smoke-video.mjs` *(not executed)*
+- `packages/aws-lambda/scripts/_chromeHeadlessShell.ts` *(not executed)*
+- `packages/aws-lambda/scripts/_ffmpeg.ts` *(not executed)*
+- `packages/aws-lambda/scripts/_formatBytes.ts` *(not executed)*
+- `packages/aws-lambda/scripts/_handlerBanner.ts` *(not executed)*
+- `packages/aws-lambda/scripts/build-zip.test.ts` *(not executed)*
+- `packages/aws-lambda/scripts/build-zip.ts` *(not executed)*
+- `packages/aws-lambda/scripts/lock-runtime.ts` *(not executed)*
+- `packages/aws-lambda/scripts/pin-handler-zip.test.ts` *(not executed)*
+- `packages/aws-lambda/scripts/pin-handler-zip.ts` *(not executed)*
+- `packages/aws-lambda/scripts/prebuilt-template.mjs` *(not executed)*
+- `packages/aws-lambda/scripts/probe-beginframe.test.ts` *(not executed)*
+- `packages/aws-lambda/scripts/probe-beginframe.ts` *(not executed)*
+- `packages/aws-lambda/scripts/probe-webgpu-adapter.ts` *(not executed)*
+- `packages/aws-lambda/scripts/runtimeLock.test.ts` *(not executed)*
+- `packages/aws-lambda/scripts/runtimeLock.ts` *(not executed)*
+- `packages/aws-lambda/scripts/stage-arm64-image.test.ts` *(not executed)*
+- `packages/aws-lambda/scripts/stage-arm64-image.ts` *(not executed)*
+- `packages/aws-lambda/scripts/verify-zip-size.ts` *(not executed)*
+- `packages/cli/bin/hyperframes-localize-fonts.mjs` *(not executed)*
+- `packages/cli/bin/hyperframes.mjs` *(not executed)*
+- `packages/cli/scripts/bench-startup.mjs` *(not executed)*
+- `packages/cli/scripts/build-copy.mjs` *(not executed)*
+- `packages/cli/scripts/build-fonts.mjs` *(not executed)*
+- `packages/cli/scripts/build-runtime.ts` *(not executed)*
+- `packages/cli/scripts/gen-skills-manifest.ts` *(not executed)*
+- `packages/cli/scripts/pin-chrome.ts` *(not executed)*
+- `packages/cli/scripts/prepare-process-test-browser.mjs` *(not executed)*
+- `packages/cli/scripts/prepare-test-opencv.mjs` *(not executed)*
+- `packages/cli/scripts/sync-agent-dirs.ts` *(not executed)*
+- `packages/cli/scripts/test-file-home.mjs` *(not executed)*
+- `packages/cli/scripts/test-home.mjs` *(not executed)*
+- `packages/cli/src/commands/fixtures/usage-transport.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/adopt.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/adopt.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/bgm-provider.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/brand-provider.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/bundled-sfx-provider.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/bundled-sfx-provider.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/cache.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/cache.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/candidates.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/candidates.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/codex-provider.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/codex-provider.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/config-lock.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/config-lock.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/coverage.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/credit-limit.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/credit-limit.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/cube-build.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/cube-build.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/cube-validate.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/cube-validate.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/cutlist.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/cutlist.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/duck.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/duck.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/error-diffusion.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/error-diffusion.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/ff-binaries.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/freeze.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/freeze.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/grade-analyzer.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/grade-analyzer.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/heygen-cli.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/heygen-cli.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/heygen-search.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/heygen-search.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/heygen-video-provider.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/heygen-video-provider.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/image-provider.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/index-gen.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/link-safe-write.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/links.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/literal-media-input.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/local-media-search.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/local-media-search.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/local-models.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/local-models.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/local-run.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/local-run.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/logo-provider.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/logo-provider.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/ltx-video-provider.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/ltx-video-provider.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/lut-preset-provider.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/lut-preset-provider.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/main-module.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/manifest.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/manifest.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/match.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/media-fetch.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/media-fetch.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/media-home.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/media-home.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/media-search.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/mflux-provider.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/mflux-provider.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/misses.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/misses.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/npx-sync.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/npx-sync.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/openverse.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/openverse.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/parakeet-words.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/parakeet-words.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/prefs-store.concurrent.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/prefs-store.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/prefs-store.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/private-output.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/private-output.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/probe.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/probe.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/providers.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/received-env.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/recipe-store.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/recipe-store.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/record-path.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/record-path.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/registry.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/registry.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/search.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/search.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/sfx-provider.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/sfx-provider.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/specs.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/specs.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/stats.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/stats.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/svg-sanitize.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/telemetry-opt-out.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/telemetry-opt-out.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/telemetry.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/telemetry.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/terminal-text.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/test-home.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/transcriptCutFade.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/transcriptCutFade.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/tts-local-provider.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/tts-local-provider.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/usage.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/usage.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/voice-provider.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/voice-provider.test.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/windows-exe-search.mjs` *(not executed)*
+- `packages/cli/src/media-use/lib/words.mjs` *(not executed)*
+- `packages/cli/src/media-use/resolve.mjs` *(not executed)*
+- `packages/cli/src/media-use/resolve.test.mjs` *(not executed)*
+- `packages/cli/src/utils/processes.ps1` *(not executed)*
+- `packages/core/scripts/build-audio-fx-runtime.ts` *(not executed)*
+- `packages/core/scripts/build-fonts.mjs` *(not executed)*
+- `packages/core/scripts/build-hyperframes-runtime-artifact.ts` *(not executed)*
+- `packages/core/scripts/build-position-edits-render.ts` *(not executed)*
+- `packages/core/scripts/build-svg-selector-aliases.ts` *(not executed)*
+- `packages/core/scripts/buildInjectedArtifact.ts` *(not executed)*
+- `packages/core/scripts/check-hyperframe-static.ts` *(not executed)*
+- `packages/core/scripts/debug-timeline.ts` *(not executed)*
+- `packages/core/scripts/generate-font-data.ts` *(not executed)*
+- `packages/core/scripts/lint-runtime-preview-guards.ts` *(not executed)*
+- `packages/core/scripts/page-script-one-byte.mjs` *(not executed)*
+- `packages/core/scripts/test-hyperframe-linter.ts` *(not executed)*
+- `packages/core/scripts/test-hyperframe-runtime-behavior.ts` *(not executed)*
+- `packages/core/scripts/test-hyperframe-runtime-contract.ts` *(not executed)*
+- `packages/core/scripts/test-hyperframe-runtime-duration-guards.ts` *(not executed)*
+- `packages/core/scripts/test-hyperframe-runtime-parity.ts` *(not executed)*
+- `packages/core/scripts/test-hyperframe-runtime-security.ts` *(not executed)*
+- `packages/core/scripts/test-hyperframe-runtime-seek.ts` *(not executed)*
+- `packages/core/scripts/writeGeneratedFile.test.ts` *(not executed)*
+- `packages/core/scripts/writeGeneratedFile.ts` *(not executed)*
+- `packages/engine/scripts/generate-lut-reference.py` *(not executed)*
+- `packages/engine/scripts/test-fitTextFontSize-browser.ts` *(not executed)*
+- `packages/engine/scripts/test-runtime-position-edits-browser.ts` *(not executed)*
+- `packages/engine/src/utils/__fixtures__/downloadPrivateAnswer.mjs` *(not executed)*
+- `packages/gcp-cloud-run/Dockerfile` *(not executed)*
+- `packages/gcp-cloud-run/build.mjs` *(not executed)*
+- `packages/gcp-cloud-run/check-dockerfile-workspaces.mjs` *(not executed)*
+- `packages/gcp-cloud-run/check-dockerfile-workspaces.test.mjs` *(not executed)*
+- `packages/inspector/build.mjs` *(not executed)*
+- `packages/player/scripts/verify-runtime-pin.mjs` *(not executed)*
+- `packages/player/tests/perf/browsers/make-media.sh` *(not executed)*
+- `packages/player/tests/playbench/make-media.sh` *(not executed)*
+- `packages/producer/build.mjs` *(not executed)*
+- `packages/producer/buildEntries.mjs` *(not executed)*
+- `packages/producer/de-canary-suite.sh` *(not executed)*
+- `packages/producer/de-gatecheck.sh` *(not executed)*
+- `packages/producer/scripts/build-hf-early-stub.ts` *(not executed)*
+- `packages/producer/scripts/check-test-classification.mjs` *(not executed)*
+- `packages/producer/scripts/no-network.mjs` *(not executed)*
+- `packages/producer/scripts/plan-regression-shards.mjs` *(not executed)*
+- `packages/producer/scripts/run-test-lane.mjs` *(not executed)*
+- `packages/producer/scripts/test-classification.mjs` *(not executed)*
+- `packages/producer/scripts/test-classification.test.mjs` *(not executed)*
+- `packages/producer/scripts/validate-fast-video.ts` *(not executed)*
+- `packages/producer/src/services/__fixtures__/compileWorkerFake.mjs` *(not executed)*
+- `packages/producer/src/services/__fixtures__/compileWorkerTs.mjs` *(not executed)*
+- `packages/producer/src/services/__fixtures__/crashOnMessageWorker.mjs` *(not executed)*
+- `packages/producer/src/services/__fixtures__/lintWorkerStuck.mjs` *(not executed)*
+- `packages/producer/tests/hdr-regression/scripts/generate-hdr-photo-pq.py` *(not executed)*
+- `packages/producer/tests/long-form/gen.mjs` *(not executed)*
+- `packages/producer/we-render.mjs` *(not executed)*
+- `packages/share/scripts/copy-types.mjs` *(not executed)*
+- `packages/share/src/appOwnedPaths.mjs` *(not executed)*
+- `packages/share/src/fromReview.mjs` *(not executed)*
+- `packages/share/src/grantRefusal.mjs` *(not executed)*
+- `packages/share/src/host.mjs` *(not executed)*
+- `packages/share/src/index.mjs` *(not executed)*
+- `packages/share/src/projectLock.mjs` *(not executed)*
+- `packages/share/src/projectSnapshot.mjs` *(not executed)*
+- `packages/share/src/referencedFont.mjs` *(not executed)*
+- `packages/share/src/reviewAudience.mjs` *(not executed)*
+- `packages/share/src/reviewClient.mjs` *(not executed)*
+- `packages/share/src/reviewExport.mjs` *(not executed)*
+- `packages/share/src/reviewFiles.mjs` *(not executed)*
+- `packages/share/src/reviewLinkStates.mjs` *(not executed)*
+- `packages/share/src/reviewOpenCalls.mjs` *(not executed)*
+- `packages/share/src/reviewShare.mjs` *(not executed)*
+- `packages/share/src/reviewSwitch.mjs` *(not executed)*
+- `packages/share/src/reviewUpload.mjs` *(not executed)*
+- `packages/share/src/reviewVersionSentences.mjs` *(not executed)*
+- `packages/share/src/shareSources.mjs` *(not executed)*
+- `packages/share/src/signedInRequest.mjs` *(not executed)*
+- `packages/share/src/sourceIgnore.mjs` *(not executed)*
+- `packages/share/src/sources/api.mjs` *(not executed)*
+- `packages/share/src/sources/assetReferences.mjs` *(not executed)*
+- `packages/share/src/sources/capture.mjs` *(not executed)*
+- `packages/share/src/sources/contract.mjs` *(not executed)*
+- `packages/share/src/sources/errors.mjs` *(not executed)*
+- `packages/share/src/sources/limits.mjs` *(not executed)*
+- `packages/share/src/sources/manifest.mjs` *(not executed)*
+- `packages/share/src/sources/pathPolicy.mjs` *(not executed)*
+- `packages/share/src/sources/privateSource.mjs` *(not executed)*
+- `packages/share/src/sources/projectState.mjs` *(not executed)*
+- `packages/share/src/sources/reconnect.mjs` *(not executed)*
+- `packages/share/src/sources/referencedFiles.mjs` *(not executed)*
+- `packages/share/src/sources/referencedFont.mjs` *(not executed)*
+- `packages/share/src/sources/store.mjs` *(not executed)*
+- `packages/share/src/sources/transfer.mjs` *(not executed)*
+- `packages/share/src/sources/unicode.mjs` *(not executed)*
+- `packages/share/src/sources/upload.mjs` *(not executed)*
+- `packages/share/src/sources/uploadFiles.mjs` *(not executed)*
+- `packages/share/src/sources/variableAssets.mjs` *(not executed)*
+- `packages/share/src/sources/wire.mjs` *(not executed)*
+- `packages/share/src/storage.mjs` *(not executed)*
+- `packages/share/tests/asyncExportLookup.test.mjs` *(not executed)*
+- `packages/share/tests/kernel.test.mjs` *(not executed)*
+- `packages/share/tests/projectLock.test.mjs` *(not executed)*
+- `packages/share/tests/reviewAttribution.test.mjs` *(not executed)*
+- `packages/share/tests/reviewFailurePersistence.test.mjs` *(not executed)*
+- `packages/share/tests/reviewFlags.test.mjs` *(not executed)*
+- `packages/share/tests/reviewPersistence.test.mjs` *(not executed)*
+- `packages/share/tests/reviewRegrant.test.mjs` *(not executed)*
+- `packages/share/tests/reviewSwitchSeal.test.mjs` *(not executed)*
+- `packages/share/tests/reviewVersionSentences.test.mjs` *(not executed)*
+- `packages/share/tests/sourceAdapter.test.mjs` *(not executed)*
+- `packages/share/tests/sourceCapture.test.mjs` *(not executed)*
+- `packages/share/tests/sourceManifest.test.mjs` *(not executed)*
+- `packages/share/tests/sourceReferenceGraph.test.mjs` *(not executed)*
+- `packages/share/tests/sourceUpload.test.mjs` *(not executed)*
+- `packages/share/tests/versionStart.test.mjs` *(not executed)*
+- `packages/studio/tests/e2e/aroll-backdrop.mjs` *(not executed)*
+- `packages/studio/tests/e2e/chrome-executable.mjs` *(not executed)*
+- `packages/studio/tests/e2e/design-panel.mjs` *(not executed)*
+- `packages/studio/tests/e2e/edit-accuracy/case.mjs` *(not executed)*
+- `packages/studio/tests/e2e/edit-accuracy/drags.mjs` *(not executed)*
+- `packages/studio/tests/e2e/edit-accuracy/frames-selftest.mjs` *(not executed)*
+- `packages/studio/tests/e2e/edit-accuracy/geometry.mjs` *(not executed)*
+- `packages/studio/tests/e2e/edit-accuracy/grid.mjs` *(not executed)*
+- `packages/studio/tests/e2e/edit-accuracy/grid.test.mjs` *(not executed)*
+- `packages/studio/tests/e2e/edit-accuracy/history.test.mjs` *(not executed)*
+- `packages/studio/tests/e2e/edit-accuracy/keyframes.test.mjs` *(not executed)*
+- `packages/studio/tests/e2e/edit-accuracy/ratchet.mjs` *(not executed)*
+- `packages/studio/tests/e2e/edit-accuracy/ratchet.test.mjs` *(not executed)*
+- `packages/studio/tests/e2e/edit-accuracy/render.mjs` *(not executed)*
+- `packages/studio/tests/e2e/edit-accuracy/render.test.mjs` *(not executed)*
+- `packages/studio/tests/e2e/edit-accuracy/report.mjs` *(not executed)*
+- `packages/studio/tests/e2e/edit-accuracy/report.test.mjs` *(not executed)*
+- `packages/studio/tests/e2e/edit-accuracy/run.mjs` *(not executed)*
+- `packages/studio/tests/e2e/edit-accuracy/sampling.test.mjs` *(not executed)*
+- `packages/studio/tests/e2e/edit-accuracy/saves.test.mjs` *(not executed)*
+- `packages/studio/tests/e2e/edit-accuracy/sequences.mjs` *(not executed)*
+- `packages/studio/tests/e2e/edit-accuracy/server.test.mjs` *(not executed)*
+- `packages/studio/tests/e2e/edit-accuracy/settle.test.mjs` *(not executed)*
+- `packages/studio/tests/e2e/edit-accuracy/smoothness.test.mjs` *(not executed)*
+- `packages/studio/tests/e2e/edit-accuracy/teleport.mjs` *(not executed)*
+- `packages/studio/tests/e2e/edit-accuracy/teleport.test.mjs` *(not executed)*
+- `packages/studio/tests/e2e/edit-accuracy/timings.mjs` *(not executed)*
+- `packages/studio/tests/e2e/edit-accuracy/trace.mjs` *(not executed)*
+- `packages/studio/tests/e2e/edit-accuracy/versions.test.mjs` *(not executed)*
+- `packages/studio/tests/e2e/fade-handles.mjs` *(not executed)*
+- `packages/studio/tests/e2e/filmstrip-controls.mjs` *(not executed)*
+- `packages/studio/tests/e2e/fixtures/preview-video-regression/generate.mjs` *(not executed)*
+- `packages/studio/tests/e2e/graded-video-transitions.mjs` *(not executed)*
+- `packages/studio/tests/e2e/helpers.sh` *(not executed)*
+- `packages/studio/tests/e2e/inline-text-caret.mjs` *(not executed)*
+- `packages/studio/tests/e2e/motion-path-home.mjs` *(not executed)*
+- `packages/studio/tests/e2e/native-css-colors.mjs` *(not executed)*
+- `packages/studio/tests/e2e/perf-counters.mjs` *(not executed)*
+- `packages/studio/tests/e2e/perf-ratchet.mjs` *(not executed)*
+- `packages/studio/tests/e2e/perf-ratchet.test.mjs` *(not executed)*
+- `packages/studio/tests/e2e/preview-failure-retry.mjs` *(not executed)*
+- `packages/studio/tests/e2e/preview-video-capture-witness.mjs` *(not executed)*
+- `packages/studio/tests/e2e/preview-video-picture.mjs` *(not executed)*
+- `packages/studio/tests/e2e/preview-video-regression.mjs` *(not executed)*
+- `packages/studio/tests/e2e/render-selects.mjs` *(not executed)*
+- `packages/studio/tests/e2e/sealed-preview-keyboard.mjs` *(not executed)*
+- `packages/studio/tests/e2e/sealed-preview-proxy.mjs` *(not executed)*
+- `packages/studio/tests/e2e/studio-open-counts.mjs` *(not executed)*
+- `packages/studio/tests/e2e/thumbnail-save.mjs` *(not executed)*
+- `packages/studio/tests/e2e/timeline-bulk-actions.mjs` *(not executed)*
+- `packages/studio/tests/e2e/timeline-snap-release.mjs` *(not executed)*
+- `packages/studio/tests/e2e/timeline-trim-snap.mjs` *(not executed)*
+- `packages/studio/tests/e2e/timeline-viewport-verdict.mjs` *(not executed)*
+- `packages/studio/tests/e2e/timeline-viewport-verdict.test.mjs` *(not executed)*
+- `packages/studio/tests/e2e/timeline-virtualization.mjs` *(not executed)*
+- `packages/studio/tests/e2e/undo-socket-pool.mjs` *(not executed)*
+- `packages/studio/tests/e2e/webmcp-edit-loop.mjs` *(not executed)*
+- `packages/studio/tests/e2e/webmcp-host.mjs` *(not executed)*
+- `packages/studio-server/scripts/run-acorn-writer-tests.ts` *(not executed)*
+- `packages/studio-server/src/helpers/subCompositionWorker.dev.mjs` *(not executed)*
+- `plans/spikes/amix-nesting-spike.sh` *(not executed)*
+- `registry/blocks/frost-sequence-camera-orbit/source/build.mjs` *(not executed)*
+- `registry/blocks/frost-sequence-camera-orbit/source/src/vendor/clipper.cjs` *(not executed)*
+- `registry/blocks/frost-sequence-camera-orbit/source/tools/compile-preflight.mjs` *(not executed)*
+- `registry/blocks/frost-sequence-camera-orbit/source/tools/run-shard-compile.mjs` *(not executed)*
+- `registry/blocks/glass-shard-title/assets/glass-main.mjs` *(not executed)*
+- `registry/blocks/glass-shard-title/build-bundle.mjs` *(not executed)*
+- `registry/blocks/godrays/source/build.mjs` *(not executed)*
+- `registry/components/echo-smear/echo-smear.test.mjs` *(not executed)*
+- `registry/components/filmed-screen/filmed-screen.test.mjs` *(not executed)*
+- `registry/components/pan-stations/pan-stations.test.mjs` *(not executed)*
+- `registry/examples/path-traced-3d/source/build.mjs` *(not executed)*
+- `registry/examples/path-traced-3d/source/path-traced-3d.test.mjs` *(not executed)*
+- `registry/examples/path-traced-3d/source/verify-render.mjs` *(not executed)*
+- `scripts/animejs-v4-guidance.test.mjs` *(not executed)*
+- `scripts/backfill-block-previews.test.ts` *(not executed)*
+- `scripts/backfill-block-previews.ts` *(not executed)*
+- `scripts/build-docs-gallery-nav.mjs` *(not executed)*
+- `scripts/catalog/build-catalog-artifact.ts` *(not executed)*
+- `scripts/catalog/build-local-vectors.ts` *(not executed)*
+- `scripts/catalog/carousel-fallback.test.ts` *(not executed)*
+- `scripts/catalog/catalog-artifact.test.ts` *(not executed)*
+- `scripts/catalog/catalog-artifact.ts` *(not executed)*
+- `scripts/catalog/catalog-payload-assets.cache-race.test.ts` *(not executed)*
+- `scripts/catalog/catalog-payload-assets.file-race.test.ts` *(not executed)*
+- `scripts/catalog/check-artifact-coverage.ts` *(not executed)*
+- `scripts/catalog/component-files.ts` *(not executed)*
+- `scripts/catalog/component-variables.test.ts` *(not executed)*
+- `scripts/catalog/component-variables.ts` *(not executed)*
+- `scripts/catalog/sync-demo-variables.test.ts` *(not executed)*
+- `scripts/catalog/sync-demo-variables.ts` *(not executed)*
+- `scripts/catalog-detail.test.ts` *(not executed)*
+- `scripts/catalog-drift.test.ts` *(not executed)*
+- `scripts/catalog-drift.ts` *(not executed)*
+- `scripts/catalog-fetch-mirror.test.ts` *(not executed)*
+- `scripts/catalog-fetch-mirror.ts` *(not executed)*
+- `scripts/catalog-generated-paths.mjs` *(not executed)*
+- `scripts/catalog-hosted-files.test.ts` *(not executed)*
+- `scripts/catalog-hosted-files.ts` *(not executed)*
+- `scripts/catalog-payload-assets.test.ts` *(not executed)*
+- `scripts/catalog-payload-assets.ts` *(not executed)*
+- `scripts/catalog-preview-temp.test.ts` *(not executed)*
+- `scripts/catalog-preview-temp.ts` *(not executed)*
+- `scripts/catalog-publication.test.mjs` *(not executed)*
+- `scripts/catalog-script-inlining.test.ts` *(not executed)*
+- `scripts/catalog-script-inlining.ts` *(not executed)*
+- `scripts/catalog-vectors.mjs` *(not executed)*
+- `scripts/changelog-skip.mjs` *(not executed)*
+- `scripts/changelog-weekly.test.ts` *(not executed)*
+- `scripts/changelog-weekly.ts` *(not executed)*
+- `scripts/check-canary-sunset.ts` *(not executed)*
+- `scripts/check-catalog-source-pr.mjs` *(not executed)*
+- `scripts/check-catalog-source-pr.test.mjs` *(not executed)*
+- `scripts/check-cli-lazy-deps.mjs` *(not executed)*
+- `scripts/check-cli-lazy-deps.test.mjs` *(not executed)*
+- `scripts/check-cli-process-ownership.mjs` *(not executed)*
+- `scripts/check-cli-process-ownership.test.mjs` *(not executed)*
+- `scripts/check-cli-share-capture.mjs` *(not executed)*
+- `scripts/check-comment-citations.mjs` *(not executed)*
+- `scripts/check-comment-citations.test.mjs` *(not executed)*
+- `scripts/check-committed-keys.mjs` *(not executed)*
+- `scripts/check-committed-keys.test.mjs` *(not executed)*
+- `scripts/check-core-skills.mjs` *(not executed)*
+- `scripts/check-core-skills.test.mjs` *(not executed)*
+- `scripts/check-docs-catalog.mjs` *(not executed)*
+- `scripts/check-docs-cli-commands.mjs` *(not executed)*
+- `scripts/check-docs-snippet-motion.mjs` *(not executed)*
+- `scripts/check-docs-snippet-motion.test.mjs` *(not executed)*
+- `scripts/check-edit-accuracy-filter.test.mjs` *(not executed)*
+- `scripts/check-large-files.sh` *(not executed)*
+- `scripts/check-large-files.test.mjs` *(not executed)*
+- `scripts/check-media-use-audio-carve-generated.test.mjs` *(not executed)*
+- `scripts/check-media-use-copy-parity.test.mjs` *(not executed)*
+- `scripts/check-media-use-svg-sanitize-generated.test.mjs` *(not executed)*
+- `scripts/check-no-main-deletions.mjs` *(not executed)*
+- `scripts/check-no-main-deletions.test.mjs` *(not executed)*
+- `scripts/check-package-cycles.mjs` *(not executed)*
+- `scripts/check-package-cycles.test.mjs` *(not executed)*
+- `scripts/check-pr-captures.mjs` *(not executed)*
+- `scripts/check-pr-captures.test.mjs` *(not executed)*
+- `scripts/check-registry-innerhtml.mjs` *(not executed)*
+- `scripts/check-registry-innerhtml.test.mjs` *(not executed)*
+- `scripts/check-registry-set-delta.mjs` *(not executed)*
+- `scripts/check-registry-set-delta.test.mjs` *(not executed)*
+- `scripts/check-skill-import-boundaries.test.mjs` *(not executed)*
+- `scripts/check-skill-mirror.mjs` *(not executed)*
+- `scripts/check-skill-python-encoding.test.mjs` *(not executed)*
+- `scripts/check-studio-copy-dashes.mjs` *(not executed)*
+- `scripts/check-studio-copy-dashes.test.mjs` *(not executed)*
+- `scripts/check-studio-server-sync-fs.mjs` *(not executed)*
+- `scripts/check-studio-server-sync-fs.test.mjs` *(not executed)*
+- `scripts/check-svg-sanitize-parity.test.mjs` *(not executed)*
+- `scripts/check-symlinks.mjs` *(not executed)*
+- `scripts/check-symlinks.test.mjs` *(not executed)*
+- `scripts/check-test-reachability.mjs` *(not executed)*
+- `scripts/check-test-reachability.test.mjs` *(not executed)*
+- `scripts/check-tracked-artifacts.mjs` *(not executed)*
+- `scripts/check-tracked-artifacts.test.mjs` *(not executed)*
+- `scripts/check-workspace-contracts.mjs` *(not executed)*
+- `scripts/check-workspace-contracts.test.mjs` *(not executed)*
+- `scripts/ci/base-file.sh` *(not executed)*
+- `scripts/ci/base-file.test.mjs` *(not executed)*
+- `scripts/ci/cli-telemetry-e2e.mjs` *(not executed)*
+- `scripts/ci/edit-accuracy-shard.sh` *(not executed)*
+- `scripts/ci/flake-gate.mjs` *(not executed)*
+- `scripts/ci/flake-gate.test.mjs` *(not executed)*
+- `scripts/ci/inline-gsap.mjs` *(not executed)*
+- `scripts/ci/install-pinned-headless-shell.sh` *(not executed)*
+- `scripts/ci/install-workspace-dependencies.sh` *(not executed)*
+- `scripts/ci/motion-blur-nightly-report.mjs` *(not executed)*
+- `scripts/ci/motion-blur-nightly-report.test.mjs` *(not executed)*
+- `scripts/ci/release-only-diff.mjs` *(not executed)*
+- `scripts/ci/release-only-diff.test.mjs` *(not executed)*
+- `scripts/ci/resolve-workflow-pr.mjs` *(not executed)*
+- `scripts/ci/resolve-workflow-pr.test.mjs` *(not executed)*
+- `scripts/ci/run-with-deadline.ps1` *(not executed)*
+- `scripts/ci/sealed-parity.mjs` *(not executed)*
+- `scripts/ci/sealed-parity.test.mjs` *(not executed)*
+- `scripts/ci-cache-workflows.test.mjs` *(not executed)*
+- `scripts/claude-plugin-compression.test.ts` *(not executed)*
+- `scripts/clawhub-sync.mjs` *(not executed)*
+- `scripts/clawhub-sync.test.mjs` *(not executed)*
+- `scripts/clawhub-unlist-retired.mjs` *(not executed)*
+- `scripts/clawhub-unlist-retired.test.mjs` *(not executed)*
+- `scripts/cli-options.test.ts` *(not executed)*
+- `scripts/cli-options.ts` *(not executed)*
+- `scripts/comment-ratchet.mjs` *(not executed)*
+- `scripts/comment-ratchet.test.mjs` *(not executed)*
+- `scripts/comments-workflow.test.mjs` *(not executed)*
+- `scripts/contrast.ts` *(not executed)*
+- `scripts/contrastRatchet.test.ts` *(not executed)*
+- `scripts/creator-editing-capabilities.test.mjs` *(not executed)*
+- `scripts/creator-editing-recipes.test.mjs` *(not executed)*
+- `scripts/docs-catalog-shared.mjs` *(not executed)*
+- `scripts/draft-changelog.test.ts` *(not executed)*
+- `scripts/draft-changelog.ts` *(not executed)*
+- `scripts/edit-accuracy-retry.test.mjs` *(not executed)*
+- `scripts/entrypoint.ts` *(not executed)*
+- `scripts/file-url-paths.test.mjs` *(not executed)*
+- `scripts/generate-catalog-pages.test.ts` *(not executed)*
+- `scripts/generate-catalog-pages.ts` *(not executed)*
+- `scripts/generate-catalog-payloads.test.ts` *(not executed)*
+- `scripts/generate-catalog-payloads.ts` *(not executed)*
+- `scripts/generate-catalog-previews.test.ts` *(not executed)*
+- `scripts/generate-catalog-previews.ts` *(not executed)*
+- `scripts/generate-catalog.ts` *(not executed)*
+- `scripts/generate-media-use-audio-carve.mjs` *(not executed)*
+- `scripts/generate-media-use-svg-sanitize.mjs` *(not executed)*
+- `scripts/generate-registry-items.test.ts` *(not executed)*
+- `scripts/generate-registry-items.ts` *(not executed)*
+- `scripts/generate-skill-module-copies.mjs` *(not executed)*
+- `scripts/generate-template-previews.ts` *(not executed)*
+- `scripts/host-registry-assets.test.ts` *(not executed)*
+- `scripts/host-registry-assets.ts` *(not executed)*
+- `scripts/inline-gsap.test.mjs` *(not executed)*
+- `scripts/install-workspace-dependencies.test.mjs` *(not executed)*
+- `scripts/lefthook-order.test.mjs` *(not executed)*
+- `scripts/lint-registry-items.mjs` *(not executed)*
+- `scripts/lint-skills.test.mjs` *(not executed)*
+- `scripts/lint-skills.ts` *(not executed)*
+- `scripts/mcp-registry-watch.mjs` *(not executed)*
+- `scripts/mcp-registry-watch.test.mjs` *(not executed)*
+- `scripts/merge-queue-workflows.test.mjs` *(not executed)*
+- `scripts/package-agent-plugin.mjs` *(not executed)*
+- `scripts/package-agent-plugin.test.mjs` *(not executed)*
+- `scripts/package-codex-plugin.mjs` *(not executed)*
+- `scripts/package-subpaths.mjs` *(not executed)*
+- `scripts/package-subpaths.test.mjs` *(not executed)*
+- `scripts/page-side-compositing-smoke/run.mjs` *(not executed)*
+- `scripts/player-cdn-pin.test.ts` *(not executed)*
+- `scripts/pr-edit-concurrency.test.mjs` *(not executed)*
+- `scripts/preview-capture.ts` *(not executed)*
+- `scripts/publish-catalog.mjs` *(not executed)*
+- `scripts/publish-main-only-workflows.test.mjs` *(not executed)*
+- `scripts/publish-workflow.test.mjs` *(not executed)*
+- `scripts/registry-cdn-pins.test.ts` *(not executed)*
+- `scripts/registry-hosted-assets.ts` *(not executed)*
+- `scripts/registry-primitive-payloads.test.ts` *(not executed)*
+- `scripts/registry-skill-files.test.ts` *(not executed)*
+- `scripts/registry-target-paths.mjs` *(not executed)*
+- `scripts/registry-target-paths.test.mjs` *(not executed)*
+- `scripts/registry-theme-fallbacks.test.ts` *(not executed)*
+- `scripts/release-lambda-assets.test.mjs` *(not executed)*
+- `scripts/release-prepare.test.ts` *(not executed)*
+- `scripts/release-prepare.ts` *(not executed)*
+- `scripts/rewrite-relative-import-extensions.mjs` *(not executed)*
+- `scripts/rewrite-relative-import-extensions.test.mjs` *(not executed)*
+- `scripts/scaffold-example-manifests.ts` *(not executed)*
+- `scripts/set-version.test.ts` *(not executed)*
+- `scripts/set-version.ts` *(not executed)*
+- `scripts/studio-runtime-smoke.mjs` *(not executed)*
+- `scripts/studio-runtime-smoke.test.mjs` *(not executed)*
+- `scripts/sync-docs-catalog.mjs` *(not executed)*
+- `scripts/sync-schemas.ts` *(not executed)*
+- `scripts/test-skills-fresh.sh` *(not executed)*
+- `scripts/upload-docs-images.sh` *(not executed)*
+- `scripts/upload-docs-images.test.mjs` *(not executed)*
+- `scripts/validate-release-channel.mjs` *(not executed)*
+- `scripts/validate-release-channel.test.mjs` *(not executed)*
+- `scripts/verify-catalog-payloads.test.ts` *(not executed)*
+- `scripts/verify-catalog-payloads.ts` *(not executed)*
+- `scripts/verify-packed-manifests.mjs` *(not executed)*
+- `scripts/verify-packed-manifests.test.mjs` *(not executed)*
+- `skills/figma/scripts/lib/literal-media-input.mjs` *(not executed)*
+- `skills/figma/scripts/lib/windows-exe-search.mjs` *(not executed)*
+- `skills/figma/scripts/verify-motion.mjs` *(not executed)*
+- `skills/hyperframes/scripts/bake-basemap.mjs` *(not executed)*
+- `skills/hyperframes/scripts/bake-basemap.test.mjs` *(not executed)*
+- `skills/hyperframes/scripts/lib/link-safe-write.mjs` *(not executed)*
+- `skills/hyperframes/scripts/lib/link-safe-write.test.mjs` *(not executed)*
+- `skills/hyperframes/scripts/lib/literal-media-input.mjs` *(not executed)*
+- `skills/hyperframes/scripts/lib/main-module.mjs` *(not executed)*
+- `skills/hyperframes/scripts/lib/main-module.test.mjs` *(not executed)*
+- `skills/hyperframes/scripts/lib/trusted-package.mjs` *(not executed)*
+- `skills/hyperframes/scripts/lib/windows-exe-search.mjs` *(not executed)*
+- `skills/hyperframes/scripts/lib/windows-exe-search.test.mjs` *(not executed)*
+- `skills/hyperframes/scripts/literal-media-paths.test.mjs` *(not executed)*
+- `skills/hyperframes/scripts/locate.mjs` *(not executed)*
+- `skills/hyperframes/scripts/locate.test.mjs` *(not executed)*
+- `skills/hyperframes/scripts/plugin-cli.mjs` *(not executed)*
+- `skills/hyperframes/scripts/plugin-cli.test.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/audio.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/audio.test.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/carve.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/carve.test.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/extract-audio-data.py` *(not executed)*
+- `skills/media-use/audio/scripts/extract-audio-data.test.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/gemini-pipeline.test.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/heygen-tts.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/heygen-tts.test.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/heygen-voice.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/heygen-voice.test.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/audio-carve.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/audio-meta.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/audio-meta.test.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/bgm-volume.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/bgm.launch.test.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/bgm.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/bgm.test.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/concurrency.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/concurrency.test.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/gemini-auth.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/gemini-auth.py` *(not executed)*
+- `skills/media-use/audio/scripts/lib/gemini-auth.test.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/gemini-auth_test.py` *(not executed)*
+- `skills/media-use/audio/scripts/lib/gemini-tts.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/gemini-tts.test.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/heygen.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/heygen.test.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/main-module.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/media-input.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/media-record.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/media-record.test.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/openverse.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/project-path.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/project-path.test.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/python.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/python.test.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/recording.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/sfx.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/sfx.test.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/tts.cleanup.test.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/tts.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/tts.spawn.test.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/tts.test.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/voice-credit.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lib/voice-credit.test.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/lyria-recipe.py` *(not executed)*
+- `skills/media-use/audio/scripts/lyria-recipe.test.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/media-input.test.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/recording.test.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/trusted-program.test.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/trusted_program.py` *(not executed)*
+- `skills/media-use/audio/scripts/wait-bgm.mjs` *(not executed)*
+- `skills/media-use/audio/scripts/wait-bgm.test.mjs` *(not executed)*
+- `skills/media-use/scripts/audio-duck.mjs` *(not executed)*
+- `skills/media-use/scripts/compatibility.test.mjs` *(not executed)*
+- `skills/media-use/scripts/dither.mjs` *(not executed)*
+- `skills/media-use/scripts/dither.test.mjs` *(not executed)*
+- `skills/media-use/scripts/eval.mjs` *(not executed)*
+- `skills/media-use/scripts/lib/config-lock.mjs` *(not executed)*
+- `skills/media-use/scripts/lib/credit-limit.mjs` *(not executed)*
+- `skills/media-use/scripts/lib/cutlist.mjs` *(not executed)*
+- `skills/media-use/scripts/lib/duck.mjs` *(not executed)*
+- `skills/media-use/scripts/lib/error-diffusion.mjs` *(not executed)*
+- `skills/media-use/scripts/lib/index-gen.mjs` *(not executed)*
+- `skills/media-use/scripts/lib/link-safe-write.mjs` *(not executed)*
+- `skills/media-use/scripts/lib/literal-media-input.mjs` *(not executed)*
+- `skills/media-use/scripts/lib/manifest.mjs` *(not executed)*
+- `skills/media-use/scripts/lib/media-fetch.mjs` *(not executed)*
+- `skills/media-use/scripts/lib/media-home.mjs` *(not executed)*
+- `skills/media-use/scripts/lib/npx-sync.mjs` *(not executed)*
+- `skills/media-use/scripts/lib/parakeet-words.mjs` *(not executed)*
+- `skills/media-use/scripts/lib/prefs-store.mjs` *(not executed)*
+- `skills/media-use/scripts/lib/received-env.mjs` *(not executed)*
+- `skills/media-use/scripts/lib/recipe-store.mjs` *(not executed)*
+- `skills/media-use/scripts/lib/telemetry-opt-out.mjs` *(not executed)*
+- `skills/media-use/scripts/lib/telemetry.mjs` *(not executed)*
+- `skills/media-use/scripts/lib/telemetry.test.mjs` *(not executed)*
+- `skills/media-use/scripts/lib/terminal-text.mjs` *(not executed)*
+- `skills/media-use/scripts/lib/transcriptCutFade.mjs` *(not executed)*
+- `skills/media-use/scripts/lib/windows-exe-search.mjs` *(not executed)*
+- `skills/media-use/scripts/lib/words.mjs` *(not executed)*
+- `skills/media-use/scripts/memory-output.test.mjs` *(not executed)*
+- `skills/media-use/scripts/prefs.mjs` *(not executed)*
+- `skills/media-use/scripts/recipe.mjs` *(not executed)*
+- `skills/media-use/scripts/resolve-plugin.test.mjs` *(not executed)*
+- `skills/media-use/scripts/resolve.mjs` *(not executed)*
+- `skills/media-use/scripts/transcribe.mjs` *(not executed)*
+- `skills/media-use/scripts/transcribe.test.mjs` *(not executed)*
+- `skills/media-use/scripts/transcript-cut.mjs` *(not executed)*
+- `skills/media-use/scripts/transcript-cut.test.mjs` *(not executed)*
+- `skills/remotion-to-hyperframes/assets/test-corpus/run.sh` *(not executed)*
+- `skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/setup.sh` *(not executed)*
+- `skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/validate.sh` *(not executed)*
+- `skills/remotion-to-hyperframes/scripts/lint_source.py` *(not executed)*
+- `skills/remotion-to-hyperframes/scripts/tests/boxSizing.test.mjs` *(not executed)*
+- `skills/remotion-to-hyperframes/scripts/tests/corpusCli.test.mjs` *(not executed)*
+- `skills/remotion-to-hyperframes/scripts/tests/smoke.sh` *(not executed)*
+
+### Inspection Notes
+- Contains npm scripts in package.json (dev, build, build:producer, studio, build:hyperframes-runtime, build:hyperframes-runtime:modular, verify:packed-manifests, validate:release-channel, set-version, release:prepare, changelog:draft, changelog:weekly, sync-schemas, sync-schemas:check, sync:package-subpaths, check:package-subpaths, lint, check:gcp-cloud-run-dockerfile, lint:skills, check:skill-mirror, lint:fix, check:tracked-artifacts, check:committed-keys, check:symlinks, check:docs-snippet-motion, check:docs-catalog, generate:catalog, check:catalog-drift, verify:catalog-payloads, check:workspace-contracts, check:package-cycles, check:cli-process-ownership, check:studio-server-sync-fs, check:cli-lazy-deps, check:studio-copy-dashes, check:registry-innerhtml, format, test, test:unit, producer:test:classification, producer:test:unit, producer:test:unit:bun, producer:test:unit:vitest, producer:test:integration, test:regression, player:perf, format:check, knip, test:scripts, typecheck:scripts, test:skills, generate:previews, generate:catalog-previews, package:agent-plugin, package:codex-plugin, upload:docs-images, host:registry-assets, prepare, lint:registry-items) — not executed automatically.
+- Contains npm scripts in packages/aws-lambda/package.json (build, build:zip, probe:beginframe, probe:beginframe:docker, test, typecheck, verify:zip-size) — not executed automatically.
+- Contains npm scripts in packages/cli/package.json (test, dev, build, build:fonts, build:runtime, build:copy, typecheck, gen:skills-manifest, pin:chrome, gen:agent-dirs, bench:startup) — not executed automatically.
+- Contains npm scripts in packages/core/package.json (build, build:fonts, test, test:watch, test:coverage, test:runtime-coverage, typecheck, typecheck:runtime, lint:runtime-preview-guards, build:audio-fx-runtime, build:hyperframes-runtime, build:position-edits-render, check:position-edits-render, build:svg-selector-aliases, check:svg-selector-aliases, build:hyperframes-runtime:modular, build:hyperframe-runtime, test:hyperframe-runtime-contract, test:hyperframe-runtime-behavior, test:hyperframe-runtime-seek, test:hyperframe-runtime-duration-guards, test:hyperframe-runtime-parity, test:hyperframe-runtime-security, test:hyperframe-linter, test:hyperframe-runtime-ci, check:hyperframe-html, debug:timeline, prepublishOnly) — not executed automatically.
+- Contains npm scripts in packages/engine/package.json (build, test, typecheck) — not executed automatically.
+- Contains npm scripts in packages/gcp-cloud-run/package.json (test:dockerfile-workspaces, build, start, test, typecheck) — not executed automatically.
+- Contains npm scripts in packages/inspector/package.json (build, test, typecheck, serve, test:egress, test:service-worker, test:timeline, test:timeline-compositions, test:live, test:live-scenes, test:source-release, serve:node) — not executed automatically.
+- Contains npm scripts in packages/lint/package.json (build, test, test:watch, typecheck, prepublishOnly) — not executed automatically.
+- Contains npm scripts in packages/parsers/package.json (build, test, test:watch, typecheck, prepublishOnly) — not executed automatically.
+- Contains npm scripts in packages/player/package.json (build, typecheck, test, test:browser-security, test:browser-sealed-media, test:browser-sealed-runtime, test:browser-raster, test:browser-box, test:browser-sealed-audio, perf, playbench) — not executed automatically.
+- Contains npm scripts in packages/producer/package.json (build, build:hf-early-stub, typecheck, parity:check, parity:fixtures, parity:fixtures:ci, parity:check:ci, perf:gate, check:runtime-conformance, benchmark, bench:hdr, test, test:classification, test:unit, test:unit:bun, test:unit:vitest, test:integration, test:integration:bun, test:integration:vitest, test:regression, test:regression:update, test:distributed, test:transparency, docker:build:test, docker:test, docker:test:update, docker:test:distributed, test:lambda-local, docker:test:lambda-local, prepublishOnly) — not executed automatically.
+- Contains npm scripts in packages/sdk/package.json (build, test, test:watch, typecheck, typecheck:examples) — not executed automatically.
+- Contains npm scripts in packages/sdk-playground/package.json (dev, build, typecheck, test) — not executed automatically.
+- Contains npm scripts in packages/shader-transitions/package.json (build, typecheck, test) — not executed automatically.
+- Contains npm scripts in packages/share/package.json (build, typecheck, test, prepare) — not executed automatically.
+- Contains npm scripts in packages/studio/package.json (dev, build, typecheck, test, test:edit-accuracy, test:edit-accuracy:timings, test:edit-accuracy:frames, test:filmstrip-controls, test:webmcp-edit-loop, test:thumbnail-save, bench:timeline-bulk-actions, test:timeline-virtualization, test:watch, test:colors:browser, test:motion-path-home:browser, report:sdk-cutover, test:timeline-default) — not executed automatically.
+- Contains npm scripts in packages/studio-server/package.json (build, test, test:acorn-writer, test:watch, typecheck, report:gsap-writers, prepublishOnly) — not executed automatically.
+- Detected 660 script/build file(s). Automatic execution is disabled by safety policy.
+- External dependencies listed (60). Review before manual environment setup.

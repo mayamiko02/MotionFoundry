@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0532",
+  "originalRegistryId": "skill-1795954540189-87ee31",
+  "name": "triage-frontend-issues",
+  "folderName": "flitzrrr--triage-frontend-issues",
+  "category": "agent-skill",
+  "purpose": "Triage new issues in the Sentry `javascript` project by archiving non-actionable noise. Use when asked to",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "getsentry/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/getsentry-skills/skills/triage-frontend-issues",
+  "author": "Sentry",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Triage Frontend Issues",
+    "Hard Rules",
+    "Prerequisites",
+    "Inputs",
+    "Workflow",
+    "1. Load the queue",
+    "2. Classify each issue",
+    "3. Build the plan",
+    "Triage plan \u2014 sentry/javascript (<N> candidates)",
+    "4. Apply on approval"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

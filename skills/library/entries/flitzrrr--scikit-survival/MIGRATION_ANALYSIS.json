@@ -1,0 +1,68 @@
+{
+  "stableId": "mf-ref-0807",
+  "originalRegistryId": "skill-1795954540446-843a5a",
+  "name": "scikit-survival",
+  "folderName": "flitzrrr--scikit-survival",
+  "category": "agent-skill",
+  "purpose": "Builds, evaluates, and audits right-censored or competing-risk survival workflows with scikit-survival, including leakage-safe preprocessing, model selection, probability prediction, and censoring-aware metrics.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "K-Dense-AI/claude-scientific-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/scientific-skills/skills/scikit-survival",
+  "author": "K-Dense AI",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree",
+    "CLI/script arguments for 6 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "scikit-survival",
+    "Scope",
+    "Current release and installation",
+    "Non-negotiable workflow",
+    "Outcome construction",
+    "Equivalent for pandas or Polars:",
+    "Leakage-safe pipeline",
+    "Model choice",
+    "Prediction and metric contracts",
+    "Pipelines, metadata routing, and tuning"
+  ],
+  "helperScriptsCount": 6,
+  "helperScripts": [
+    "scripts/_common.py",
+    "scripts/competing_risk_cif.py",
+    "scripts/evaluate_survival_metrics.py",
+    "scripts/model_report.py",
+    "scripts/train_survival_model.py",
+    "scripts/validate_survival_csv.py"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 6 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

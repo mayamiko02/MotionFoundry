@@ -1,0 +1,62 @@
+{
+  "stableId": "mf-ref-0933",
+  "originalRegistryId": "skill-1795954540544-ffc8c4",
+  "name": "trailmark-finding-triage",
+  "folderName": "flitzrrr--trailmark-finding-triage",
+  "category": "production-instructions",
+  "purpose": "Performs graph-assisted triage of a single security finding, SARIF result, weAudit annotation, suspicious function, or report excerpt using Trailmark reachability, entrypoint paths, taint, privilege-boundary, blast-radius, caller/callee, and neighborhood evide",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "trailofbits/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/trailofbits-skills/plugins/trailmark/skills/trailmark-finding-triage",
+  "author": "Trail of Bits",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "CC-BY-SA-4.0",
+  "licenseClass": "sharealike-content",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "CC BY-SA 4.0 permits verbatim redistribution of unmodified skill documentation in its isolated directory with upstream attribution preserved.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 2 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Trailmark Finding Triage",
+    "When to Use",
+    "When NOT to Use",
+    "Rationalizations to Reject",
+    "Workflow",
+    "Step 1: Normalize the Candidate",
+    "Shortcut for Steps 2\u20134 (file/line findings)",
+    "Step 2: Build Or Reuse The Graph",
+    "Step 3: Bind The Candidate",
+    "Step 4: Analyze Graph Evidence"
+  ],
+  "helperScriptsCount": 2,
+  "helperScripts": [
+    "scripts/evidence_packet.py",
+    "scripts/test_evidence_packet.py"
+  ],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 2 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

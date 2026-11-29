@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0197",
+  "originalRegistryId": "skill-1795954432146-53bfac",
+  "name": "media-use",
+  "folderName": "hyperframes--media-use",
+  "category": "animation-tool",
+  "purpose": "Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix placed audio. Also for footage that look",
+  "sourceRepository": "heygen-com/hyperframes",
+  "upstreamOriginRepository": "heygen-com/hyperframes",
+  "sourceUrl": "https://github.com/heygen-com/hyperframes/tree/HEAD/skills/media-use",
+  "author": "heygen-com",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source video/audio media path or composition parameters"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Edited video timeline, composition code, or rendered MP4/OTIO specification"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Node.js",
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Media in HyperFrames",
+    "Where it comes from",
+    "Looks on real footage",
+    "Offer once, never add silently",
+    "Where to look"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: animation-tool",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

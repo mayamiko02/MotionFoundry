@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0645",
+  "originalRegistryId": "skill-1795954540296-49374c",
+  "name": "create-plan",
+  "folderName": "flitzrrr--create-plan",
+  "category": "agent-skill",
+  "purpose": "Create a persistent structured plan (plan.md, phases/, todo.md) when work needs multi-phase or multi-session coordination, durable tracking, or an explicitly requested plan.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "DasDigitaleMomentum/opencode-processing-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/opencode-processing-skills/skills/create-plan",
+  "author": "DasDigitaleMomentum",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Skill: Create Plan",
+    "What This Skill Does",
+    "When to Use",
+    "Execution Model (Recommended)",
+    "Routing Matrix (Who does what)",
+    "Workflow",
+    "Step 1: Understand the Objective",
+    "Scope and Specification Boundary",
+    "Step 2: Analyze the Codebase (if applicable)",
+    "Step 3: Design the Phase Structure"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

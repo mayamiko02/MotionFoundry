@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0655",
+  "originalRegistryId": "skill-1795954540299-50d4d7",
+  "name": "update-docs",
+  "folderName": "flitzrrr--update-docs",
+  "category": "documentation",
+  "purpose": "Update existing project documentation after code changes. Detects outdated sections, updates module and feature docs, and ensures cross-references remain valid. Use this skill after implementing features, refactoring, or when documentation is known to be stale",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "DasDigitaleMomentum/opencode-processing-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/opencode-processing-skills/skills/update-docs",
+  "author": "DasDigitaleMomentum",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Skill: Update Documentation",
+    "What This Skill Does",
+    "When to Use",
+    "Execution Model",
+    "Self-Delegation",
+    "Workflow",
+    "Step 1: Identify What Changed",
+    "Step 2: Map Changes to Documentation",
+    "Step 3: Read Existing Documentation",
+    "Step 4: Apply Updates"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: documentation",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

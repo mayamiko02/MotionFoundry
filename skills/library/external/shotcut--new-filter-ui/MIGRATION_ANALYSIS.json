@@ -1,0 +1,53 @@
+{
+  "stableId": "mf-ref-0293",
+  "originalRegistryId": "skill-1795954506073-970d62",
+  "name": "new-filter-ui",
+  "folderName": "shotcut--new-filter-ui",
+  "category": "agent-skill",
+  "purpose": "Scaffold all QML files for a new MLT filter UI in Shotcut.",
+  "sourceRepository": "mltframework/shotcut",
+  "upstreamOriginRepository": "mltframework/shotcut",
+  "sourceUrl": "https://github.com/mltframework/shotcut/tree/HEAD/.agents/skills/new-filter-ui",
+  "author": "mltframework",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "GPL-3.0",
+  "licenseClass": "strong-copyleft",
+  "migrationDisposition": "external_reference_copyleft",
+  "dispositionReason": "Governed by strong copyleft (GPL-3.0). Source files are linked externally rather than embedded in the MIT-licensed MotionFoundry repository to prevent GPL copyleft contamination.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source video/audio media path or composition parameters"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Edited video timeline, composition code, or rendered MP4/OTIO specification"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "What to create",
+    "Always required",
+    "Optional: VUI overlay (`vui.qml`)",
+    "After creating the files",
+    "Conventions"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`.",
+    "Source files excluded from public repository due to licence terms; linked to upstream URL."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

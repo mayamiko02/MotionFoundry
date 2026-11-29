@@ -5,8 +5,9 @@
 **Repository:** `mayamiko02/MotionFoundry` (`https://github.com/mayamiko02/MotionFoundry`)  
 **Primary Branch:** `main`  
 **Preserved Arena Reference Branch:** `arena/63c0f31d-motionfoundry`  
-** Baseline Platform Commit:** `73ee569017c08d19a32547a90177a316b7abe6a5`  
-**Publication & Release Hardening Commits:** `85fd035` + final report commit merged cleanly into `main` via Pull Request `#1`
+**Baseline Platform Commit:** `73ee569017c08d19a32547a90177a316b7abe6a5`  
+**Published `arena/63c0f31d-motionfoundry` Commit:** `89f5ca285e011272fad1ed694f4aaa472165baed`  
+**Published `main` Merge Commit (PR `#1`):** `2f2d04d3ef9dc6eecfd1cd7f39e705650a24de7e`
 
 ---
 
@@ -22,7 +23,7 @@
 
 ---
 
-## 2. Files Published (`63` Clean Tracked Files)
+## 2. Files Published (`64` Clean Tracked Files)
 
 - **Core Platform (`src/core/`):** `auth.js`, `bootstrap.js`, `db.js`, `exporter.js`, `jobs.js`, `openapi.js`, `projects.js`, `workflows.js`
 - **Server & Storage (`src/`):** `server.js`, `config.js`, `storage.js`, `multipart.js`, `mime.js`, `skills.js`, `media-tools.js`, `backup.js`, `seed.js`

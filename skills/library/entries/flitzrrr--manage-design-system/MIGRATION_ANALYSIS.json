@@ -1,0 +1,56 @@
+{
+  "stableId": "mf-ref-0543",
+  "originalRegistryId": "skill-1795954540215-d4a3e9",
+  "name": "stitch::manage-design-system",
+  "folderName": "flitzrrr--manage-design-system",
+  "category": "motion-template",
+  "purpose": "Manage design systems in Stitch using MCP tools. Includes retrieval of assets, creating/updating design systems in Stitch, and applying them to screens.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "google-labs-code/stitch-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/google-stitch-skills/plugins/stitch-design/skills/manage-design-system",
+  "author": "Google Labs",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Design-System",
+    "\ud83d\udce5 Retrieval",
+    "\ud83e\udde0 Synthesis from Description",
+    "\ud83d\udcdd Output Structure",
+    "\ud83d\ude80 Create or Update Design System in Stitch",
+    "\ud83c\udfa8 Apply Design System to Screens",
+    "\ud83d\udccb Update Project Metadata",
+    "Schema Reference",
+    "\ud83d\udca1 Best Practices"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: motion-template",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

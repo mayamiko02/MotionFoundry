@@ -1,0 +1,65 @@
+{
+  "stableId": "mf-ref-0111",
+  "originalRegistryId": "skill-1795954369475-3a2ce6",
+  "name": "ck:docs-seeker",
+  "folderName": "translator--docs-seeker",
+  "category": "documentation",
+  "purpose": "Search library/framework documentation via llms.txt (context7.com). Use for API docs, GitHub repository analysis, technical documentation lookup, latest library features.",
+  "sourceRepository": "phuc-nt/my-translator",
+  "upstreamOriginRepository": "phuc-nt/my-translator",
+  "sourceUrl": "https://github.com/phuc-nt/my-translator/tree/HEAD/.opencode/skills/docs-seeker",
+  "author": "phuc-nt",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 4 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Node.js",
+    "Node >=14.0.0"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Documentation Discovery via Scripts",
+    "Overview",
+    "Primary Workflow",
+    "1. DETECT query type (topic-specific vs general)",
+    "2. FETCH documentation using script output",
+    "3. ANALYZE results (if multiple URLs returned)",
+    "Scripts",
+    "Workflow References",
+    "References",
+    "Execution Principles"
+  ],
+  "helperScriptsCount": 4,
+  "helperScripts": [
+    "scripts/analyze-llms-txt.js",
+    "scripts/detect-topic.js",
+    "scripts/fetch-docs.js",
+    "scripts/utils/env-loader.js"
+  ],
+  "capabilities": [
+    "Category: documentation",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 4 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

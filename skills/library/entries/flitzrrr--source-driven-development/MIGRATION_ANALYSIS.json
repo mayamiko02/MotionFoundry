@@ -1,0 +1,57 @@
+{
+  "stableId": "mf-ref-0423",
+  "originalRegistryId": "skill-1795954540089-55a568",
+  "name": "source-driven-development",
+  "folderName": "flitzrrr--source-driven-development",
+  "category": "documentation",
+  "purpose": "Grounds every implementation decision in official documentation. Use when you want to verify an approach against the official docs before implementing it, or when you want authoritative, source-cited code free from outdated patterns. Use when building with any",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "addyosmani/agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/addyosmani-agent-skills/skills/source-driven-development",
+  "author": "Addy Osmani",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Source-Driven Development",
+    "Overview",
+    "When to Use",
+    "The Process",
+    "Step 1: Detect Stack and Versions",
+    "Step 2: Fetch Official Documentation",
+    "Step 3: Implement Following Documented Patterns",
+    "Step 4: Cite Your Sources",
+    "Common Rationalizations",
+    "Red Flags"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: documentation",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

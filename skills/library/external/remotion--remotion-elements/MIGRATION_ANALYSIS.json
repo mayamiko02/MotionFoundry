@@ -1,0 +1,57 @@
+{
+  "stableId": "mf-ref-0282",
+  "originalRegistryId": "skill-1795954464163-7167eb",
+  "name": "remotion-elements",
+  "folderName": "remotion--remotion-elements",
+  "category": "video-workflow",
+  "purpose": "Installs Elements, reusable video components such as titles, backgrounds, charts and caption styles, into a Remotion project with `npx remotion elements use`. Registers Element libraries in Remotion Studio with `npx remotion elements add-library`. Use when giv",
+  "sourceRepository": "remotion-dev/remotion",
+  "upstreamOriginRepository": "remotion-dev/remotion",
+  "sourceUrl": "https://github.com/remotion-dev/remotion/tree/HEAD/packages/skills/skills/remotion-elements",
+  "author": "Remotion AG",
+  "version": "4.0.547",
+  "verifiedLicense": "Remotion-License",
+  "licenseClass": "source-available-restricted",
+  "migrationDisposition": "external_reference_restricted",
+  "dispositionReason": "Governed by the dual-tier Remotion License (`LICENSE.md`), which prohibits copying or redistributing code for relicensing/sublicensing without explicit permission. Preserved as a complete metadata & analysis record linking directly to upstream `remotion-dev/remotion`.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source video/audio media path or composition parameters"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Edited video timeline, composition code, or rendered MP4/OTIO specification"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Elements",
+    "Element libraries",
+    "Install an Element library",
+    "Add an Element",
+    "1. Get the Element page URL and install its Element library",
+    "2. Dry run",
+    "3. Install",
+    "4. Adapt and preview",
+    "Reference"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: video-workflow",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`.",
+    "Source files excluded from public repository due to licence terms; linked to upstream URL."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

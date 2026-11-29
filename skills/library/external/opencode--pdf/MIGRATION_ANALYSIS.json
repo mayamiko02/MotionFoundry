@@ -1,0 +1,79 @@
+{
+  "stableId": "mf-ref-0049",
+  "originalRegistryId": "skill-1795954367110-adb347",
+  "name": "pdf",
+  "folderName": "opencode--pdf",
+  "category": "documentation",
+  "purpose": "Comprehensive PDF manipulation toolkit for extracting text and tables, creating new PDFs, merging/splitting documents, and handling forms. When OpenCode needs to fill in a PDF form or programmatically process, generate, or analyze PDF documents at scale.",
+  "sourceRepository": "Castlebin/awesome-opencode-skills",
+  "upstreamOriginRepository": "Castlebin/awesome-opencode-skills",
+  "sourceUrl": "https://github.com/Castlebin/awesome-opencode-skills/tree/HEAD/document-skills/pdf",
+  "author": "Anthropic, PBC (via Castlebin/awesome-opencode-skills)",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Anthropic-Proprietary-2025",
+  "licenseClass": "proprietary-restricted",
+  "migrationDisposition": "external_reference_restricted",
+  "dispositionReason": "Skill directory contains LICENSE.txt stating '\u00a9 2025 Anthropic, PBC. All rights reserved' governed by Anthropic Terms. Excluded from public redistribution; note that Apache-2.0 licensed equivalents (`flitzrrr--docx`, `flitzrrr--pdf`, `flitzrrr--pptx`, `flitzrrr--xlsx`) ARE included.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source document file or structured text/tabular content",
+    "CLI/script arguments for 8 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Formatted document/presentation/spreadsheet artifact"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "PDF Processing Guide",
+    "Overview",
+    "Quick Start",
+    "Read a PDF",
+    "Extract text",
+    "Python Libraries",
+    "pypdf - Basic Operations",
+    "pdfplumber - Text and Table Extraction",
+    "Combine all tables",
+    "reportlab - Create PDFs"
+  ],
+  "helperScriptsCount": 8,
+  "helperScripts": [
+    "scripts/check_bounding_boxes.py",
+    "scripts/check_bounding_boxes_test.py",
+    "scripts/check_fillable_fields.py",
+    "scripts/convert_pdf_to_images.py",
+    "scripts/create_validation_image.py",
+    "scripts/extract_form_field_info.py",
+    "scripts/fill_fillable_fields.py",
+    "scripts/fill_pdf_form_with_annotations.py"
+  ],
+  "capabilities": [
+    "Category: documentation",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 8 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`.",
+    "Source files excluded from public repository due to licence terms; linked to upstream URL."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": {
+    "baseSlug": "pdf",
+    "isDuplicateSlug": true,
+    "canonicalFolderName": "flitzrrr--pdf",
+    "role": "namespaced_variant",
+    "peerFolderNames": [
+      "flitzrrr--pdf"
+    ]
+  }
+}

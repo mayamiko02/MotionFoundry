@@ -1,0 +1,48 @@
+{
+  "stableId": "mf-ref-0025",
+  "originalRegistryId": "skill-1795954365374-e205b8",
+  "name": "edit-video",
+  "folderName": "herk--edit-video",
+  "category": "video-workflow",
+  "purpose": "Edit a raw talking-head video through transcription, silence trimming, mistake review, visual storytelling, motion graphics, and verified HyperFrames rendering. Use for a complete edit; route a single requested operation directly to its specialist skill.",
+  "sourceRepository": "nateherkai/herk-edit-kit",
+  "upstreamOriginRepository": "nateherkai/herk-edit-kit",
+  "sourceUrl": "https://github.com/nateherkai/herk-edit-kit/tree/HEAD/.claude/skills/edit-video",
+  "author": "nateherkai",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source video/audio media path or composition parameters"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Edited video timeline, composition code, or rendered MP4/OTIO specification"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Edit a video"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: video-workflow",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "reimplemented_and_tested_in_native_engine",
+  "nativeCandidacy": {
+    "candidacy": "already_reimplemented_in_native_mf",
+    "nativeSkillId": "mf-video-reel-composer",
+    "evidencePath": "scripts/py_creative_worker.py::cmd_video_compose_reel",
+    "rationale": "Core social video assembly, zoom, lower-thirds, -14 LUFS audio, and OTIO/MLT export independently implemented in `mf-video-reel-composer`."
+  },
+  "duplicateReconciliation": null
+}

@@ -1,0 +1,57 @@
+{
+  "stableId": "mf-ref-0131",
+  "originalRegistryId": "skill-1795954369496-5c5032",
+  "name": "ck:preview",
+  "folderName": "translator--preview",
+  "category": "motion-template",
+  "purpose": "View files/directories OR generate visual explanations, slides, diagrams (Markdown or self-contained HTML).",
+  "sourceRepository": "phuc-nt/my-translator",
+  "upstreamOriginRepository": "phuc-nt/my-translator",
+  "sourceUrl": "https://github.com/phuc-nt/my-translator/tree/HEAD/.opencode/skills/preview",
+  "author": "phuc-nt",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source document file or structured text/tabular content"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Formatted document/presentation/spreadsheet artifact"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Preview",
+    "Default (No Arguments)",
+    "Usage",
+    "View Mode",
+    "Generation Mode (Markdown)",
+    "Generation Mode (HTML)",
+    "Argument Resolution",
+    "Error Handling",
+    "HTML Output Mode (`--html`)",
+    "Reference Loading (HTML mode)"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: motion-template",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

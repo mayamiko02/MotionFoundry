@@ -1,0 +1,65 @@
+{
+  "stableId": "mf-ref-0122",
+  "originalRegistryId": "skill-1795954369486-d2ee6c",
+  "name": "ck:markdown-novel-viewer",
+  "folderName": "translator--markdown-novel-viewer",
+  "category": "documentation",
+  "purpose": "View markdown files with calm, book-like reading experience via HTTP server. Use for long-form content, documentation preview, novel reading, report viewing, distraction-free reading.",
+  "sourceRepository": "phuc-nt/my-translator",
+  "upstreamOriginRepository": "phuc-nt/my-translator",
+  "sourceUrl": "https://github.com/phuc-nt/my-translator/tree/HEAD/.opencode/skills/markdown-novel-viewer",
+  "author": "phuc-nt",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 1 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [
+    "npm:gray-matter@^4.0.3",
+    "npm:highlight.js@^11.11.1",
+    "npm:marked@^17.0.0"
+  ],
+  "runtimes": [
+    "Node.js"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "markdown-novel-viewer",
+    "\u26a0\ufe0f Installation Required",
+    "Option 1: Install via ClaudeKit CLI (recommended)",
+    "Option 2: Manual installation",
+    "Purpose",
+    "Quick Start",
+    "View a markdown file",
+    "Browse a directory",
+    "Background mode",
+    "Stop all running servers"
+  ],
+  "helperScriptsCount": 1,
+  "helperScripts": [
+    "assets/reader.js"
+  ],
+  "capabilities": [
+    "Category: documentation",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 1 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

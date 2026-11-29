@@ -1,0 +1,86 @@
+{
+  "stableId": "mf-ref-0073",
+  "originalRegistryId": "skill-1795954367126-c34725",
+  "name": "slack-gif-creator",
+  "folderName": "opencode--slack-gif-creator",
+  "category": "animation-tool",
+  "purpose": "Toolkit for creating animated GIFs optimized for Slack, with validators for size constraints and composable animation primitives. This skill applies when users request animated GIFs or emoji animations for Slack from descriptions like",
+  "sourceRepository": "Castlebin/awesome-opencode-skills",
+  "upstreamOriginRepository": "Castlebin/awesome-opencode-skills",
+  "sourceUrl": "https://github.com/Castlebin/awesome-opencode-skills/tree/HEAD/slack-gif-creator",
+  "author": "Castlebin",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 13 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [
+    "pip:pillow>=10.0.0",
+    "pip:imageio>=2.31.0",
+    "pip:imageio-ffmpeg>=0.4.9",
+    "pip:numpy>=1.24.0"
+  ],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Slack GIF Creator - Flexible Toolkit",
+    "Slack's Requirements",
+    "Toolkit Structure",
+    "Core Validators",
+    "After creating your GIF, check if it meets requirements",
+    "... add your frames however you want ...",
+    "Save and check size",
+    "The save method automatically warns if file exceeds limits",
+    "info dict contains: size_kb, size_mb, frame_count, duration_seconds",
+    "Check if GIF meets size limits"
+  ],
+  "helperScriptsCount": 13,
+  "helperScripts": [
+    "core/color_palettes.py",
+    "core/easing.py",
+    "core/frame_composer.py",
+    "core/gif_builder.py",
+    "core/typography.py",
+    "core/validators.py",
+    "core/visual_effects.py",
+    "templates/bounce.py",
+    "templates/explode.py",
+    "templates/fade.py",
+    "templates/flip.py",
+    "templates/kaleidoscope.py",
+    "templates/morph.py"
+  ],
+  "capabilities": [
+    "Category: animation-tool",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 13 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "reimplemented_and_tested_in_native_engine",
+  "nativeCandidacy": {
+    "candidacy": "already_reimplemented_in_native_mf",
+    "nativeSkillId": "mf-animated-gif-badge",
+    "evidencePath": "skills/native/mf-animated-gif-badge/manifest.json",
+    "rationale": "Phase 2 clean-room reimplementation in `mf-animated-gif-badge`."
+  },
+  "duplicateReconciliation": {
+    "baseSlug": "slack-gif-creator",
+    "isDuplicateSlug": true,
+    "canonicalFolderName": "flitzrrr--slack-gif-creator",
+    "role": "namespaced_variant",
+    "peerFolderNames": [
+      "flitzrrr--slack-gif-creator"
+    ]
+  }
+}

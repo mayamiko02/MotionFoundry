@@ -1,0 +1,63 @@
+{
+  "stableId": "mf-ref-0077",
+  "originalRegistryId": "skill-1795954367127-f8d73c",
+  "name": "test-driven-development",
+  "folderName": "opencode--test-driven-development",
+  "category": "production-instructions",
+  "purpose": "Use when implementing any feature or bugfix, before writing implementation code",
+  "sourceRepository": "Castlebin/awesome-opencode-skills",
+  "upstreamOriginRepository": "Castlebin/awesome-opencode-skills",
+  "sourceUrl": "https://github.com/Castlebin/awesome-opencode-skills/tree/HEAD/test-driven-development",
+  "author": "Castlebin",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Test-Driven Development (TDD)",
+    "Overview",
+    "When to Use",
+    "The Iron Law",
+    "Red-Green-Refactor",
+    "RED - Write Failing Test",
+    "Verify RED - Watch It Fail",
+    "GREEN - Minimal Code",
+    "Verify GREEN - Watch It Pass",
+    "REFACTOR - Clean Up"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": {
+    "baseSlug": "test-driven-development",
+    "isDuplicateSlug": true,
+    "canonicalFolderName": "flitzrrr--test-driven-development",
+    "role": "namespaced_variant",
+    "peerFolderNames": [
+      "flitzrrr--test-driven-development"
+    ]
+  }
+}

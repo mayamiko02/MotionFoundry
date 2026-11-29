@@ -1,0 +1,68 @@
+{
+  "stableId": "mf-ref-0445",
+  "originalRegistryId": "skill-1795954540126-dfc54f",
+  "name": "webapp-testing",
+  "folderName": "flitzrrr--webapp-testing",
+  "category": "agent-skill",
+  "purpose": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "anthropics/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/anthropic-skills/skills/webapp-testing",
+  "author": "Anthropic",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree",
+    "CLI/script arguments for 1 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Web Application Testing",
+    "Decision Tree: Choosing Your Approach",
+    "Example: Using with_server.py",
+    "Reconnaissance-Then-Action Pattern",
+    "Common Pitfall",
+    "Best Practices",
+    "Reference Files"
+  ],
+  "helperScriptsCount": 1,
+  "helperScripts": [
+    "scripts/with_server.py"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 1 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": {
+    "baseSlug": "webapp-testing",
+    "isDuplicateSlug": true,
+    "canonicalFolderName": "flitzrrr--webapp-testing",
+    "role": "canonical_primary",
+    "peerFolderNames": [
+      "opencode--webapp-testing"
+    ]
+  }
+}

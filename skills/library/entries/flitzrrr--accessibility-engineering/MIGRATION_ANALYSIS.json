@@ -1,0 +1,59 @@
+{
+  "stableId": "mf-ref-0401",
+  "originalRegistryId": "skill-1795954540078-df6d57",
+  "name": "accessibility-engineering",
+  "folderName": "flitzrrr--accessibility-engineering",
+  "category": "agent-skill",
+  "purpose": "Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for accessibility, running axe-core or pa11y, triaging a11y violations, or checking screen reader and contrast issues before shipp",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "addyosmani/agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/addyosmani-agent-skills/skills/accessibility-engineering",
+  "author": "Addy Osmani",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 1 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Accessibility Engineering",
+    "Overview",
+    "When to Use",
+    "Workflow",
+    "Phase 1: Route New UI Work",
+    "Phase 2: Run Automated Audit",
+    "axe-core rules through pinned @axe-core/cli (the axe-core package ships no CLI)",
+    "Keep the JSON for the accessibility-auditor",
+    "Pinned pa11y for HTML validation (WCAG2AA rules via HTML_CodeSniffer)",
+    "Phase 3: Manual Testing"
+  ],
+  "helperScriptsCount": 1,
+  "helperScripts": [
+    "scripts/audit-a11y.sh"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 1 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

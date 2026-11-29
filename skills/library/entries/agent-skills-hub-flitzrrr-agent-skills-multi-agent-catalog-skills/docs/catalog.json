@@ -1,0 +1,3316 @@
+{
+  "generated": "2026-11-23T20:45:30.045Z",
+  "total": 662,
+  "skills": [
+    {
+      "name": "ab-testing",
+      "source": "ab",
+      "description": "When the user wants to plan, run, or read A/B tests, or asks a judgement call on one: is the result real, can we stop, which version won, is this w..."
+    },
+    {
+      "name": "ad-creative",
+      "source": "ad",
+      "description": "When the user wants to write or judge ad creative, or asks which ad, hook, or angle to run or kill: headlines, primary text, and variations for Goo..."
+    },
+    {
+      "name": "addyosmani-accessibility-engineering",
+      "source": "addyosmani",
+      "description": "Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found."
+    },
+    {
+      "name": "addyosmani-api-and-interface-design",
+      "source": "addyosmani",
+      "description": "Guides stable API and interface design."
+    },
+    {
+      "name": "addyosmani-browser-testing-with-devtools",
+      "source": "addyosmani",
+      "description": "Tests in real browsers via Chrome DevTools MCP."
+    },
+    {
+      "name": "addyosmani-ci-cd-and-automation",
+      "source": "addyosmani",
+      "description": "Automates CI/CD pipeline setup."
+    },
+    {
+      "name": "addyosmani-code-review-and-quality",
+      "source": "addyosmani",
+      "description": "Conducts multi-axis code review."
+    },
+    {
+      "name": "addyosmani-code-simplification",
+      "source": "addyosmani",
+      "description": "Simplifies code for clarity."
+    },
+    {
+      "name": "addyosmani-constraint-driven-development",
+      "source": "addyosmani",
+      "description": "Establishes a project's quality bar as a written contract and stops agents quietly lowering it."
+    },
+    {
+      "name": "addyosmani-context-engineering",
+      "source": "addyosmani",
+      "description": "Optimizes agent context setup."
+    },
+    {
+      "name": "addyosmani-debugging-and-error-recovery",
+      "source": "addyosmani",
+      "description": "Guides systematic root-cause debugging."
+    },
+    {
+      "name": "addyosmani-deprecation-and-migration",
+      "source": "addyosmani",
+      "description": "Manages deprecation and migration."
+    },
+    {
+      "name": "addyosmani-documentation-and-adrs",
+      "source": "addyosmani",
+      "description": "Records decisions and documentation, and detects when documentation has drifted from the code it describes."
+    },
+    {
+      "name": "addyosmani-doubt-driven-development",
+      "source": "addyosmani",
+      "description": "Subjects every non-trivial decision to a fresh-context adversarial review before it stands."
+    },
+    {
+      "name": "addyosmani-frontend-ui-engineering",
+      "source": "addyosmani",
+      "description": "Builds production-quality, accessible, responsive user-facing UIs."
+    },
+    {
+      "name": "addyosmani-git-workflow-and-versioning",
+      "source": "addyosmani",
+      "description": "Structures git workflow practices."
+    },
+    {
+      "name": "addyosmani-idea-refine",
+      "source": "addyosmani",
+      "description": "Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking."
+    },
+    {
+      "name": "addyosmani-incremental-implementation",
+      "source": "addyosmani",
+      "description": "Delivers changes incrementally in thin, verifiable slices."
+    },
+    {
+      "name": "addyosmani-interview-me",
+      "source": "addyosmani",
+      "description": "Extracts what the user actually wants instead of what they think they should want."
+    },
+    {
+      "name": "addyosmani-observability-and-instrumentation",
+      "source": "addyosmani",
+      "description": "Instruments code so production behavior is visible and diagnosable."
+    },
+    {
+      "name": "addyosmani-performance-optimization",
+      "source": "addyosmani",
+      "description": "Optimizes application performance across frontend, backend, queries, and databases."
+    },
+    {
+      "name": "addyosmani-planning-and-task-breakdown",
+      "source": "addyosmani",
+      "description": "Breaks work into ordered tasks."
+    },
+    {
+      "name": "addyosmani-security-and-hardening",
+      "source": "addyosmani",
+      "description": "Hardens code against vulnerabilities."
+    },
+    {
+      "name": "addyosmani-shipping-and-launch",
+      "source": "addyosmani",
+      "description": "Prepares production launches."
+    },
+    {
+      "name": "addyosmani-source-driven-development",
+      "source": "addyosmani",
+      "description": "Grounds every implementation decision in official documentation."
+    },
+    {
+      "name": "addyosmani-spec-driven-development",
+      "source": "addyosmani",
+      "description": "Creates specs before coding."
+    },
+    {
+      "name": "addyosmani-test-driven-development",
+      "source": "addyosmani",
+      "description": "Drives development with tests using the red-green-refactor loop."
+    },
+    {
+      "name": "addyosmani-using-agent-skills",
+      "source": "addyosmani",
+      "description": "Discovers and invokes agent skills."
+    },
+    {
+      "name": "ads",
+      "source": "ads",
+      "description": "When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on them: are ads worth it, which channel ..."
+    },
+    {
+      "name": "ai-seo",
+      "source": "ai",
+      "description": "When the user wants to get cited and recommended in AI answers (ChatGPT, Perplexity, AI Overviews), or asks why AI cites a competitor, which conten..."
+    },
+    {
+      "name": "analytics",
+      "source": "analytics",
+      "description": "When the user wants to set up or audit analytics, or asks whether a metric or number is calculated right, what to track, or how to name events: tra..."
+    },
+    {
+      "name": "anthropic-academy-guide",
+      "source": "anthropic",
+      "description": "Stop and check this skill before finishing any reply to a question about how to use Claude or a Claude product — it recommends matching courses, tu..."
+    },
+    {
+      "name": "anthropic-algorithmic-art",
+      "source": "anthropic",
+      "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration."
+    },
+    {
+      "name": "anthropic-brand-guidelines",
+      "source": "anthropic",
+      "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel."
+    },
+    {
+      "name": "anthropic-canvas-design",
+      "source": "anthropic",
+      "description": "Create beautiful visual art in .png and .pdf documents using design philosophy."
+    },
+    {
+      "name": "anthropic-claude-api",
+      "source": "anthropic",
+      "description": "Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration."
+    },
+    {
+      "name": "anthropic-discernment-nudge",
+      "source": "anthropic",
+      "description": "After you give a substantive answer or draft that the user may act on — advice or recommendations, drafted artifacts such as goals, plans, pitches,..."
+    },
+    {
+      "name": "anthropic-doc-coauthoring",
+      "source": "anthropic",
+      "description": "Guide users through a structured workflow for co-authoring documentation."
+    },
+    {
+      "name": "anthropic-docx",
+      "source": "anthropic",
+      "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files)."
+    },
+    {
+      "name": "anthropic-frontend-design",
+      "source": "anthropic",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one."
+    },
+    {
+      "name": "anthropic-internal-comms",
+      "source": "anthropic",
+      "description": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use."
+    },
+    {
+      "name": "anthropic-mcp-builder",
+      "source": "anthropic",
+      "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools."
+    },
+    {
+      "name": "anthropic-pdf",
+      "source": "anthropic",
+      "description": "Use this skill whenever the user wants to do anything with PDF files."
+    },
+    {
+      "name": "anthropic-pptx",
+      "source": "anthropic",
+      "description": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both."
+    },
+    {
+      "name": "anthropic-skill-creator",
+      "source": "anthropic",
+      "description": "Create new skills, modify and improve existing skills, and measure skill performance."
+    },
+    {
+      "name": "anthropic-slack-gif-creator",
+      "source": "anthropic",
+      "description": "Knowledge and utilities for creating animated GIFs optimized for Slack."
+    },
+    {
+      "name": "anthropic-template",
+      "source": "anthropic",
+      "description": "Replace with description of the skill and when Claude should use it."
+    },
+    {
+      "name": "anthropic-theme-factory",
+      "source": "anthropic",
+      "description": "Toolkit for styling artifacts with a theme."
+    },
+    {
+      "name": "anthropic-web-artifacts-builder",
+      "source": "anthropic",
+      "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn..."
+    },
+    {
+      "name": "anthropic-webapp-testing",
+      "source": "anthropic",
+      "description": "Toolkit for interacting with and testing local web applications using Playwright."
+    },
+    {
+      "name": "anthropic-xlsx",
+      "source": "anthropic",
+      "description": "Use this skill any time a spreadsheet file is the primary input or output."
+    },
+    {
+      "name": "aso",
+      "source": "aso",
+      "description": "When the user wants to audit or optimize an App Store or Google Play listing, or asks which title, keywords, or screenshots to pick or why download..."
+    },
+    {
+      "name": "attribution",
+      "source": "attribution",
+      "description": "When the user wants to work out which marketing drives revenue, or asks whether a channel is really working, which numbers to trust, or how to cred..."
+    },
+    {
+      "name": "aws-api-gateway",
+      "source": "aws",
+      "description": "AWS API Gateway for REST and HTTP API management."
+    },
+    {
+      "name": "aws-bedrock",
+      "source": "aws",
+      "description": "AWS Bedrock foundation models for generative AI."
+    },
+    {
+      "name": "aws-cloudformation",
+      "source": "aws",
+      "description": "AWS CloudFormation infrastructure as code for stack management."
+    },
+    {
+      "name": "aws-cloudwatch",
+      "source": "aws",
+      "description": "AWS CloudWatch monitoring for logs, metrics, alarms, and dashboards."
+    },
+    {
+      "name": "aws-cognito",
+      "source": "aws",
+      "description": "AWS Cognito user authentication and authorization service."
+    },
+    {
+      "name": "aws-dynamodb",
+      "source": "aws",
+      "description": "AWS DynamoDB NoSQL database for scalable data storage."
+    },
+    {
+      "name": "aws-ec2",
+      "source": "aws",
+      "description": "AWS EC2 virtual machine management — instances, security groups, key pairs, AMIs, EBS volumes, Auto Scaling Groups, Spot Instances, Session Manager..."
+    },
+    {
+      "name": "aws-ecs",
+      "source": "aws",
+      "description": "AWS ECS container orchestration for running Docker containers."
+    },
+    {
+      "name": "aws-eks",
+      "source": "aws",
+      "description": "AWS EKS Kubernetes management for clusters, node groups, and workloads."
+    },
+    {
+      "name": "aws-eventbridge",
+      "source": "aws",
+      "description": "AWS EventBridge serverless event bus for event-driven architectures."
+    },
+    {
+      "name": "aws-iam",
+      "source": "aws",
+      "description": "AWS Identity and Access Management for users, roles, policies, and permissions."
+    },
+    {
+      "name": "aws-lambda",
+      "source": "aws",
+      "description": "AWS Lambda serverless functions for event-driven compute."
+    },
+    {
+      "name": "aws-rds",
+      "source": "aws",
+      "description": "AWS RDS relational database service for managed databases."
+    },
+    {
+      "name": "aws-s3",
+      "source": "aws",
+      "description": "AWS S3 object storage for bucket management, object operations, and access control."
+    },
+    {
+      "name": "aws-secrets-manager",
+      "source": "aws",
+      "description": "AWS Secrets Manager for secure secret storage and rotation."
+    },
+    {
+      "name": "aws-sns",
+      "source": "aws",
+      "description": "AWS SNS notification service for pub/sub messaging."
+    },
+    {
+      "name": "aws-sqs",
+      "source": "aws",
+      "description": "AWS SQS message queue service for decoupled architectures."
+    },
+    {
+      "name": "aws-step-functions",
+      "source": "aws",
+      "description": "AWS Step Functions workflow orchestration with state machines."
+    },
+    {
+      "name": "callstack-assess-react-native-migration",
+      "source": "callstack",
+      "description": "Assesses whether and how an existing mobile product should migrate to React Native."
+    },
+    {
+      "name": "callstack-create-react-native-library",
+      "source": "callstack",
+      "description": "Scaffolds React Native libraries with create-react-native-library for standalone libraries or local native modules and views."
+    },
+    {
+      "name": "callstack-github-actions",
+      "source": "callstack",
+      "description": "GitHub Actions workflow patterns for React Native iOS simulator and Android emulator cloud builds with downloadable artifacts."
+    },
+    {
+      "name": "callstack-react-native-best-practices",
+      "source": "callstack",
+      "description": "Provides React Native performance optimization guidelines for FPS, TTI, bundle size, memory leaks, re-renders, and animations."
+    },
+    {
+      "name": "callstack-react-native-brownfield-migration",
+      "source": "callstack",
+      "description": "Implements an accepted incremental brownfield migration from native iOS or Android to React Native or Expo using @callstack/react-native-brownfield."
+    },
+    {
+      "name": "callstack-react-native-tv-best-practices",
+      "source": "callstack",
+      "description": "Reviews React Native TV apps for focus/D-pad navigation, 10-foot UI layout, TV playback/DRM integration, low-memory TV performance, and TV accessib..."
+    },
+    {
+      "name": "callstack-react-navigation",
+      "source": "callstack",
+      "description": "Provides React Navigation UI patterns for stacks, tabs, drawers etc."
+    },
+    {
+      "name": "callstack-upgrading-react-native",
+      "source": "callstack",
+      "description": "Upgrades React Native apps to newer versions by applying rn-diff-purge template diffs, updating package.json dependencies, migrating native iOS and..."
+    },
+    {
+      "name": "callstack-validate-skills",
+      "source": "callstack",
+      "description": "Validates skills in this repo against agentskills.io spec and Claude Code best practices."
+    },
+    {
+      "name": "callstack-writing-user-docs",
+      "source": "callstack",
+      "description": "House style for user-facing documentation — voice, scope, structure, and what to leave out."
+    },
+    {
+      "name": "churn-prevention",
+      "source": "churn",
+      "description": "When the user wants to reduce churn, or asks why customers cancel, whether to offer a discount or pause: cancellation flows, exit surveys, save off..."
+    },
+    {
+      "name": "cloudflare-agents-sdk",
+      "source": "cloudflare",
+      "description": "Build, debug, or review Cloudflare Agents SDK applications using the agents package."
+    },
+    {
+      "name": "cloudflare-basin",
+      "source": "cloudflare",
+      "description": "Build and troubleshoot Cloudflare Basin analytics workflows with Basin Pipelines, Basin Catalog, and Basin SQL."
+    },
+    {
+      "name": "cloudflare-cf-cli",
+      "source": "cloudflare",
+      "description": "Cloudflare's official cf CLI (beta) for the public Cloudflare API and Workers projects."
+    },
+    {
+      "name": "cloudflare-cloudflare",
+      "source": "cloudflare",
+      "description": "Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and security."
+    },
+    {
+      "name": "cloudflare-cloudflare-app-bootstrap",
+      "source": "cloudflare",
+      "description": "Get a Cloudflare Workers app to a working local request by connecting its bindings, secrets, and initial data, then verifying real application beha..."
+    },
+    {
+      "name": "cloudflare-cloudflare-email-service",
+      "source": "cloudflare",
+      "description": "Implement or troubleshoot Cloudflare Email Sending and Email Routing integrations and their delivery configuration."
+    },
+    {
+      "name": "cloudflare-cloudflare-one",
+      "source": "cloudflare",
+      "description": "Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments."
+    },
+    {
+      "name": "cloudflare-cloudflare-one-migrations",
+      "source": "cloudflare",
+      "description": "Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout."
+    },
+    {
+      "name": "cloudflare-durable-objects",
+      "source": "cloudflare",
+      "description": "Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination."
+    },
+    {
+      "name": "cloudflare-frameworks-on-cloudflare",
+      "source": "cloudflare",
+      "description": "Build, migrate, and deploy web-framework applications on Cloudflare Workers."
+    },
+    {
+      "name": "cloudflare-gateway-workers",
+      "source": "cloudflare",
+      "description": "Build, debug, or review Cloudflare Workers invoked by the Forward action in Gateway HTTP policies, including the GatewayMiddleware entrypoint, Gate..."
+    },
+    {
+      "name": "cloudflare-k2",
+      "source": "cloudflare",
+      "description": "Build and troubleshoot Cloudflare K2 or K2 Streams durable logs."
+    },
+    {
+      "name": "cloudflare-nextjs-on-cloudflare",
+      "source": "cloudflare",
+      "description": "Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext."
+    },
+    {
+      "name": "cloudflare-sandbox-migrate-to-next",
+      "source": "cloudflare",
+      "description": "Migrate Cloudflare Sandbox apps from stable @cloudflare/sandbox to @cloudflare/sandbox@next (SDK 1.0 preview)."
+    },
+    {
+      "name": "cloudflare-sandbox-next",
+      "source": "cloudflare",
+      "description": "Build or maintain Cloudflare Sandbox apps on @cloudflare/sandbox@next (SDK 1.0 preview)."
+    },
+    {
+      "name": "cloudflare-sandbox-stable",
+      "source": "cloudflare",
+      "description": "Build or maintain Cloudflare Sandbox apps on the stable @cloudflare/sandbox package."
+    },
+    {
+      "name": "cloudflare-turnstile-spin",
+      "source": "cloudflare",
+      "description": "Set up, repair, or migrate to Cloudflare Turnstile bot verification in an existing frontend and backend, including server-side Siteverify."
+    },
+    {
+      "name": "cloudflare-web-perf",
+      "source": "cloudflare",
+      "description": "Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores."
+    },
+    {
+      "name": "cloudflare-workers-best-practices",
+      "source": "cloudflare",
+      "description": "Cloudflare Workers best practices for production applications."
+    },
+    {
+      "name": "cloudflare-workers-development",
+      "source": "cloudflare",
+      "description": "Run, inspect, and debug Cloudflare Workers during local development with cf dev, wrangler dev, or the Cloudflare Vite plugin, using Local Explorer ..."
+    },
+    {
+      "name": "cloudflare-workers-profiling",
+      "source": "cloudflare",
+      "description": "Profile or debug CPU usage and memory allocation in deployed Cloudflare Workers and Durable Objects."
+    },
+    {
+      "name": "cloudflare-wrangler",
+      "source": "cloudflare",
+      "description": "Run or troubleshoot Wrangler CLI commands in projects that have a wrangler.jsonc, wrangler.json, or wrangler.toml file, including local development..."
+    },
+    {
+      "name": "co-marketing",
+      "source": "co",
+      "description": "When the user wants co-marketing partners or joint campaigns, or asks whether a partner fits, a size mismatch matters, or how to split work and lea..."
+    },
+    {
+      "name": "cold-email",
+      "source": "cold",
+      "description": "When the user wants to write or run B2B cold outbound, or asks whether an opener, reason to reach out, or email works or why nobody replies: cold e..."
+    },
+    {
+      "name": "community-marketing",
+      "source": "community",
+      "description": "When the user wants to build or grow an online community, or asks whether a community is worth it, where to host it, or why members stay quiet: Dis..."
+    },
+    {
+      "name": "competitor-profiling",
+      "source": "competitor",
+      "description": "When the user wants to research competitors into dated profiles, or asks what a rival charges, claims, or is doing, or whether a conclusion about t..."
+    },
+    {
+      "name": "competitors",
+      "source": "competitors",
+      "description": "When the user wants to create or audit comparison and alternative pages ('X vs Y', 'X alternative', 'best X alternatives'), or asks what a public p..."
+    },
+    {
+      "name": "content-strategy",
+      "source": "content",
+      "description": "When the user wants to plan content, or asks which topic or piece to prioritize, what to write about, or why posts bring no customers: topic cluste..."
+    },
+    {
+      "name": "conversion-tracking",
+      "source": "conversion",
+      "description": "When the user wants to set up, audit, or fix conversion tracking to Google Ads, Meta, GA4, LinkedIn, and TikTok, or asks why conversions are missin..."
+    },
+    {
+      "name": "copy-editing",
+      "source": "copy",
+      "description": "When the user wants to edit, tighten, proofread, or refresh existing copy, or asks whether to keep, cut, or change a line in it, without rewriting ..."
+    },
+    {
+      "name": "copywriting",
+      "source": "copywriting",
+      "description": "When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with."
+    },
+    {
+      "name": "cro",
+      "source": "cro",
+      "description": "When the user wants more conversions from a page or form, or asks why a page isn't converting, what to change first, or whether to add or remove a ..."
+    },
+    {
+      "name": "customer-research",
+      "source": "customer",
+      "description": "When the user wants to run or synthesize customer research, or asks what customer quotes, reviews, or feedback really mean, what is safe to conclud..."
+    },
+    {
+      "name": "directory-submissions",
+      "source": "directory",
+      "description": "When the user wants to list a product in startup, SaaS, AI, MCP, and review directories, or asks which directories are worth it or whether listings..."
+    },
+    {
+      "name": "dispatch-parallel-agents",
+      "source": "dispatch",
+      "description": "Dispatch independent tasks to parallel subagents when 2+ problems can be solved without shared state or sequential dependencies."
+    },
+    {
+      "name": "emails",
+      "source": "emails",
+      "description": "When the user wants to create or improve automated email sequences, or asks what to send, when, or whether an email or flow is working: welcome, on..."
+    },
+    {
+      "name": "events",
+      "source": "events",
+      "description": "When the user wants to plan, run, sponsor, or speak at events, or asks whether an event or booth is worth the money: webinars, conferences, booths,..."
+    },
+    {
+      "name": "execute-work-package",
+      "source": "execute",
+      "description": "Execute a significant implementation unit (phase or major slice) using a gated subagent loop (blueprint -> gate -> execute -> digest) without creat..."
+    },
+    {
+      "name": "expo-eas-app-stores",
+      "source": "expo",
+      "description": "Build and submit iOS and Android apps with EAS to TestFlight, the App Store, or Google Play."
+    },
+    {
+      "name": "expo-eas-hosting",
+      "source": "expo",
+      "description": "Deploy Expo websites and Expo Router API routes to EAS Hosting - export the web bundle, deploy to production or PR preview URLs, manage environment..."
+    },
+    {
+      "name": "expo-eas-observe",
+      "source": "expo",
+      "description": "Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, markInteractive and ObserveInte..."
+    },
+    {
+      "name": "expo-eas-simulator",
+      "source": "expo",
+      "description": "Run and control a user's app on a remote iOS/Android simulator with Expo Simulators (also called EAS Simulator)."
+    },
+    {
+      "name": "expo-eas-update",
+      "source": "expo",
+      "description": "Configure and use EAS Update for over-the-air JavaScript and asset updates with expo-updates and EAS CLI."
+    },
+    {
+      "name": "expo-eas-update-insights",
+      "source": "expo",
+      "description": "Check the health of published EAS Update: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA us..."
+    },
+    {
+      "name": "expo-eas-workflows",
+      "source": "expo",
+      "description": "Helps understand and write EAS workflow YAML files for Expo projects."
+    },
+    {
+      "name": "expo-expo-animation",
+      "source": "expo",
+      "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thr..."
+    },
+    {
+      "name": "expo-expo-app-clip",
+      "source": "expo",
+      "description": "Add an iOS App Clip target to an Expo app."
+    },
+    {
+      "name": "expo-expo-brownfield",
+      "source": "expo",
+      "description": "Integrate Expo and React Native into an existing native iOS or Android app."
+    },
+    {
+      "name": "expo-expo-data-fetching",
+      "source": "expo",
+      "description": "Implement or debug data fetching in Expo apps."
+    },
+    {
+      "name": "expo-expo-design-system",
+      "source": "expo",
+      "description": "Create or extend an Expo app's theme, design tokens, and reusable component conventions."
+    },
+    {
+      "name": "expo-expo-dev-client",
+      "source": "expo",
+      "description": "Build and distribute Expo development clients locally or via TestFlight for internal testing."
+    },
+    {
+      "name": "expo-expo-dom",
+      "source": "expo",
+      "description": "Use Expo DOM components to run web code in a webview on native and as-is on web."
+    },
+    {
+      "name": "expo-expo-examples",
+      "source": "expo",
+      "description": "Expo's official example projects - the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, ..."
+    },
+    {
+      "name": "expo-expo-migrate-module",
+      "source": "expo",
+      "description": "Migrate an existing Apple/Swift Expo native module from the Expo Modules API 1.0 definition DSL to the 2.0 macro API (sometimes called v2) while pr..."
+    },
+    {
+      "name": "expo-expo-module",
+      "source": "expo",
+      "description": "Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript)."
+    },
+    {
+      "name": "expo-expo-native-ui",
+      "source": "expo",
+      "description": "Build beautiful, native-feeling Expo screens."
+    },
+    {
+      "name": "expo-expo-overview",
+      "source": "expo",
+      "description": "Entry point for Expo and EAS tasks."
+    },
+    {
+      "name": "expo-expo-project-structure",
+      "source": "expo",
+      "description": "Folder structure for a new Expo app."
+    },
+    {
+      "name": "expo-expo-router",
+      "source": "expo",
+      "description": "Navigation and routing for Expo Router."
+    },
+    {
+      "name": "expo-expo-skill-eval",
+      "source": "expo",
+      "description": "Evaluate Expo skills in this repo end-to-end - trigger accuracy, generated code quality, and runtime screenshots on iOS simulator and Android emula..."
+    },
+    {
+      "name": "expo-expo-ui",
+      "source": "expo",
+      "description": "Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android."
+    },
+    {
+      "name": "expo-expo-upgrade",
+      "source": "expo",
+      "description": "Guidelines for upgrading Expo SDK versions and fixing dependency issues"
+    },
+    {
+      "name": "expo-expo-web-to-native",
+      "source": "expo",
+      "description": "Migrate an existing web React app to a native iOS/Android app with Expo."
+    },
+    {
+      "name": "finance-verify",
+      "source": "finance",
+      "description": "Verify changes to the claude-for-msft-365-install admin scripts and commands by driving them against an isolated fake $HOME."
+    },
+    {
+      "name": "free-tools",
+      "source": "free",
+      "description": "When the user wants to plan or build a free tool as marketing, or asks whether a tool idea is worth building or which one to pick: calculators, gra..."
+    },
+    {
+      "name": "google-code-to-design",
+      "source": "google",
+      "description": "Convert frontend code (Vite, React, Angular, Vue, etc.) to a Stitch Design by chaining static HTML extraction, design system extraction, and file u..."
+    },
+    {
+      "name": "google-design-md",
+      "source": "google",
+      "description": "Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files"
+    },
+    {
+      "name": "google-enhance-prompt",
+      "source": "google",
+      "description": "Transforms vague UI ideas into polished, Stitch-optimized prompts."
+    },
+    {
+      "name": "google-extract-design-md",
+      "source": "google",
+      "description": "Extract a comprehensive design system (DESIGN.md) directly from frontend source code — React, Vue, Svelte, Angular, plain HTML/CSS, or any web fram..."
+    },
+    {
+      "name": "google-extract-static-html",
+      "source": "google",
+      "description": "Extract self-contained static HTML from a built web application or React components by inlining CSS and images."
+    },
+    {
+      "name": "google-generate-design",
+      "source": "google",
+      "description": "Generate new screens from text prompts or images, edit existing screens with prompts and design system tokens, and generate design variants using S..."
+    },
+    {
+      "name": "google-manage-design-system",
+      "source": "google",
+      "description": "Manage design systems in Stitch using MCP tools."
+    },
+    {
+      "name": "google-react-components",
+      "source": "google",
+      "description": "Converts Stitch designs into modular Vite and React components, or syncs/updates existing React components to align with the latest Stitch designs,..."
+    },
+    {
+      "name": "google-react-native",
+      "source": "google",
+      "description": "Convert Stitch HTML designs to React Native components, or syncs/updates existing native components to align with the latest Stitch designs, using ..."
+    },
+    {
+      "name": "google-react-vite-dashboard",
+      "source": "google",
+      "description": "Convert Stitch designs into production React + Vite dashboards with TanStack Query, accessible tokens from DESIGN.md, and Web3-ready patterns (ethe..."
+    },
+    {
+      "name": "google-remotion",
+      "source": "google",
+      "description": "Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text overlays"
+    },
+    {
+      "name": "google-shadcn-ui",
+      "source": "google",
+      "description": "Expert guidance for integrating and building applications with shadcn/ui components, including component discovery, installation, customization, an..."
+    },
+    {
+      "name": "google-site-md",
+      "source": "google",
+      "description": "Analyze a project description or site requirements and synthesize a project constitution into SITE.md for the Stitch Build Loop"
+    },
+    {
+      "name": "google-stitch-loop",
+      "source": "google",
+      "description": "Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern"
+    },
+    {
+      "name": "google-taste-design",
+      "source": "google",
+      "description": "Semantic Design System Skill for Google Stitch."
+    },
+    {
+      "name": "google-upload-to-stitch",
+      "source": "google",
+      "description": "Upload local assets (images, mockups, extracted HTML, design markdown) to a Stitch project."
+    },
+    {
+      "name": "hashicorp-aws-ami-builder",
+      "source": "hashicorp",
+      "description": "Build Amazon Machine Images (AMIs) with Packer using the amazon-ebs builder."
+    },
+    {
+      "name": "hashicorp-azure-image-builder",
+      "source": "hashicorp",
+      "description": "Build Azure managed images and Azure Compute Gallery images with Packer."
+    },
+    {
+      "name": "hashicorp-azure-verified-modules",
+      "source": "hashicorp",
+      "description": "Azure Verified Modules (AVM) requirements and best practices for developing certified Azure Terraform modules."
+    },
+    {
+      "name": "hashicorp-new-terraform-provider",
+      "source": "hashicorp",
+      "description": "Use this when scaffolding a new Terraform provider with the Plugin Framework: workspace layout, go module setup, provider server main.go, and a pro..."
+    },
+    {
+      "name": "hashicorp-provider-actions",
+      "source": "hashicorp",
+      "description": "Implement Terraform Provider actions using the Plugin Framework."
+    },
+    {
+      "name": "hashicorp-provider-configuration",
+      "source": "hashicorp",
+      "description": "Implement Terraform provider configuration and authentication with the Plugin Framework: provider schema for credentials (Optional + Sensitive attr..."
+    },
+    {
+      "name": "hashicorp-provider-docs",
+      "source": "hashicorp",
+      "description": "Create, update, and review Terraform provider documentation for Terraform Registry using HashiCorp-recommended patterns, tfplugindocs templates, an..."
+    },
+    {
+      "name": "hashicorp-provider-ephemeral-resources",
+      "source": "hashicorp",
+      "description": "Implement Terraform provider ephemeral resources with the Plugin Framework: the Open/Renew/Close lifecycle, ephemeral schema design, registration v..."
+    },
+    {
+      "name": "hashicorp-provider-framework-migration",
+      "source": "hashicorp",
+      "description": "Migrate Terraform provider resources and data sources from Plugin SDKv2 to the Plugin Framework: muxing both plugins in one provider (terraform-plu..."
+    },
+    {
+      "name": "hashicorp-provider-resources",
+      "source": "hashicorp",
+      "description": "Implement Terraform Provider resources and data sources using the Plugin Framework: CRUD operations, schema design, plan modifiers and validators, ..."
+    },
+    {
+      "name": "hashicorp-provider-test-patterns",
+      "source": "hashicorp",
+      "description": "Terraform provider acceptance test patterns using terraform-plugin-testing with the Plugin Framework."
+    },
+    {
+      "name": "hashicorp-push-to-registry",
+      "source": "hashicorp",
+      "description": "Push Packer build metadata to HCP Packer registry for tracking and managing image lifecycle."
+    },
+    {
+      "name": "hashicorp-refactor-module",
+      "source": "hashicorp",
+      "description": "Transform monolithic Terraform configurations into reusable, maintainable modules following HashiCorp's module design principles and community best..."
+    },
+    {
+      "name": "hashicorp-run-acceptance-tests",
+      "source": "hashicorp",
+      "description": "Guide for running acceptance tests for a Terraform provider."
+    },
+    {
+      "name": "hashicorp-terraform-policy",
+      "source": "hashicorp",
+      "description": "Write, test, or convert Terraform Policy files (.policy.hcl, .policytest.hcl, Sentinel→tfpolicy)."
+    },
+    {
+      "name": "hashicorp-terraform-search-import",
+      "source": "hashicorp",
+      "description": "Discover existing cloud resources using Terraform Search queries and bulk import them into Terraform management."
+    },
+    {
+      "name": "hashicorp-terraform-stacks",
+      "source": "hashicorp",
+      "description": "Comprehensive guide for working with HashiCorp Terraform Stacks."
+    },
+    {
+      "name": "hashicorp-terraform-style-guide",
+      "source": "hashicorp",
+      "description": "Generate Terraform HCL code following HashiCorp's official style conventions and best practices."
+    },
+    {
+      "name": "hashicorp-terraform-test",
+      "source": "hashicorp",
+      "description": "Comprehensive guide for writing and running Terraform tests."
+    },
+    {
+      "name": "hashicorp-windows-builder",
+      "source": "hashicorp",
+      "description": "Build Windows images with Packer using WinRM communicator and PowerShell provisioners."
+    },
+    {
+      "name": "image",
+      "source": "image",
+      "description": "When the user wants to create, generate, edit, or optimize marketing images, or asks which approach to take (generate, design, or photograph): blog..."
+    },
+    {
+      "name": "influencer-marketing",
+      "source": "influencer",
+      "description": "When the user wants creator, influencer, or ambassador partnerships, or asks which creators fit, what to pay, which rights to buy, or whether a spo..."
+    },
+    {
+      "name": "JackyST0-api-doc-generator",
+      "source": "JackyST0",
+      "description": "Generate API documentation from source code, supporting REST APIs, GraphQL, and various documentation formats."
+    },
+    {
+      "name": "JackyST0-code-review",
+      "source": "JackyST0",
+      "description": "Smart code review skill that helps review code quality, identify potential issues, and provide improvement suggestions."
+    },
+    {
+      "name": "JackyST0-debug-helper",
+      "source": "JackyST0",
+      "description": "Help debug code by analyzing error messages, identifying root causes, and providing fix suggestions."
+    },
+    {
+      "name": "JackyST0-git-commit",
+      "source": "JackyST0",
+      "description": "Git commit message generator that creates conventional commit messages based on code changes."
+    },
+    {
+      "name": "JackyST0-unit-test-generator",
+      "source": "JackyST0",
+      "description": "Automatically generate unit tests based on source code, supporting multiple languages and testing frameworks."
+    },
+    {
+      "name": "launch",
+      "source": "launch",
+      "description": "When the user wants to plan a product or feature launch, or asks whether it's ready, when to announce, or how to get noticed: Product Hunt, beta an..."
+    },
+    {
+      "name": "lead-magnets",
+      "source": "lead",
+      "description": "When the user wants to plan or improve a lead magnet, or asks what to give away for emails or how much to ask in return (gating, form fields): chec..."
+    },
+    {
+      "name": "link-building",
+      "source": "link",
+      "description": "When the user wants backlinks and mentions that lift rankings and AI citations, or asks how to get sites to link, whether a link tactic is safe, or..."
+    },
+    {
+      "name": "marketing-council",
+      "source": "marketing",
+      "description": "When the user wants several expert takes on a marketing decision, or asks what a famous marketer would say about it: a simulated board (Seth Godin,..."
+    },
+    {
+      "name": "marketing-ideas",
+      "source": "marketing",
+      "description": "When the user wants marketing ideas or growth tactics for a software product, or asks what to try to get attention or the next customers with littl..."
+    },
+    {
+      "name": "marketing-loops",
+      "source": "marketing",
+      "description": "When the user wants a recurring marketing job an AI agent runs on a cadence or trigger, or asks what a weekly or daily automated check should do, r..."
+    },
+    {
+      "name": "marketing-plan",
+      "source": "marketing",
+      "description": "When the user wants a full marketing or go-to-market plan for a client, an advised company, or their own product, or asks how to sequence or priori..."
+    },
+    {
+      "name": "marketing-psychology",
+      "source": "marketing",
+      "description": "When the user wants to apply psychology to marketing, or asks why buyers behave or value things as they do, or whether a persuasion tactic is hones..."
+    },
+    {
+      "name": "MoizIbnYousaf-ask-questions-if-underspecified",
+      "source": "MoizIbnYousaf",
+      "description": "Clarify requirements before implementing."
+    },
+    {
+      "name": "MoizIbnYousaf-audit-library-health",
+      "source": "MoizIbnYousaf",
+      "description": "Use when checking the overall health of a skills library."
+    },
+    {
+      "name": "MoizIbnYousaf-backend-development",
+      "source": "MoizIbnYousaf",
+      "description": "Backend API design, database architecture, microservices patterns, and test-driven development."
+    },
+    {
+      "name": "MoizIbnYousaf-best-practices",
+      "source": "MoizIbnYousaf",
+      "description": "Transforms vague prompts into optimized Claude Code prompts."
+    },
+    {
+      "name": "MoizIbnYousaf-browse-and-evaluate",
+      "source": "MoizIbnYousaf",
+      "description": "Use when exploring the ai-agent-skills catalog to find, compare, and evaluate skills before installing."
+    },
+    {
+      "name": "MoizIbnYousaf-build-workspace-docs",
+      "source": "MoizIbnYousaf",
+      "description": "Use when regenerating README.md and WORK_AREAS.md in a managed library workspace."
+    },
+    {
+      "name": "MoizIbnYousaf-changelog-generator",
+      "source": "MoizIbnYousaf",
+      "description": "Automatically creates user-facing changelogs from git commits by analyzing commit history, categorizing changes, and transforming technical commits..."
+    },
+    {
+      "name": "MoizIbnYousaf-code-documentation",
+      "source": "MoizIbnYousaf",
+      "description": "Writing effective code documentation - API docs, README files, inline comments, and technical guides."
+    },
+    {
+      "name": "MoizIbnYousaf-content-research-writer",
+      "source": "MoizIbnYousaf",
+      "description": "Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines, and providing real-time f..."
+    },
+    {
+      "name": "MoizIbnYousaf-curate-a-team-library",
+      "source": "MoizIbnYousaf",
+      "description": "Use when building a managed team skills library for a real stack."
+    },
+    {
+      "name": "MoizIbnYousaf-database-design",
+      "source": "MoizIbnYousaf",
+      "description": "Database schema design, optimization, and migration patterns for PostgreSQL, MySQL, and NoSQL databases."
+    },
+    {
+      "name": "MoizIbnYousaf-install-from-remote-library",
+      "source": "MoizIbnYousaf",
+      "description": "Use when installing skills from a shared ai-agent-skills library repo."
+    },
+    {
+      "name": "MoizIbnYousaf-llm-application-dev",
+      "source": "MoizIbnYousaf",
+      "description": "Building applications with Large Language Models - prompt engineering, RAG patterns, and LLM integration."
+    },
+    {
+      "name": "MoizIbnYousaf-migrate-skills-between-libraries",
+      "source": "MoizIbnYousaf",
+      "description": "Use when moving skills between library workspaces or upgrading from a personal library to a team library."
+    },
+    {
+      "name": "MoizIbnYousaf-review-a-skill",
+      "source": "MoizIbnYousaf",
+      "description": "Use when evaluating whether a skill belongs in a library."
+    },
+    {
+      "name": "MoizIbnYousaf-share-a-library",
+      "source": "MoizIbnYousaf",
+      "description": "Use when a managed library is ready to publish to GitHub and hand to teammates as an install command."
+    },
+    {
+      "name": "MoizIbnYousaf-update-installed-skills",
+      "source": "MoizIbnYousaf",
+      "description": "Use when syncing or updating previously installed skills to their latest version."
+    },
+    {
+      "name": "MoizIbnYousaf-verification-agent",
+      "source": "MoizIbnYousaf",
+      "description": "Verify claims, quotations, citations and references against live primary sources, and produce a reproducible audit record instead of an assertion."
+    },
+    {
+      "name": "offers",
+      "source": "offers",
+      "description": "When the user wants to design or improve the offer itself, or asks why it isn't selling or how to add urgency honestly: value stacking, bonuses, gu..."
+    },
+    {
+      "name": "onboarding",
+      "source": "onboarding",
+      "description": "When the user wants better onboarding and activation, or asks why new users don't stick or what the first session should do: first-run experience, ..."
+    },
+    {
+      "name": "opencode-archive-legacy-docs",
+      "source": "opencode",
+      "description": "Normalize legacy repositories by moving scattered documentation into docs-legacy/ (git-aware) and generating a docs-legacy/summary.md before genera..."
+    },
+    {
+      "name": "opencode-author-and-verify-implementation-plan",
+      "source": "opencode",
+      "description": "Author and verify per-phase implementation plans by cross-checking the gated phase intent against the current source code and existing docs invento..."
+    },
+    {
+      "name": "opencode-browser-walkthrough",
+      "source": "opencode",
+      "description": "Run Playwright-MCP browser acceptance, agent-observed walkthroughs, or user-attended walkthroughs through the role routing appropriate to each mode..."
+    },
+    {
+      "name": "opencode-create-plan",
+      "source": "opencode",
+      "description": "Create a persistent structured plan (plan.md, phases/, todo.md) when work needs multi-phase or multi-session coordination, durable tracking, or an ..."
+    },
+    {
+      "name": "opencode-delegate-analysis",
+      "source": "opencode",
+      "description": "Skill-driven exploration, targeted reading, web research, and deep-dive analysis for delegate agents."
+    },
+    {
+      "name": "opencode-execute-work-package",
+      "source": "opencode",
+      "description": "Execute a bounded implementation unit from authoritative plan references or an inline gated brief using a stateful subagent loop (steps -> gate -> ..."
+    },
+    {
+      "name": "opencode-generate-docs",
+      "source": "opencode",
+      "description": "Generate project documentation from an existing codebase."
+    },
+    {
+      "name": "opencode-generate-handover",
+      "source": "opencode",
+      "description": "Generate a session handover document that captures progress, decisions, and context for seamless session continuity."
+    },
+    {
+      "name": "opencode-ops-orchestrator",
+      "source": "opencode",
+      "description": "Orchestrator for structured planning, documentation, and gated implementation using docs/ and plans/."
+    },
+    {
+      "name": "opencode-report-environment-issue",
+      "source": "opencode",
+      "description": "Record environment, harness, or tooling issues that block or degrade agent work into an append-only, deduplicated log so the environment can be imp..."
+    },
+    {
+      "name": "opencode-resume-plan",
+      "source": "opencode",
+      "description": "Bootstrap a new session to continue working on an existing plan."
+    },
+    {
+      "name": "opencode-review-fix",
+      "source": "opencode",
+      "description": "Apply explicitly accepted, evidence-backed defect fixes in the eligible existing session that produced the review or diagnosis, preserving secured ..."
+    },
+    {
+      "name": "opencode-review-implementation",
+      "source": "opencode",
+      "description": "Independent review of a completed implementation against its plan, acceptance criteria, and code quality standards."
+    },
+    {
+      "name": "opencode-review-implementation-plan",
+      "source": "opencode",
+      "description": "Independent single-phase or batch review of implementation plans against scope, codebase reality, actionability, and cross-phase consistency."
+    },
+    {
+      "name": "opencode-review-plan",
+      "source": "opencode",
+      "description": "Independent review of a plan against its requirements, scope, and completeness."
+    },
+    {
+      "name": "opencode-update-docs",
+      "source": "opencode",
+      "description": "Update existing project documentation after code changes."
+    },
+    {
+      "name": "opencode-update-plan",
+      "source": "opencode",
+      "description": "Update an existing plan's status, todo list, and phase progress."
+    },
+    {
+      "name": "paywalls",
+      "source": "paywalls",
+      "description": "When the user wants to create or improve in-app paywalls and upgrade moments, or asks when or how hard to ask free users to pay (after they've seen..."
+    },
+    {
+      "name": "popups",
+      "source": "popups",
+      "description": "When the user wants to create or improve popups, modals, slide-ins, sticky bars, and banners, or asks whether one will help or annoy and when to sh..."
+    },
+    {
+      "name": "pricing",
+      "source": "pricing",
+      "description": "When the user wants to set pricing and packaging, or asks what to charge, whether to raise prices, or how to move existing customers: tiers, value ..."
+    },
+    {
+      "name": "product-description-seo",
+      "source": "product",
+      "description": "End-to-end skill for SEO-optimized product descriptions: inventory analysis, generation, quality assurance, catalog update, and deployment."
+    },
+    {
+      "name": "product-marketing",
+      "source": "product",
+      "description": "When the user wants to create or update the product marketing context doc (.agents/product-marketing.md), or asks what belongs in it or whether pos..."
+    },
+    {
+      "name": "programmatic-seo",
+      "source": "programmatic",
+      "description": "When the user wants SEO pages at scale from templates and data, or asks whether a page set will rank or look thin: location, integration, compariso..."
+    },
+    {
+      "name": "prospecting",
+      "source": "prospecting",
+      "description": "When the user wants to find and qualify prospects for outbound, or asks who to target first, which signal to prioritize, or where to spot buyers wi..."
+    },
+    {
+      "name": "public-relations",
+      "source": "public",
+      "description": "When the user wants press and media coverage, or asks what to say to a reporter, whether a story is newsworthy, or how to handle a crisis: pitches,..."
+    },
+    {
+      "name": "referrals",
+      "source": "referrals",
+      "description": "When the user wants referral and affiliate programs or word of mouth, or asks what to reward, how much to pay, or which loop to start with: refer-a..."
+    },
+    {
+      "name": "reverse-engineer-marketing",
+      "source": "reverse",
+      "description": "When the user wants to know how another company grew and what to copy, or asks what a competitor did and when: a dated log of their moves against t..."
+    },
+    {
+      "name": "revops",
+      "source": "revops",
+      "description": "When the user wants to design revenue operations, or asks when a lead is ready for sales or why sales and marketing disagree on lead quality: lifec..."
+    },
+    {
+      "name": "sales-enablement",
+      "source": "sales",
+      "description": "When the user wants sales collateral, or asks what to give a champion or rep, or how to answer an objection or make the case: decks, one-pagers, ob..."
+    },
+    {
+      "name": "schema",
+      "source": "schema",
+      "description": "When the user wants to add, fix, or validate schema markup (JSON-LD), or asks which type fits a page or whether some markup is allowed: product, re..."
+    },
+    {
+      "name": "scientific-13c-metabolic-flux",
+      "source": "scientific",
+      "description": "Estimates intracellular metabolic fluxes from steady-state carbon-13 isotope-tracing measurements using validated atom maps, mfapy isotope simulati..."
+    },
+    {
+      "name": "scientific-adaptyv",
+      "source": "scientific",
+      "description": "Uses the Adaptyv Bio Foundry API and Python SDK to design protein characterization experiments, estimate costs, submit sequences, monitor laborator..."
+    },
+    {
+      "name": "scientific-aeon",
+      "source": "scientific",
+      "description": "This skill should be used for time series machine learning tasks including classification, regression, clustering, forecasting, anomaly detection, ..."
+    },
+    {
+      "name": "scientific-alphagenome",
+      "source": "scientific",
+      "description": "Looks up precomputed AlphaGenome Atlas effects for any GRCh38 single-nucleotide variant (AVI score with Phred and 18 SHAP feature attributions, plu..."
+    },
+    {
+      "name": "scientific-analytical-method-validation",
+      "source": "scientific",
+      "description": "Plans, executes, and documents validation, verification, and transfer of analytical procedures under the governing framework - ICH Q2(R2) and Q14, ..."
+    },
+    {
+      "name": "scientific-anndata",
+      "source": "scientific",
+      "description": "Handles annotated matrices in single-cell analysis, .h5ad and Zarr files, and integration with the scverse ecosystem."
+    },
+    {
+      "name": "scientific-arbor",
+      "source": "scientific",
+      "description": "Applies Arbor Hypothesis Tree Refinement to research artifacts with repeatable evaluators, including model training, agent harnesses, data synthesi..."
+    },
+    {
+      "name": "scientific-arboreto",
+      "source": "scientific",
+      "description": "Infers candidate gene regulatory networks from bulk or single-cell expression data using AertsLab Arboreto GRNBoost2 and GENIE3."
+    },
+    {
+      "name": "scientific-astropy",
+      "source": "scientific",
+      "description": "Core Python library for astronomy and astrophysics workflows that need Astropy APIs, including units/quantities, coordinates, FITS I/O, tables, tim..."
+    },
+    {
+      "name": "scientific-autoskill",
+      "source": "scientific",
+      "description": "Analyzes user-requested Screenpipe history windows to detect repeated research workflows, match existing scientific skills, and stage new skill dra..."
+    },
+    {
+      "name": "scientific-benchling-integration",
+      "source": "scientific",
+      "description": "Benchling Python SDK and REST API integration for registry entities, inventory, ELN entries, workflows, Benchling Apps, and Data Warehouse queries."
+    },
+    {
+      "name": "scientific-bgpt-paper-search",
+      "source": "scientific",
+      "description": "Searches BGPT scientific papers by topic or DOI and retrieves claim-level evidence extracted from full text, including experiments, reported statis..."
+    },
+    {
+      "name": "scientific-bids",
+      "source": "scientific",
+      "description": "Organizes, queries, validates, and converts Brain Imaging Data Structure (BIDS) datasets."
+    },
+    {
+      "name": "scientific-biopython",
+      "source": "scientific",
+      "description": "Provides Biopython workflows for sequence manipulation, file parsing (FASTA/GenBank/PDB), phylogenetics, and programmatic NCBI/PubMed access (Bio.E..."
+    },
+    {
+      "name": "scientific-bioservices",
+      "source": "scientific",
+      "description": "Provides a Python interface to bioinformatics services including UniProt, KEGG, ChEMBL, Reactome, QuickGO, and UniChem."
+    },
+    {
+      "name": "scientific-bulk-rnaseq",
+      "source": "scientific",
+      "description": "Prepares bulk RNA-seq FASTQ, Salmon, STAR or featureCounts output for gene-level differential expression."
+    },
+    {
+      "name": "scientific-cantera",
+      "source": "scientific",
+      "description": "Runs Cantera homogeneous chemical reactors and evaluates ignition delay with mechanism provenance, conservation checks, and numerical refinement."
+    },
+    {
+      "name": "scientific-cellprofiler",
+      "source": "scientific",
+      "description": "Runs reproducible CellProfiler microscopy pipelines for nuclear segmentation, cell counts, and per-object fluorescence measurements."
+    },
+    {
+      "name": "scientific-cellxgene-census",
+      "source": "scientific",
+      "description": "Queries the CZ CELLxGENE Census programmatically for versioned public single-cell and spatial transcriptomics data."
+    },
+    {
+      "name": "scientific-cirq",
+      "source": "scientific",
+      "description": "Google quantum computing framework."
+    },
+    {
+      "name": "scientific-citation-management",
+      "source": "scientific",
+      "description": "Comprehensive citation management for academic research."
+    },
+    {
+      "name": "scientific-clinical-decision-support",
+      "source": "scientific",
+      "description": "Prepares and validates research-only clinical decision-support evaluation, evidence-profile, cohort, survival, biomarker/model, privacy, and govern..."
+    },
+    {
+      "name": "scientific-clinical-reports",
+      "source": "scientific",
+      "description": "Creates safety-bounded draft structures and runs local deterministic checks for clinical case, diagnostic, trial, safety, and aggregate research re..."
+    },
+    {
+      "name": "scientific-cobrapy",
+      "source": "scientific",
+      "description": "Performs constraint-based metabolic modeling with COBRApy, including FBA, pFBA, FVA, gene knockouts, flux sampling, growth media, production envelo..."
+    },
+    {
+      "name": "scientific-consciousness-council",
+      "source": "scientific",
+      "description": "Structures a multi-perspective council exercise for decisions, research trade-offs, and creative challenges."
+    },
+    {
+      "name": "scientific-dask",
+      "source": "scientific",
+      "description": "Scales pandas, NumPy, and custom Python research workflows beyond memory or across clusters with Dask."
+    },
+    {
+      "name": "scientific-database-lookup",
+      "source": "scientific",
+      "description": "Queries documented public database APIs with explicit endpoints, filters, pagination, and provenance."
+    },
+    {
+      "name": "scientific-datalad",
+      "source": "scientific",
+      "description": "Retrieves, versions, and publishes scientific datasets with DataLad and git-annex, and captures computational provenance with datalad run, rerun, a..."
+    },
+    {
+      "name": "scientific-datamol",
+      "source": "scientific",
+      "description": "Pythonic wrapper around RDKit with simplified interface and sensible defaults."
+    },
+    {
+      "name": "scientific-deepchem",
+      "source": "scientific",
+      "description": "Builds molecular property prediction and MoleculeNet workflows with DeepChem, including SMILES featurization, scaffold or grouped holdouts, masked ..."
+    },
+    {
+      "name": "scientific-deepspot-m",
+      "source": "scientific",
+      "description": "Generates transcriptome-wide virtual spatial transcriptomics from H&E histology with DeepSpot-M."
+    },
+    {
+      "name": "scientific-deeptools",
+      "source": "scientific",
+      "description": "NGS analysis toolkit."
+    },
+    {
+      "name": "scientific-depmap",
+      "source": "scientific",
+      "description": "Retrieves and analyzes Cancer Dependency Map (DepMap) release data, including CRISPR Chronos gene effects, cancer model annotations, omics biomarke..."
+    },
+    {
+      "name": "scientific-dhdna-profiler",
+      "source": "scientific",
+      "description": "Applies the DHDNA framework as an exploratory rubric for reasoning and writing patterns in supplied text."
+    },
+    {
+      "name": "scientific-diffdock",
+      "source": "scientific",
+      "description": "Predicts protein-small-molecule binding poses with DiffDock and DiffDock-L from PDB or sequence plus SMILES/SDF/MOL2."
+    },
+    {
+      "name": "scientific-dnanexus-integration",
+      "source": "scientific",
+      "description": "Builds and operates reproducible genomics workloads on DNAnexus with the dx CLI, dxpy, apps/applets, native workflows, dxCompiler, and Nextflow."
+    },
+    {
+      "name": "scientific-esm",
+      "source": "scientific",
+      "description": "Uses the Biohub esm Python SDK for ESM3 protein generation, ESMC embeddings, and ESMFold2 all-atom folding."
+    },
+    {
+      "name": "scientific-etetoolkit",
+      "source": "scientific",
+      "description": "Analyzes, manipulates, compares, annotates, and visualizes phylogenetic or other hierarchical trees with ETE 4."
+    },
+    {
+      "name": "scientific-exa-search",
+      "source": "scientific",
+      "description": "Searches scientific and technical web content with Exa and extracts page or PDF text from URLs in batches."
+    },
+    {
+      "name": "scientific-experimental-design",
+      "source": "scientific",
+      "description": "Designs experiments and studies BEFORE data is collected — choosing a design, randomizing, blocking, and laying out treatment combinations so resul..."
+    },
+    {
+      "name": "scientific-exploratory-data-analysis",
+      "source": "scientific",
+      "description": "Performs bounded, local exploratory analysis of explicitly supported scientific files."
+    },
+    {
+      "name": "scientific-fictiv",
+      "source": "scientific",
+      "description": "Operates Fictiv (app.fictiv.com), the on-demand manufacturing platform, end to end in the user's browser."
+    },
+    {
+      "name": "scientific-flowio",
+      "source": "scientific",
+      "description": "Reads, inspects, and writes Flow Cytometry Standard (FCS) 2.0, 3.0, and 3.1 files with FlowIO."
+    },
+    {
+      "name": "scientific-flowkit",
+      "source": "scientific",
+      "description": "Analyzes flow cytometry data with FlowKit, including spillover compensation, logicle and biexponential transforms, hierarchical gating, GatingML st..."
+    },
+    {
+      "name": "scientific-fluidsim",
+      "source": "scientific",
+      "description": "Plans, configures, inspects, restarts, and analyzes bounded FluidSim computational-fluid-dynamics simulations with explicit numerical-validity and ..."
+    },
+    {
+      "name": "scientific-folklore-variant-evidence",
+      "source": "scientific",
+      "description": "Retrieves ClinGen gene-disease validity assertions for a public gene or disease, and reviews source-linked public evidence and literature for one s..."
+    },
+    {
+      "name": "scientific-generate-image",
+      "source": "scientific",
+      "description": "Generates or edits images with AI models through the OpenRouter Image API (Gemini, Seedream, Recraft, GPT-Image, Riverflow)."
+    },
+    {
+      "name": "scientific-geniml",
+      "source": "scientific",
+      "description": "Supports audited local Geniml genomic-interval workflows: validate BED and universe contracts, plan Region2Vec or scEmbed runs, inspect model/token..."
+    },
+    {
+      "name": "scientific-genomic-coordinates",
+      "source": "scientific",
+      "description": "Converts genomic intervals between coordinate conventions, normalises and compares variant representations, and detects assembly or contig-naming m..."
+    },
+    {
+      "name": "scientific-genomic-intelligence",
+      "source": "scientific",
+      "description": "Predicts regulatory features, gene structure, and expression directly from DNA sequence using Genomic Intelligence's hosted transformer DNA languag..."
+    },
+    {
+      "name": "scientific-geomaster",
+      "source": "scientific",
+      "description": "Supports geospatial research workflows for remote sensing, vector and raster GIS, spatial statistics, terrain and network analysis, and machine lea..."
+    },
+    {
+      "name": "scientific-geopandas",
+      "source": "scientific",
+      "description": "Guidance and local audit tools for Python workflows that directly use GeoPandas GeoSeries, GeoDataFrame, spatial operations, or vector-data I/O."
+    },
+    {
+      "name": "scientific-get-available-resources",
+      "source": "scientific",
+      "description": "Detects host inventory and effective CPU, memory, disk, scheduler, container, and accelerator limits when a user asks for resource-aware planning o..."
+    },
+    {
+      "name": "scientific-gget",
+      "source": "scientific",
+      "description": "Queries 20+ bioinformatics resources through CLI/Python."
+    },
+    {
+      "name": "scientific-ginkgo-cloud-lab",
+      "source": "scientific",
+      "description": "Guides protocol selection, input preparation, pricing checks, and browser ordering on Ginkgo Bioworks Cloud Lab (cloud.ginkgo.bio)."
+    },
+    {
+      "name": "scientific-glycoengineering",
+      "source": "scientific",
+      "description": "Analyzes and engineers protein glycosylation by scanning canonical N-glycosylation sequons, describing S/T-rich regions, checking curated glycan ev..."
+    },
+    {
+      "name": "scientific-gtars",
+      "source": "scientific",
+      "description": "Supports Gtars for local genomic interval models and set algebra, overlaps and counts, consensus and coverage, tokenization, fragment processing, a..."
+    },
+    {
+      "name": "scientific-histolab",
+      "source": "scientific",
+      "description": "Extracts and preprocesses whole-slide histology image tiles with Histolab."
+    },
+    {
+      "name": "scientific-hugging-science",
+      "source": "scientific",
+      "description": "Discovers and evaluates scientific datasets, models, methodology posts, and Spaces through the Hugging Science catalog."
+    },
+    {
+      "name": "scientific-hypogenic",
+      "source": "scientific",
+      "description": "Plans and audits use of ChicagoHAI HypoGeniC/HypoRefine for LLM-assisted hypothesis generation from labeled text datasets."
+    },
+    {
+      "name": "scientific-hypothesis-generation",
+      "source": "scientific",
+      "description": "Formulates evidence-bounded scientific questions, candidate hypotheses, rival explanations, causal or associational claims, discriminating predicti..."
+    },
+    {
+      "name": "scientific-imaging-data-commons",
+      "source": "scientific",
+      "description": "Queries and downloads public cancer imaging data from NCI Imaging Data Commons."
+    },
+    {
+      "name": "scientific-infographics",
+      "source": "scientific",
+      "description": "Creates and reviews infographics with Nano Banana 2 via OpenRouter."
+    },
+    {
+      "name": "scientific-iso-standards-readiness",
+      "source": "scientific",
+      "description": "Prepares and structurally reviews readiness evidence for ISO management-system and laboratory-competence standards - ISO 13485 medical device QMS, ..."
+    },
+    {
+      "name": "scientific-lab-hardware-cad",
+      "source": "scientific",
+      "description": "Designs custom laboratory hardware as parametric build123d models and exports fabrication artifacts as STEP, STL, and DXF files - microfluidic chip..."
+    },
+    {
+      "name": "scientific-labarchive-integration",
+      "source": "scientific",
+      "description": "Integrates with the official LabArchives ELN REST-like API and Inventory API v1."
+    },
+    {
+      "name": "scientific-lamindb",
+      "source": "scientific",
+      "description": "Manages biological datasets and models with LaminDB, including artifact registration, lineage tracking, schema validation, Bionty ontology annotati..."
+    },
+    {
+      "name": "scientific-latchbio-integration",
+      "source": "scientific",
+      "description": "Builds, registers, debugs, and operates bioinformatics workflows on Latch using the Python SDK, CLI, Latch Data and Registry, Nextflow, Snakemake, ..."
+    },
+    {
+      "name": "scientific-latex-posters",
+      "source": "scientific",
+      "description": "Creates research posters in LaTeX using beamerposter, tikzposter, or baposter."
+    },
+    {
+      "name": "scientific-liteparse",
+      "source": "scientific",
+      "description": "Local document and PDF parsing that returns spatial text with bounding boxes."
+    },
+    {
+      "name": "scientific-literature-review",
+      "source": "scientific",
+      "description": "Conducts systematic, scoping, and narrative literature reviews using PubMed, arXiv, bioRxiv, Semantic Scholar, and other appropriate sources."
+    },
+    {
+      "name": "scientific-mageck",
+      "source": "scientific",
+      "description": "Analyzes pooled CRISPR screen FASTQ reads and guide-count matrices with MAGeCK, validates guide libraries and contrasts, measures replicate and lib..."
+    },
+    {
+      "name": "scientific-marine-carbonate-chemistry",
+      "source": "scientific",
+      "description": "Solves seawater carbonate chemistry with PyCO2SYS for chemical oceanography, ocean acidification, and marine carbon-cycle research."
+    },
+    {
+      "name": "scientific-markdown-mermaid-writing",
+      "source": "scientific",
+      "description": "Writes scientific Markdown documentation and Mermaid diagrams for workflows, relationships, timelines, and schemas."
+    },
+    {
+      "name": "scientific-market-research-reports",
+      "source": "scientific",
+      "description": "Builds evidence-traceable market research reports and assumption-driven market sizing or forecast scenarios."
+    },
+    {
+      "name": "scientific-markitdown",
+      "source": "scientific",
+      "description": "Converts heterogeneous documents and selected URIs to Markdown with Microsoft MarkItDown for text analysis, search, and LLM/RAG ingestion."
+    },
+    {
+      "name": "scientific-matchms",
+      "source": "scientific",
+      "description": "Processes, cleans, compares, and searches tandem mass spectra with matchms."
+    },
+    {
+      "name": "scientific-matlab",
+      "source": "scientific",
+      "description": "Builds, reviews, migrates, and plans MATLAB or GNU Octave numerical workflows."
+    },
+    {
+      "name": "scientific-matplotlib",
+      "source": "scientific",
+      "description": "Creates and customizes scientific plots with Matplotlib."
+    },
+    {
+      "name": "scientific-medchem",
+      "source": "scientific",
+      "description": "Applies medicinal chemistry filters for compound triage, using drug-likeness rules (Lipinski, Veber, CNS), structural alert catalogs (PAINS, NIBR, ..."
+    },
+    {
+      "name": "scientific-modal",
+      "source": "scientific",
+      "description": "Modal is a serverless cloud platform for running Python on demand, including on-demand GPUs."
+    },
+    {
+      "name": "scientific-molecular-dynamics",
+      "source": "scientific",
+      "description": "Runs and analyzes molecular dynamics simulations with OpenMM and MDAnalysis."
+    },
+    {
+      "name": "scientific-molfeat",
+      "source": "scientific",
+      "description": "Featurizes small molecules with Molfeat for QSAR/QSPR, chemical similarity, virtual screening, and molecular ML."
+    },
+    {
+      "name": "scientific-ncats-arax",
+      "source": "scientific",
+      "description": "Queries the NCATS Translator ARAX production API for bounded, typed, provenance-rich one-hop and endpoint-pinned two-hop biomedical knowledge-graph..."
+    },
+    {
+      "name": "scientific-networkx",
+      "source": "scientific",
+      "description": "Creates, analyzes, and visualizes complex networks and graphs in Python with NetworkX."
+    },
+    {
+      "name": "scientific-neurokit2",
+      "source": "scientific",
+      "description": "Builds and audits reproducible NeuroKit2 research workflows for physiological time-series preprocessing, event/interval analysis, multimodal alignm..."
+    },
+    {
+      "name": "scientific-neuropixels-analysis",
+      "source": "scientific",
+      "description": "Analyzes Neuropixels extracellular recordings end-to-end with SpikeInterface."
+    },
+    {
+      "name": "scientific-nextflow",
+      "source": "scientific",
+      "description": "Builds, runs, and debugs Nextflow DSL2 pipelines and nf-core workflows."
+    },
+    {
+      "name": "scientific-nmrglue",
+      "source": "scientific",
+      "description": "Processes calibrated one-dimensional complex NMR free-induction decays with nmrglue into phased spectra, peak candidates, and signed integration re..."
+    },
+    {
+      "name": "scientific-nwb-conversion",
+      "source": "scientific",
+      "description": "Converts neuroscience acquisition data to Neurodata Without Borders files with NeuroConv and PyNWB, preserves metadata and timebases, checks eviden..."
+    },
+    {
+      "name": "scientific-omero-integration",
+      "source": "scientific",
+      "description": "Inspects and automates microscopy data workflows against OMERO.server with omero-py, BlitzGateway, OMERO CLI, tables, annotations, ROIs, rendering,..."
+    },
+    {
+      "name": "scientific-onekgpd",
+      "source": "scientific",
+      "description": "Queries the 1000 Genomes Project dataset (3,202 whole-genome-sequenced individuals, GRCh38) at the level of individual participants."
+    },
+    {
+      "name": "scientific-ontology-term-resolution",
+      "source": "scientific",
+      "description": "Resolves free-text scientific labels to ontology term IDs and validates existing CURIEs against the EBI Ontology Lookup Service (OLS4)."
+    },
+    {
+      "name": "scientific-open-notebook",
+      "source": "scientific",
+      "description": "Organizes research with the self-hosted Open Notebook alternative to NotebookLM."
+    },
+    {
+      "name": "scientific-openpiv",
+      "source": "scientific",
+      "description": "Performs Particle Image Velocimetry (PIV) analysis with OpenPIV."
+    },
+    {
+      "name": "scientific-opentrons-integration",
+      "source": "scientific",
+      "description": "Authors, reviews, migrates, simulates, and troubleshoots official Opentrons Python Protocol API v2 protocols for Flex and OT-2 robots."
+    },
+    {
+      "name": "scientific-optimize-for-gpu",
+      "source": "scientific",
+      "description": "GPU-accelerates scientific Python on NVIDIA hardware and verifies that the result is correct and faster."
+    },
+    {
+      "name": "scientific-pacsomatic",
+      "source": "scientific",
+      "description": "Prepares and launches nf-core/pacsomatic matched tumor-normal PacBio HiFi genomics workflows from unaligned BAM inputs."
+    },
+    {
+      "name": "scientific-paper-lookup",
+      "source": "scientific",
+      "description": "Searches 18 scholarly APIs for papers, preprints, citations, open-access full text, repository records, and journal OA status, and returns results ..."
+    },
+    {
+      "name": "scientific-paperclip",
+      "source": "scientific",
+      "description": "Searches and reads biomedical papers, FDA/PMDA/EMA documents, clinical trials, and protein records with the GXL Paperclip CLI and Python SDK."
+    },
+    {
+      "name": "scientific-paperzilla",
+      "source": "scientific",
+      "description": "Reads projects, searches project feeds, and retrieves recommendations and canonical papers in Paperzilla through the pz CLI."
+    },
+    {
+      "name": "scientific-parallel-web",
+      "source": "scientific",
+      "description": "Uses Parallel CLI for web search, URL extraction, deep research, structured data enrichment, entity discovery, and recurring web monitoring."
+    },
+    {
+      "name": "scientific-pathml",
+      "source": "scientific",
+      "description": "Supports local computational pathology research with PathML: slide loading and tiling, preprocessing and QC, h5path storage, multiplex quantificati..."
+    },
+    {
+      "name": "scientific-pathogen-variant-surveillance",
+      "source": "scientific",
+      "description": "Queries public GenSpectrum LAPIS data for pathogen genomic surveillance, current lineage nomenclature, weekly sequence proportions, reporting delay..."
+    },
+    {
+      "name": "scientific-pathway-enrichment",
+      "source": "scientific",
+      "description": "Performs pathway and gene-set enrichment analysis on gene lists or ranked gene data and interprets the results."
+    },
+    {
+      "name": "scientific-peer-review",
+      "source": "scientific",
+      "description": "Prepares evidence-bounded, constructive peer-review drafts and structured manuscript assessments."
+    },
+    {
+      "name": "scientific-pennylane",
+      "source": "scientific",
+      "description": "Builds and differentiates PennyLane quantum circuits, hybrid PyTorch or JAX models, molecular VQE and QAOA workflows."
+    },
+    {
+      "name": "scientific-phylogenetics",
+      "source": "scientific",
+      "description": "Builds and analyzes phylogenetic trees using MAFFT multiple sequence alignment, IQ-TREE maximum likelihood with ModelFinder and branch support, and..."
+    },
+    {
+      "name": "scientific-pi-agent",
+      "source": "scientific",
+      "description": "Builds with and operates Pi, the minimal terminal coding harness."
+    },
+    {
+      "name": "scientific-pkpd-modeling",
+      "source": "scientific",
+      "description": "Pharmacokinetic and pharmacodynamic modelling and simulation - non-compartmental analysis, compartmental and population PK, PK/PD and exposure-resp..."
+    },
+    {
+      "name": "scientific-polars",
+      "source": "scientific",
+      "description": "High-performance DataFrame library for Python ETL, analytics, and pandas migration."
+    },
+    {
+      "name": "scientific-polars-bio",
+      "source": "scientific",
+      "description": "Performs genomic interval overlap, nearest, merge, coverage, complement and subtraction on Polars DataFrames, and reads or writes BED, VCF, BCF, BA..."
+    },
+    {
+      "name": "scientific-pptx-posters",
+      "source": "scientific",
+      "description": "Creates and audits editable scientific posters in macro-free PowerPoint (.pptx) from author-approved local content and assets."
+    },
+    {
+      "name": "scientific-primekg",
+      "source": "scientific",
+      "description": "Queries a pinned Precision Medicine Knowledge Graph (PrimeKG) CSV for typed gene, drug, disease, and phenotype nodes, direct associations, disease ..."
+    },
+    {
+      "name": "scientific-primer-design",
+      "source": "scientific",
+      "description": "Designs and audits PCR and RT-qPCR primers with Primer3, explicit thermodynamic conditions, reference-based off-target amplification searches, and ..."
+    },
+    {
+      "name": "scientific-protocolsio-integration",
+      "source": "scientific",
+      "description": "Reads, validates, and safely exports protocols.io data with current official REST/MCP contracts, or creates non-executing mutation plans."
+    },
+    {
+      "name": "scientific-pufferlib",
+      "source": "scientific",
+      "description": "Version-aware guidance for PufferLib reinforcement-learning environments, vectorization, policies, PuffeRL training, evaluation, and safe checkpoin..."
+    },
+    {
+      "name": "scientific-pybamm",
+      "source": "scientific",
+      "description": "Simulates lithium-ion battery charge, discharge and rest experiments with PyBaMM, records parameter-set provenance, checks mesh and solver sensitiv..."
+    },
+    {
+      "name": "scientific-pycalphad",
+      "source": "scientific",
+      "description": "Computes finite-temperature CALPHAD equilibria, phase fractions, and phase compositions from thermodynamic TDB databases using pycalphad."
+    },
+    {
+      "name": "scientific-pydeseq2",
+      "source": "scientific",
+      "description": "Performs bulk RNA-seq differential expression analysis with PyDESeq2, including count validation, formula designs, explicit contrasts, Wald tests, ..."
+    },
+    {
+      "name": "scientific-pydicom",
+      "source": "scientific",
+      "description": "Reads, inspects, writes, transforms, and preflights local DICOM datasets and pixel data."
+    },
+    {
+      "name": "scientific-pyhealth",
+      "source": "scientific",
+      "description": "Builds and validates PyHealth clinical machine-learning pipelines for EHR, signals, imaging, and medical codes."
+    },
+    {
+      "name": "scientific-pylabrobot",
+      "source": "scientific",
+      "description": "Develops and reviews PyLabRobot lab-automation resources, liquid-handling plans, offline simulations, and supported-device integrations."
+    },
+    {
+      "name": "scientific-pymatgen",
+      "source": "scientific",
+      "description": "Analyzes, validates, converts, and transforms materials structures and computed materials data with pymatgen."
+    },
+    {
+      "name": "scientific-pymc",
+      "source": "scientific",
+      "description": "Builds and checks Bayesian models with PyMC, including hierarchical models, NUTS MCMC, variational inference, mutable-data predictions, posterior p..."
+    },
+    {
+      "name": "scientific-pymoo",
+      "source": "scientific",
+      "description": "Solves and validates single-, multi-, and many-objective optimization with pymoo, including NSGA-II, NSGA-III, MOEA/D, constraints, Pareto approxim..."
+    },
+    {
+      "name": "scientific-pyopenms",
+      "source": "scientific",
+      "description": "Processes mass spectrometry data with pyOpenMS."
+    },
+    {
+      "name": "scientific-pysam",
+      "source": "scientific",
+      "description": "Provides Python/HTSlib workflows for genomic files."
+    },
+    {
+      "name": "scientific-pytdc",
+      "source": "scientific",
+      "description": "Provides Therapeutics Data Commons workflows through PyTDC for registry discovery, dataset access, task-aware splits, evaluator metrics, benchmark ..."
+    },
+    {
+      "name": "scientific-pytorch-lightning",
+      "source": "scientific",
+      "description": "Deep learning framework (PyTorch Lightning / lightning package)."
+    },
+    {
+      "name": "scientific-pyzotero",
+      "source": "scientific",
+      "description": "Manages Zotero reference libraries using the pyzotero Python client: retrieves, creates, updates, and deletes items, collections, tags, and attachm..."
+    },
+    {
+      "name": "scientific-qiime2-amplicon",
+      "source": "scientific",
+      "description": "Processes paired-end 16S amplicon reads into QIIME 2 ASVs and taxonomy with retained artifact provenance."
+    },
+    {
+      "name": "scientific-qiskit",
+      "source": "scientific",
+      "description": "Builds, simulates, transpiles, and executes quantum circuits with Qiskit and IBM Quantum Runtime."
+    },
+    {
+      "name": "scientific-qutip",
+      "source": "scientific",
+      "description": "Simulate and audit closed and open quantum-system models with QuTiP 5, including deterministic, trajectory, steady-state, spectral, and phase-space..."
+    },
+    {
+      "name": "scientific-rdkit",
+      "source": "scientific",
+      "description": "Cheminformatics toolkit for fine-grained molecular control."
+    },
+    {
+      "name": "scientific-relion",
+      "source": "scientific",
+      "description": "Validates and executes RELION single-particle cryo-EM refinement and half-map postprocessing."
+    },
+    {
+      "name": "scientific-relsa-severity-assessment",
+      "source": "scientific",
+      "description": "Supports multivariate severity assessment and exploratory endpoint-time score forecasting for laboratory animal studies using the RELSA (RELative S..."
+    },
+    {
+      "name": "scientific-research-grants",
+      "source": "scientific",
+      "description": "Supports research proposal preparation and review for NSF, NIH, DOE, DARPA, and Taiwan NSTC, including opportunity-specific requirements, aims, rev..."
+    },
+    {
+      "name": "scientific-research-lookup",
+      "source": "scientific",
+      "description": "Compiles current scholarly evidence for a scientific manuscript or research brief when the user explicitly asks to gather literature, references, b..."
+    },
+    {
+      "name": "scientific-rowan",
+      "source": "scientific",
+      "description": "Rowan is a cloud-native molecular modeling and medicinal-chemistry workflow platform with a Python API."
+    },
+    {
+      "name": "scientific-scanpy",
+      "source": "scientific",
+      "description": "Performs Scanpy single-cell RNA-seq QC, normalization, HVG selection, PCA/UMAP/t-SNE, clustering, exploratory marker ranking, pseudobulk preparatio..."
+    },
+    {
+      "name": "scientific-scholar-evaluation",
+      "source": "scientific",
+      "description": "Provides qualitative-first, evidence-traceable developmental review of scholarly works and audit low-stakes research-assessment rubrics with option..."
+    },
+    {
+      "name": "scientific-scientific-brainstorming",
+      "source": "scientific",
+      "description": "Facilitates evidence-aware scientific ideation with independent generation, structured discussion, explicit assumptions, transparent evaluation, ad..."
+    },
+    {
+      "name": "scientific-scientific-critical-thinking",
+      "source": "scientific",
+      "description": "Evaluates scientific claims and evidence quality."
+    },
+    {
+      "name": "scientific-scientific-schematics",
+      "source": "scientific",
+      "description": "Generates scientific diagram drafts using Nano Banana 2 AI with smart iterative refinement."
+    },
+    {
+      "name": "scientific-scientific-slides",
+      "source": "scientific",
+      "description": "Builds slide decks and presentations for research talks."
+    },
+    {
+      "name": "scientific-scientific-visualization",
+      "source": "scientific",
+      "description": "Creates and audits truthful, accessible, publication-ready scientific figures with Matplotlib, Seaborn, or Plotly."
+    },
+    {
+      "name": "scientific-scientific-writing",
+      "source": "scientific",
+      "description": "Drafts, revises, and audits scientific manuscripts or reports with explicit evidence provenance, reporting-guideline coverage, authorship accountab..."
+    },
+    {
+      "name": "scientific-scikit-bio",
+      "source": "scientific",
+      "description": "Biological data toolkit."
+    },
+    {
+      "name": "scientific-scikit-learn",
+      "source": "scientific",
+      "description": "Supports machine learning in Python with scikit-learn."
+    },
+    {
+      "name": "scientific-scikit-survival",
+      "source": "scientific",
+      "description": "Builds, evaluates, and audits right-censored or competing-risk survival workflows with scikit-survival, including leakage-safe preprocessing, model..."
+    },
+    {
+      "name": "scientific-scvelo",
+      "source": "scientific",
+      "description": "Performs RNA velocity analysis with scVelo from spliced and unspliced single-cell RNA counts."
+    },
+    {
+      "name": "scientific-scvi-tools",
+      "source": "scientific",
+      "description": "Fits probabilistic models for single-cell omics, including scVI batch integration, scANVI annotation, totalVI CITE-seq, MultiVI RNA/ATAC integratio..."
+    },
+    {
+      "name": "scientific-seaborn",
+      "source": "scientific",
+      "description": "Creates Seaborn statistical visualizations with pandas integration for distributions, relationships, categorical comparisons, regression displays, ..."
+    },
+    {
+      "name": "scientific-shap",
+      "source": "scientific",
+      "description": "Explain and audit machine-learning predictions with SHAP."
+    },
+    {
+      "name": "scientific-simpy",
+      "source": "scientific",
+      "description": "Builds, inspects, tests, and analyzes bounded process-based discrete-event simulations with SimPy."
+    },
+    {
+      "name": "scientific-stable-baselines3",
+      "source": "scientific",
+      "description": "Trains and evaluates single-agent reinforcement learning with Stable Baselines3 (PPO, SAC, DQN, TD3, DDPG, A2C), Gymnasium custom environments, vec..."
+    },
+    {
+      "name": "scientific-statistical-analysis",
+      "source": "scientific",
+      "description": "Guided statistical analysis for research data - test selection, assumption checking, effect sizes, power analysis, Bayesian alternatives, and APA-f..."
+    },
+    {
+      "name": "scientific-statistical-power",
+      "source": "scientific",
+      "description": "Calculates sample sizes and statistical power for study planning."
+    },
+    {
+      "name": "scientific-statsmodels",
+      "source": "scientific",
+      "description": "Fits and diagnoses Python statistical models including OLS, GLM, discrete and mixed models, ARIMA and SARIMAX."
+    },
+    {
+      "name": "scientific-sympy",
+      "source": "scientific",
+      "description": "Performs exact symbolic mathematics with SymPy for algebra, calculus, equation solving, symbolic linear algebra, physics, and lambdify or LaTeX cod..."
+    },
+    {
+      "name": "scientific-tamarind",
+      "source": "scientific",
+      "description": "Provides access to a collection of open-source molecular design and structural biology tools on the Tamarind Bio platform, via its REST API or MCP ..."
+    },
+    {
+      "name": "scientific-tellurium",
+      "source": "scientific",
+      "description": "Simulates biochemical kinetic models from SBML or Antimony with Tellurium and libRoadRunner, checks model units, compares deterministic parameter p..."
+    },
+    {
+      "name": "scientific-tiledbvcf",
+      "source": "scientific",
+      "description": "Stores and retrieves genomic variant calls with TileDB-VCF."
+    },
+    {
+      "name": "scientific-timesfm-forecasting",
+      "source": "scientific",
+      "description": "Performs zero-shot time-series forecasting with Google's TimesFM, including regular-grid CSV preparation, quantile forecasts, XReg covariates, and ..."
+    },
+    {
+      "name": "scientific-torch-geometric",
+      "source": "scientific",
+      "description": "Supports PyTorch Geometric (PyG) graph neural networks — node/link/graph classification, message passing (GCN, GAT, GraphSAGE, GIN), heterogeneous ..."
+    },
+    {
+      "name": "scientific-torchdrug",
+      "source": "scientific",
+      "description": "Builds and troubleshoots TorchDrug 0.2.1 workflows for molecular graphs, property prediction, self-supervised pretraining, molecule generation, ret..."
+    },
+    {
+      "name": "scientific-transformers",
+      "source": "scientific",
+      "description": "Hugging Face Transformers for loading Hub models, running pipeline inference, text generation, and Trainer fine-tuning on NLP, vision, audio, and m..."
+    },
+    {
+      "name": "scientific-treatment-plans",
+      "source": "scientific",
+      "description": "Formats and structurally validates local treatment-plan documentation after clinical decisions have already been supplied and verified by authorize..."
+    },
+    {
+      "name": "scientific-umap-learn",
+      "source": "scientific",
+      "description": "Applies UMAP-learn to nonlinear dimensionality reduction, 2D/3D embeddings, clustering preprocessing, supervised or semi-supervised UMAP, DensMAP, ..."
+    },
+    {
+      "name": "scientific-uncertainty-and-units",
+      "source": "scientific",
+      "description": "Tracks physical units and propagates measurement uncertainty in scientific calculations using pint and uncertainties."
+    },
+    {
+      "name": "scientific-usfiscaldata",
+      "source": "scientific",
+      "description": "Queries the U.S."
+    },
+    {
+      "name": "scientific-vaex",
+      "source": "scientific",
+      "description": "Processes large tabular scientific datasets with Vaex expressions, filtered views, streamed statistics, binned visualizations, and file conversion."
+    },
+    {
+      "name": "scientific-venue-templates",
+      "source": "scientific",
+      "description": "Prepares journal manuscripts, conference papers, research posters, and grant documents using venue-specific formatting guidance and bundled LaTeX s..."
+    },
+    {
+      "name": "scientific-waypoint-bio",
+      "source": "scientific",
+      "description": "Supports work with Outpost Bio's open microbiome foundation models - the Waypoint checkpoints (Waypoint-6m, Waypoint-45m, Waypoint-170m), the Atlas..."
+    },
+    {
+      "name": "scientific-what-if-oracle",
+      "source": "scientific",
+      "description": "Supports structured what-if scenario analysis for research planning, experimental contingencies, and scientific project decisions."
+    },
+    {
+      "name": "scientific-zarr-python",
+      "source": "scientific",
+      "description": "Stores and queries chunked N-D scientific arrays with Zarr-Python 3, including codecs, sharding, S3/GCS storage, and NumPy/Dask/Xarray integration."
+    },
+    {
+      "name": "sentry-agents-md",
+      "source": "sentry",
+      "description": "Creates and maintains concise AGENTS.md and CLAUDE.md project instruction files."
+    },
+    {
+      "name": "sentry-blog-writing-guide",
+      "source": "sentry",
+      "description": "Write, review, and improve blog posts for the Sentry engineering blog following Sentry's specific writing standards, voice, and quality bar."
+    },
+    {
+      "name": "sentry-brand-guidelines",
+      "source": "sentry",
+      "description": "Write copy following Sentry brand guidelines."
+    },
+    {
+      "name": "sentry-browse-local-sentry",
+      "source": "sentry",
+      "description": "Connects an agent's browser to a local Sentry dev server (dev-ui on *.dev.getsentry.net or the full devserver)."
+    },
+    {
+      "name": "sentry-claude-settings-audit",
+      "source": "sentry",
+      "description": "Analyze a repository to generate recommended Claude Code settings.json permissions."
+    },
+    {
+      "name": "sentry-code-review",
+      "source": "sentry",
+      "description": "Perform code reviews following Sentry engineering practices."
+    },
+    {
+      "name": "sentry-code-simplifier",
+      "source": "sentry",
+      "description": "Simplifies and refines code for clarity, consistency, and maintainability while preserving all functionality."
+    },
+    {
+      "name": "sentry-commit",
+      "source": "sentry",
+      "description": "Use for every request to commit changes or draft a commit message."
+    },
+    {
+      "name": "sentry-create-branch",
+      "source": "sentry",
+      "description": "Create a git branch following Sentry naming conventions."
+    },
+    {
+      "name": "sentry-django-access-review",
+      "source": "sentry",
+      "description": "'Django access control and IDOR security review."
+    },
+    {
+      "name": "sentry-django-perf-review",
+      "source": "sentry",
+      "description": "Django performance code review."
+    },
+    {
+      "name": "sentry-doc-coauthoring",
+      "source": "sentry",
+      "description": "Guide users through a structured workflow for co-authoring documentation."
+    },
+    {
+      "name": "sentry-document-api-endpoint",
+      "source": "sentry",
+      "description": "Document and type a Sentry API endpoint."
+    },
+    {
+      "name": "sentry-find-bugs",
+      "source": "sentry",
+      "description": "Find bugs, security vulnerabilities, and code quality issues in local branch changes."
+    },
+    {
+      "name": "sentry-gh-review-requests",
+      "source": "sentry",
+      "description": "Fetch unread GitHub notifications for open PRs where review is requested from a specified team or opened by a team member."
+    },
+    {
+      "name": "sentry-gha-security-review",
+      "source": "sentry",
+      "description": "'GitHub Actions security review for workflow exploitation vulnerabilities."
+    },
+    {
+      "name": "sentry-iterate-pr",
+      "source": "sentry",
+      "description": "Iterate on a PR until actionable CI passes and high/medium review feedback is addressed."
+    },
+    {
+      "name": "sentry-pr-link-issue",
+      "source": "sentry",
+      "description": "Append a GitHub issue link and its Linear ticket to the current PR's description."
+    },
+    {
+      "name": "sentry-pr-screenshots",
+      "source": "sentry",
+      "description": "Capture screenshots of the Sentry UI in a web browser, lay them out in a pull request description as before/after tables, and upload them with `gh ..."
+    },
+    {
+      "name": "sentry-pr-writer",
+      "source": "sentry",
+      "description": "Create or refresh reviewer-facing PR titles and descriptions."
+    },
+    {
+      "name": "sentry-presentation-creator",
+      "source": "sentry",
+      "description": "Create data-driven presentation slides using React, Vite, and Recharts with Sentry branding."
+    },
+    {
+      "name": "sentry-prompt-optimizer",
+      "source": "sentry",
+      "description": "Creates, optimizes, and iteratively refines agent prompts, system prompts, developer prompts, and reusable prompt templates."
+    },
+    {
+      "name": "sentry-secret-serialization",
+      "source": "sentry",
+      "description": "'Finds secrets, tokens, passwords, and API keys that can leak through generated serialization: Python dataclass repr and asdict, attrs, pydantic mo..."
+    },
+    {
+      "name": "sentry-security-model",
+      "source": "sentry",
+      "description": "Define, review, or update SECURITY_MODEL.md files that tell security review tools a repository's threat model, trust boundaries, invariants, report..."
+    },
+    {
+      "name": "sentry-security-review",
+      "source": "sentry",
+      "description": "Security code review for vulnerabilities."
+    },
+    {
+      "name": "sentry-skill-scanner",
+      "source": "sentry",
+      "description": "Scan agent skills for security issues."
+    },
+    {
+      "name": "sentry-skill-writer",
+      "source": "sentry",
+      "description": "Create, synthesize, and iteratively improve agent skills following the Agent Skills specification."
+    },
+    {
+      "name": "sentry-sred-project-organizer",
+      "source": "sentry",
+      "description": "Take a list of projects and their related documentation, and organize them into the SRED format for submission."
+    },
+    {
+      "name": "sentry-sred-work-summary",
+      "source": "sentry",
+      "description": "Go back through the previous year of work and create a Notion doc that groups relevant links into projects that can then be documented as SRED proj..."
+    },
+    {
+      "name": "sentry-triage-frontend-issues",
+      "source": "sentry",
+      "description": "Triage new issues in the Sentry `javascript` project by archiving non-actionable noise."
+    },
+    {
+      "name": "sentry-typing-exclusion-worker",
+      "source": "sentry",
+      "description": "Python typing exclusion worker: remove assigned mypy exclusion modules in small scoped batches, fix typing issues, run validation, and produce a st..."
+    },
+    {
+      "name": "seo",
+      "source": "seo",
+      "description": "Deterministic LLM-first SEO audits for websites, blog posts, and GitHub repositories."
+    },
+    {
+      "name": "seo-audit",
+      "source": "seo",
+      "description": "When the user wants to audit or diagnose SEO, or asks why traffic dropped, a page won't rank, or whether a setup like canonicals, hreflang, or redi..."
+    },
+    {
+      "name": "signup",
+      "source": "signup",
+      "description": "When the user wants better signup, registration, and trial start flows, or asks which fields or steps to cut or whether to require a card: SSO and ..."
+    },
+    {
+      "name": "site-architecture",
+      "source": "site",
+      "description": "When the user wants to plan or restructure a website, or asks which pages they need or where something belongs: hierarchy, navigation, URL structur..."
+    },
+    {
+      "name": "sms",
+      "source": "sms",
+      "description": "When the user wants SMS, MMS, or WhatsApp marketing, or asks whether texting is worth it or a message is allowed: abandoned cart, win-back, and pro..."
+    },
+    {
+      "name": "SnailSploit-offensive-active-directory",
+      "source": "SnailSploit",
+      "description": "Active Directory attack methodology for internal network red team engagements."
+    },
+    {
+      "name": "SnailSploit-offensive-advanced-redteam",
+      "source": "SnailSploit",
+      "description": "Comprehensive red team operations methodology covering full engagement lifecycle from planning through reporting."
+    },
+    {
+      "name": "SnailSploit-offensive-ai-security",
+      "source": "SnailSploit",
+      "description": "AI/LLM security offensive checklist: prompt injection, jailbreaking, model extraction, training data poisoning, adversarial inputs, LLM-assisted at..."
+    },
+    {
+      "name": "SnailSploit-offensive-anti-forensics",
+      "source": "SnailSploit",
+      "description": "Anti-forensics and evidence destruction techniques for red team operators conducting authorized engagements."
+    },
+    {
+      "name": "SnailSploit-offensive-api-abuse",
+      "source": "SnailSploit",
+      "description": "Advanced API exploitation methodology focused on business logic abuse and sophisticated attack patterns that bypass traditional security controls."
+    },
+    {
+      "name": "SnailSploit-offensive-api-security",
+      "source": "SnailSploit",
+      "description": "Comprehensive API security testing methodology covering REST, gRPC, and WebSocket attack surfaces."
+    },
+    {
+      "name": "SnailSploit-offensive-basic-exploitation",
+      "source": "SnailSploit",
+      "description": "Week 5 exploit development curriculum."
+    },
+    {
+      "name": "SnailSploit-offensive-bluetooth-ble",
+      "source": "SnailSploit",
+      "description": "Bluetooth Low Energy (BLE) attack methodology — GATT enumeration, characteristic read/write without auth, pairing downgrade (Just Works forced), LE..."
+    },
+    {
+      "name": "SnailSploit-offensive-bluetooth-classic",
+      "source": "SnailSploit",
+      "description": "Bluetooth Classic (BR/EDR) attack methodology — device discovery, service enumeration via SDP, LMP/L2CAP layer attacks, legacy PIN cracking (BlueBo..."
+    },
+    {
+      "name": "SnailSploit-offensive-bug-identification",
+      "source": "SnailSploit",
+      "description": "Systematic bug identification methodology: source code review patterns, black-box testing strategies, taint analysis, dangerous function hunting, d..."
+    },
+    {
+      "name": "SnailSploit-offensive-business-logic",
+      "source": "SnailSploit",
+      "description": "Business logic vulnerability testing for web/mobile/API engagements."
+    },
+    {
+      "name": "SnailSploit-offensive-c2-frameworks",
+      "source": "SnailSploit",
+      "description": "Command and Control framework deployment, configuration, and operational tradecraft for red team engagements."
+    },
+    {
+      "name": "SnailSploit-offensive-cicd-pipeline",
+      "source": "SnailSploit",
+      "description": "Comprehensive CI/CD pipeline exploitation methodology covering GitHub Actions injection vectors (expression injection via PR titles and issue bodie..."
+    },
+    {
+      "name": "SnailSploit-offensive-cicd-secrets",
+      "source": "SnailSploit",
+      "description": "Comprehensive secrets extraction methodology targeting CI/CD environments across all major platforms."
+    },
+    {
+      "name": "SnailSploit-offensive-cloud",
+      "source": "SnailSploit",
+      "description": "Cloud security attack methodology covering AWS, Azure, and GCP."
+    },
+    {
+      "name": "SnailSploit-offensive-container-escape",
+      "source": "SnailSploit",
+      "description": "Container escape and breakout techniques targeting Docker, containerd, and Podman runtimes."
+    },
+    {
+      "name": "SnailSploit-offensive-crash-analysis",
+      "source": "SnailSploit",
+      "description": "Week 4 exploit development curriculum."
+    },
+    {
+      "name": "SnailSploit-offensive-crypto-attacks",
+      "source": "SnailSploit",
+      "description": "Systematic methodology for identifying and exploiting cryptographic implementation weaknesses in real-world applications."
+    },
+    {
+      "name": "SnailSploit-offensive-data-exfiltration",
+      "source": "SnailSploit",
+      "description": "Dense methodology covering DNS exfiltration (dnscat2, iodine, dns2tcp), HTTPS tunneling (domain fronting, CDN abuse, legitimate service channels), ..."
+    },
+    {
+      "name": "SnailSploit-offensive-deauth-disassoc",
+      "source": "SnailSploit",
+      "description": "Deauthentication and disassociation attacks against 802.11 networks — targeted single-client deauth for handshake capture, broadcast deauth for DoS..."
+    },
+    {
+      "name": "SnailSploit-offensive-dependency-confusion",
+      "source": "SnailSploit",
+      "description": "Deep-dive offensive methodology for dependency confusion and namespace attacks across all major package ecosystems."
+    },
+    {
+      "name": "SnailSploit-offensive-deserialization",
+      "source": "SnailSploit",
+      "description": "Insecure deserialization exploitation across Java, PHP, .NET, Python, Node.js, and Ruby."
+    },
+    {
+      "name": "SnailSploit-offensive-edr-evasion",
+      "source": "SnailSploit",
+      "description": "EDR evasion offensive checklist: hook unhooking (user/kernel), direct syscalls, PPID spoofing, process injection variants, AMSI bypass, ETW patchin..."
+    },
+    {
+      "name": "SnailSploit-offensive-evil-twin",
+      "source": "SnailSploit",
+      "description": "Evil Twin / KARMA / Mana access point methodology — rogue AP construction with hostapd-mana / wifiphisher / airgeddon, KARMA universal probe respon..."
+    },
+    {
+      "name": "SnailSploit-offensive-exploit-dev-course",
+      "source": "SnailSploit",
+      "description": "Full exploit development course roadmap and syllabus: weekly topics, recommended reading, lab setup, and learning path from vulnerability classes t..."
+    },
+    {
+      "name": "SnailSploit-offensive-exploit-development",
+      "source": "SnailSploit",
+      "description": "Exploit development operational guide: environment setup, debugging workflow, PoC development lifecycle, writing reliable exploits, using pwntools/..."
+    },
+    {
+      "name": "SnailSploit-offensive-fast-checking",
+      "source": "SnailSploit",
+      "description": "Speed-optimized offensive checklist for rapid assessment: quick-win vulnerability patterns, fast recon shortcuts, automated scanner configurations,..."
+    },
+    {
+      "name": "SnailSploit-offensive-file-upload",
+      "source": "SnailSploit",
+      "description": "File upload vulnerability checklist: MIME type bypass, extension bypass, magic byte manipulation, path traversal in filenames, stored XSS via SVG/H..."
+    },
+    {
+      "name": "SnailSploit-offensive-fuzzing",
+      "source": "SnailSploit",
+      "description": "Practical offensive fuzzing methodology covering target identification, fuzzer selection (AFL++, libFuzzer, Honggfuzz, Boofuzz, syzkaller), harness..."
+    },
+    {
+      "name": "SnailSploit-offensive-fuzzing-course",
+      "source": "SnailSploit",
+      "description": "Week 2 of the exploit development curriculum."
+    },
+    {
+      "name": "SnailSploit-offensive-graphql",
+      "source": "SnailSploit",
+      "description": "Offensive methodology for attacking GraphQL APIs during penetration tests and bug bounty engagements."
+    },
+    {
+      "name": "SnailSploit-offensive-idor",
+      "source": "SnailSploit",
+      "description": "IDOR (Insecure Direct Object Reference) testing checklist: object ID enumeration, horizontal/vertical privilege escalation, GUID predictability, in..."
+    },
+    {
+      "name": "SnailSploit-offensive-initial-access",
+      "source": "SnailSploit",
+      "description": "Initial access techniques checklist: phishing (spear/smishing), credential stuffing, exposed service exploitation, supply chain attacks, watering h..."
+    },
+    {
+      "name": "SnailSploit-offensive-iot",
+      "source": "SnailSploit",
+      "description": "IoT and embedded device security testing methodology."
+    },
+    {
+      "name": "SnailSploit-offensive-jwt",
+      "source": "SnailSploit",
+      "description": "JWT attack methodology for penetration testers."
+    },
+    {
+      "name": "SnailSploit-offensive-k8s-attacks",
+      "source": "SnailSploit",
+      "description": "Kubernetes cluster attack techniques covering the full attack lifecycle from initial foothold in a pod to cluster-wide compromise."
+    },
+    {
+      "name": "SnailSploit-offensive-keylogger-arch",
+      "source": "SnailSploit",
+      "description": "Low-level keylogger architecture design: kernel driver hooks (WH_KEYBOARD_LL, SetWindowsHookEx), ETW-based input capture, user-mode vs kernel-mode ..."
+    },
+    {
+      "name": "SnailSploit-offensive-krack-fragattacks",
+      "source": "SnailSploit",
+      "description": "KRACK (CVE-2017-13077..082) and FragAttacks (CVE-2020-24586..588 + 26139-26147) — key reinstallation, fragmentation, and aggregation attacks agains..."
+    },
+    {
+      "name": "SnailSploit-offensive-lateral-movement",
+      "source": "SnailSploit",
+      "description": "Comprehensive lateral movement tradecraft for authorized red team engagements covering credential-based movement (pass-the-hash, pass-the-ticket, o..."
+    },
+    {
+      "name": "SnailSploit-offensive-linux-privesc",
+      "source": "SnailSploit",
+      "description": "Comprehensive Linux privilege escalation methodology for offensive security engagements."
+    },
+    {
+      "name": "SnailSploit-offensive-lorawan-sub-ghz",
+      "source": "SnailSploit",
+      "description": "LoRaWAN and sub-GHz (433 / 868 / 915 MHz) attack methodology — LoRaWAN ABP/OTAA join attack, network/session key reuse, frame counter replay, downl..."
+    },
+    {
+      "name": "SnailSploit-offensive-mitigations",
+      "source": "SnailSploit",
+      "description": "Security mitigation reference and bypass catalog: ASLR, DEP/NX, RELRO, stack canaries, CFI, sandboxing, seccomp."
+    },
+    {
+      "name": "SnailSploit-offensive-mobile",
+      "source": "SnailSploit",
+      "description": "Mobile (Android + iOS) application penetration testing methodology."
+    },
+    {
+      "name": "SnailSploit-offensive-netexec",
+      "source": "SnailSploit",
+      "description": "Use this skill whenever the user asks about NetExec (nxc) — a network exploitation and post-exploitation tool for Active Directory environments."
+    },
+    {
+      "name": "SnailSploit-offensive-network-attacks",
+      "source": "SnailSploit",
+      "description": "Dense description covering ARP spoofing, LLMNR/NBT-NS/mDNS poisoning, DNS poisoning, MITM attacks, VLAN hopping, DHCP attacks, 802.1X/NAC bypass, I..."
+    },
+    {
+      "name": "SnailSploit-offensive-oauth",
+      "source": "SnailSploit",
+      "description": "OAuth 2.0 attack checklist: authorization code interception, redirect_uri bypass, CSRF on OAuth flow, state parameter abuse, open redirector chaini..."
+    },
+    {
+      "name": "SnailSploit-offensive-open-redirect",
+      "source": "SnailSploit",
+      "description": "Open redirect vulnerability checklist: parameter identification, bypass techniques (URL encoding, double slashes, CRLF injection, protocol handlers..."
+    },
+    {
+      "name": "SnailSploit-offensive-osint",
+      "source": "SnailSploit",
+      "description": "Comprehensive OSINT methodology skill for offensive security, red team intelligence gathering, and bug bounty reconnaissance."
+    },
+    {
+      "name": "SnailSploit-offensive-osint-methodology",
+      "source": "SnailSploit",
+      "description": "Structured OSINT methodology framework: target definition, source selection, collection workflows, data correlation, timeline reconstruction, and r..."
+    },
+    {
+      "name": "SnailSploit-offensive-parameter-pollution",
+      "source": "SnailSploit",
+      "description": "HTTP parameter pollution (HPP) checklist: duplicate parameter injection, backend vs frontend parsing differences, WAF bypass via HPP, server-side v..."
+    },
+    {
+      "name": "SnailSploit-offensive-persistence",
+      "source": "SnailSploit",
+      "description": "Comprehensive persistence tradecraft for authorized red team engagements covering Windows and Linux mechanisms."
+    },
+    {
+      "name": "SnailSploit-offensive-phishing",
+      "source": "SnailSploit",
+      "description": "Phishing campaign execution methodology for authorized red team engagements."
+    },
+    {
+      "name": "SnailSploit-offensive-race-condition",
+      "source": "SnailSploit",
+      "description": "Race condition (TOCTOU) testing checklist: identifying timing windows, Burp Suite Turbo Intruder, Last-Byte sync technique, rate limit bypass, doub..."
+    },
+    {
+      "name": "SnailSploit-offensive-rce",
+      "source": "SnailSploit",
+      "description": "Remote Code Execution testing checklist: OS command injection, SSTI-to-RCE, deserialization RCE, file upload RCE, XXE with SSRF to RCE, RCE via dep..."
+    },
+    {
+      "name": "SnailSploit-offensive-reporting",
+      "source": "SnailSploit",
+      "description": "Penetration test and red team report writing methodology."
+    },
+    {
+      "name": "SnailSploit-offensive-request-smuggling",
+      "source": "SnailSploit",
+      "description": "HTTP request smuggling checklist: CL.TE, TE.CL, TE.TE variants, detection with timing and differential responses, WAF bypass, cache poisoning, cred..."
+    },
+    {
+      "name": "SnailSploit-offensive-shellcode",
+      "source": "SnailSploit",
+      "description": "Shellcode development reference for offensive security engagements."
+    },
+    {
+      "name": "SnailSploit-offensive-social-engineering",
+      "source": "SnailSploit",
+      "description": "Social engineering attack techniques beyond email phishing for authorized red team and physical penetration testing engagements."
+    },
+    {
+      "name": "SnailSploit-offensive-sqli",
+      "source": "SnailSploit",
+      "description": "SQL injection testing skill for offensive security assessments and bug bounty hunting."
+    },
+    {
+      "name": "SnailSploit-offensive-ssrf",
+      "source": "SnailSploit",
+      "description": "Server-Side Request Forgery testing checklist: SSRF discovery, blind SSRF with out-of-band, cloud metadata endpoints (AWS/GCP/Azure), SSRF filter b..."
+    },
+    {
+      "name": "SnailSploit-offensive-ssti",
+      "source": "SnailSploit",
+      "description": "Dense description covering Server-Side Template Injection across Jinja2, Twig, Freemarker, Velocity, Pebble, Smarty, Mako, Handlebars, ERB, Thymele..."
+    },
+    {
+      "name": "SnailSploit-offensive-supply-chain",
+      "source": "SnailSploit",
+      "description": "Comprehensive offensive methodology for software supply chain attacks covering the full kill chain from reconnaissance through exploitation."
+    },
+    {
+      "name": "SnailSploit-offensive-tls-attacks",
+      "source": "SnailSploit",
+      "description": "Comprehensive methodology for auditing and exploiting TLS/SSL implementations and misconfigurations across network services and mobile applications."
+    },
+    {
+      "name": "SnailSploit-offensive-toctou",
+      "source": "SnailSploit",
+      "description": "Time-of-Check / Time-of-Use (TOCTOU) race condition exploitation methodology across binary, kernel, filesystem, web, and container layers."
+    },
+    {
+      "name": "SnailSploit-offensive-vuln-classes",
+      "source": "SnailSploit",
+      "description": "Exploit development curriculum covering core vulnerability classes with real-world CVE case studies: stack/heap buffer overflows, use-after-free, i..."
+    },
+    {
+      "name": "SnailSploit-offensive-waf-bypass",
+      "source": "SnailSploit",
+      "description": "WAF bypass techniques checklist: encoding bypass (URL/HTML/Unicode/double encoding), case variation, comment injection, HTTP header manipulation, c..."
+    },
+    {
+      "name": "SnailSploit-offensive-wifi",
+      "source": "SnailSploit",
+      "description": "Wireless / 802.11 attack methodology for red team engagements and wireless security assessments."
+    },
+    {
+      "name": "SnailSploit-offensive-wifi-recon",
+      "source": "SnailSploit",
+      "description": "Wi-Fi reconnaissance methodology — adapter selection, monitor mode and packet injection setup, regulatory domain handling, multi-band airspace mapp..."
+    },
+    {
+      "name": "SnailSploit-offensive-windows-boundaries",
+      "source": "SnailSploit",
+      "description": "Windows security boundary taxonomy and attack surface enumeration: kernel/user boundary, sandbox boundaries (LPAC, AppContainer), COM/RPC boundarie..."
+    },
+    {
+      "name": "SnailSploit-offensive-windows-mitigations",
+      "source": "SnailSploit",
+      "description": "Deep-dive on Windows exploit mitigations: ASLR, DEP/NX, CFG, CET/Shadow Stack, SEHOP, Heap Guard, ACG, Arbitrary Code Guard."
+    },
+    {
+      "name": "SnailSploit-offensive-windows-privesc",
+      "source": "SnailSploit",
+      "description": "Comprehensive Windows privilege escalation methodology for offensive security engagements."
+    },
+    {
+      "name": "SnailSploit-offensive-wpa-enterprise",
+      "source": "SnailSploit",
+      "description": "WPA/WPA2/WPA3-Enterprise (802.1X / EAP) attack methodology — EAP method identification (PEAP-MSCHAPv2, EAP-TTLS, EAP-TLS, EAP-GTC, EAP-PWD, EAP-FAS..."
+    },
+    {
+      "name": "SnailSploit-offensive-wpa2-psk",
+      "source": "SnailSploit",
+      "description": "WPA/WPA2-PSK attack methodology — four-way handshake capture via targeted deauthentication, PMKID attacks (no client required), hcxdumptool / hcxpc..."
+    },
+    {
+      "name": "SnailSploit-offensive-wpa3-sae",
+      "source": "SnailSploit",
+      "description": "WPA3 / SAE (Simultaneous Authentication of Equals) attack methodology — transition-mode (mixed WPA2/WPA3) downgrade, Dragonblood side-channel attac..."
+    },
+    {
+      "name": "SnailSploit-offensive-wps",
+      "source": "SnailSploit",
+      "description": "WPS (Wi-Fi Protected Setup) PIN attack methodology — Pixie Dust offline attack against vulnerable chipsets (Ralink, Realtek, Broadcom, MediaTek), o..."
+    },
+    {
+      "name": "SnailSploit-offensive-xss",
+      "source": "SnailSploit",
+      "description": "Cross-Site Scripting testing checklist: stored/reflected/DOM/blind XSS discovery, polyglot payloads, CSP bypass, XSS filter bypass, event handler i..."
+    },
+    {
+      "name": "SnailSploit-offensive-xxe",
+      "source": "SnailSploit",
+      "description": "XML External Entity injection testing checklist: classic XXE, blind XXE (out-of-band), XXE via file upload (SVG/docx), XXE in SOAP/REST, error-base..."
+    },
+    {
+      "name": "SnailSploit-offensive-z-wave",
+      "source": "SnailSploit",
+      "description": "Z-Wave attack methodology — sniffing with Z-Force / EZ-Wave / RTL-SDR + ZniffMobile, S0 (legacy) network-key derivation flaw and key reuse, S2 (mod..."
+    },
+    {
+      "name": "SnailSploit-offensive-zigbee-thread-matter",
+      "source": "SnailSploit",
+      "description": "Zigbee, Thread, and Matter mesh-protocol attack methodology — IEEE 802.15.4 sniffing with TI CC2531 / CC2540 / Sonoff Zigbee Dongle E, KillerBee to..."
+    },
+    {
+      "name": "social",
+      "source": "social",
+      "description": "When the user wants organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to post, which format to favor, or from wh..."
+    },
+    {
+      "name": "stripe-connect-recommend",
+      "source": "stripe",
+      "description": "Use this skill when the user asks about Stripe Connect configuration, charge patterns, Dashboard access, or how to get started with Connect, is bui..."
+    },
+    {
+      "name": "stripe-connect-required-verification-information",
+      "source": "stripe",
+      "description": "Use this skill when the user asks what information a Stripe Connect connected account must provide for verification, onboarding, KYC, or account re..."
+    },
+    {
+      "name": "stripe-metronome",
+      "source": "stripe",
+      "description": "Guides Metronome usage-based billing integration decisions — event ingestion (single and batch, idempotency, billable metrics), contract design (ra..."
+    },
+    {
+      "name": "stripe-stripe-apps",
+      "source": "stripe",
+      "description": "Build, modify, or review Stripe Apps and extensions using the relevant documentation and reference guides."
+    },
+    {
+      "name": "stripe-stripe-best-practices",
+      "source": "stripe",
+      "description": "Guides Stripe integration decisions across development and test environment planning (separate sandboxes vs the shared test mode sandbox), API sele..."
+    },
+    {
+      "name": "stripe-stripe-bfcm-dashboard",
+      "source": "stripe",
+      "description": "Builds a Black Friday and Cyber Monday (BFCM) season dashboard of payments, customers, and recurring revenue from the connected Stripe MCP account,..."
+    },
+    {
+      "name": "stripe-stripe-directory",
+      "source": "stripe",
+      "description": "Identifies external providers, merchants, nonprofits, platforms, APIs, and software services, and resolves the documented way to engage them — to p..."
+    },
+    {
+      "name": "stripe-stripe-docs",
+      "source": "stripe",
+      "description": "Use when the user or agent needs to read, search, or look up Stripe documentation or API reference."
+    },
+    {
+      "name": "stripe-stripe-implementation-planner",
+      "source": "stripe",
+      "description": "Plans Stripe product selection and integration architecture for an initial Stripe setup or a material expansion of an existing setup."
+    },
+    {
+      "name": "stripe-stripe-pay",
+      "source": "stripe",
+      "description": "Helps users send funds to another Stripe business, transfer money to a Stripe Profile handle or network ID, or ask whether an agent can pay a Strip..."
+    },
+    {
+      "name": "stripe-stripe-projects",
+      "source": "stripe",
+      "description": "Use when the user wants to provision infrastructure or third-party services using Stripe Projects."
+    },
+    {
+      "name": "supabase-supabase",
+      "source": "supabase",
+      "description": "Use when doing ANY task involving Supabase."
+    },
+    {
+      "name": "supabase-supabase-postgres-best-practices",
+      "source": "supabase",
+      "description": "Postgres best practices maintained by Supabase, for Postgres running anywhere."
+    },
+    {
+      "name": "systematic-debugging",
+      "source": "systematic",
+      "description": "Investigate bugs, test failures, and unexpected behavior through root-cause analysis before proposing fixes."
+    },
+    {
+      "name": "tob-address-sanitizer",
+      "source": "tob",
+      "description": "Builds and runs code under AddressSanitizer to catch buffer overflows, use-after-free, and other memory errors during fuzzing or tests."
+    },
+    {
+      "name": "tob-adjudicate-regression",
+      "source": "tob",
+      "description": "Use when deciding whether source and live reproduction evidence establish a new regression or an exclusion."
+    },
+    {
+      "name": "tob-aflpp",
+      "source": "tob",
+      "description": "Sets up and runs AFL++ for multi-core fuzzing of C/C++ projects built with afl-clang-fast or afl-gcc-fast."
+    },
+    {
+      "name": "tob-agentic-actions-auditor",
+      "source": "tob",
+      "description": "Audits GitHub Actions workflows for security vulnerabilities in AI agent integrations including Claude Code Action, Gemini CLI, OpenAI Codex, and G..."
+    },
+    {
+      "name": "tob-algorand-vulnerability-scanner",
+      "source": "tob",
+      "description": "Scans Algorand smart contracts for 11 common vulnerabilities including rekeying attacks, unchecked transaction fees, missing field validations, and..."
+    },
+    {
+      "name": "tob-atheris",
+      "source": "tob",
+      "description": "Sets up and runs Atheris, the coverage-guided Python fuzzer built on libFuzzer."
+    },
+    {
+      "name": "tob-audit-augmentation",
+      "source": "tob",
+      "description": "Augments Trailmark code graphs with external audit findings from SARIF static analysis results, weAudit annotation files, and version-gated Trailma..."
+    },
+    {
+      "name": "tob-audit-context-building",
+      "source": "tob",
+      "description": "Understand a codebase before looking for bugs in it - what each function assumes, what it guarantees, and what it depends on elsewhere."
+    },
+    {
+      "name": "tob-audit-prep-assistant",
+      "source": "tob",
+      "description": "Prepares codebases for security review using Trail of Bits' checklist."
+    },
+    {
+      "name": "tob-burpsuite-project-parser",
+      "source": "tob",
+      "description": "Searches and explores Burp Suite project files (.burp) from the command line."
+    },
+    {
+      "name": "tob-c-review",
+      "source": "tob",
+      "description": "Performs comprehensive C/C++ security review for memory corruption, integer overflows, race conditions, and platform-specific vulnerabilities."
+    },
+    {
+      "name": "tob-cairo-vulnerability-scanner",
+      "source": "tob",
+      "description": "Scans Cairo/StarkNet smart contracts for 6 critical vulnerabilities including felt252 arithmetic overflow, L1-L2 messaging issues, address conversi..."
+    },
+    {
+      "name": "tob-cargo-fuzz",
+      "source": "tob",
+      "description": "Sets up and runs cargo-fuzz, the standard fuzzing tool for Cargo-based Rust projects."
+    },
+    {
+      "name": "tob-chrome-mcp-troubleshooting",
+      "source": "tob",
+      "description": "Diagnose and fix Claude in Chrome MCP extension connectivity issues."
+    },
+    {
+      "name": "tob-code-improver",
+      "source": "tob",
+      "description": "Runs an autonomous review-and-fix improvement loop over any code target — a skill, plugin, module, or directory — using a reviewer the user names: ..."
+    },
+    {
+      "name": "tob-code-maturity-assessor",
+      "source": "tob",
+      "description": "Systematic code maturity assessment using Trail of Bits' 9-category framework."
+    },
+    {
+      "name": "tob-codeql",
+      "source": "tob",
+      "description": "Scans a codebase for security vulnerabilities using CodeQL's interprocedural data flow and taint tracking analysis."
+    },
+    {
+      "name": "tob-constant-time-analysis",
+      "source": "tob",
+      "description": "Detects timing side-channel vulnerabilities in cryptographic code."
+    },
+    {
+      "name": "tob-constant-time-testing",
+      "source": "tob",
+      "description": "Measures timing side channels in cryptographic implementations by running them, using dudect for statistical analysis and Timecop over Valgrind for..."
+    },
+    {
+      "name": "tob-cosmos-vulnerability-scanner",
+      "source": "tob",
+      "description": "Scans Cosmos SDK blockchain modules and CosmWasm contracts for consensus-critical vulnerabilities — chain halts, fund loss, state divergence."
+    },
+    {
+      "name": "tob-coverage-analysis",
+      "source": "tob",
+      "description": "Measures and interprets what a fuzzing campaign actually reaches, using llvm-cov, lcov, or a fuzzer's own coverage output."
+    },
+    {
+      "name": "tob-crypto-protocol-diagram",
+      "source": "tob",
+      "description": "Extracts protocol message flow from source code, RFCs, academic papers, pseudocode, informal prose, ProVerif (.pv), or Tamarin (.spthy) models and ..."
+    },
+    {
+      "name": "tob-cvss-scoring",
+      "source": "tob",
+      "description": "Produces CVSS v4.0 vector strings from plain-text vulnerability descriptions by systematically evaluating base metrics."
+    },
+    {
+      "name": "tob-devcontainer-setup",
+      "source": "tob",
+      "description": "Creates devcontainers with Claude Code, language-specific tooling (Python/Node/Rust/Go), and persistent volumes."
+    },
+    {
+      "name": "tob-diagramming-code",
+      "source": "tob",
+      "description": "Generates Mermaid diagrams from Trailmark code graphs."
+    },
+    {
+      "name": "tob-differential-review",
+      "source": "tob",
+      "description": "Performs security-focused differential review of code changes."
+    },
+    {
+      "name": "tob-dimensional-analysis",
+      "source": "tob",
+      "description": "Audits code for unit and decimal-scaling bugs and annotates it with dimensional comments recording the units of each value."
+    },
+    {
+      "name": "tob-dwarf-expert",
+      "source": "tob",
+      "description": "Analyzes DWARF debug information in compiled binaries."
+    },
+    {
+      "name": "tob-entry-point-analyzer",
+      "source": "tob",
+      "description": "Analyzes smart contract codebases to identify state-changing entry points for security auditing."
+    },
+    {
+      "name": "tob-firebase-apk-scanner",
+      "source": "tob",
+      "description": "Scans Android APKs for Firebase security misconfigurations including open databases, storage buckets, authentication issues, and exposed cloud func..."
+    },
+    {
+      "name": "tob-fp-check",
+      "source": "tob",
+      "description": "Systematically verifies suspected security bugs to eliminate false positives, producing a TRUE POSITIVE or FALSE POSITIVE verdict with documented e..."
+    },
+    {
+      "name": "tob-fuzzing-dictionary",
+      "source": "tob",
+      "description": "Builds and applies fuzzing dictionaries so a fuzzer can produce the keywords, magic bytes, and tokens a target expects."
+    },
+    {
+      "name": "tob-fuzzing-obstacles",
+      "source": "tob",
+      "description": "Patches past the barriers that stop a fuzzer making progress — checksum and hash verification, magic-value validation, time-based seeds, and other ..."
+    },
+    {
+      "name": "tob-genotoxic",
+      "source": "tob",
+      "description": "Graph-informed mutation testing triage."
+    },
+    {
+      "name": "tob-gh-cli",
+      "source": "tob",
+      "description": "Intercepts GitHub URL fetches and redirects to the authenticated `gh` CLI."
+    },
+    {
+      "name": "tob-github-triage",
+      "source": "tob",
+      "description": "Triages a repository's open GitHub issues and pull requests via the gh CLI."
+    },
+    {
+      "name": "tob-goal-prompt",
+      "source": "tob",
+      "description": "Drafts copy-paste-ready /goal commands for goal mode in Claude Code and Codex."
+    },
+    {
+      "name": "tob-graph-evolution",
+      "source": "tob",
+      "description": "Compares Trailmark code graphs at two source code snapshots (git commits, tags, or directories) to surface security-relevant structural changes."
+    },
+    {
+      "name": "tob-guidelines-advisor",
+      "source": "tob",
+      "description": "Smart contract development advisor based on Trail of Bits' best practices."
+    },
+    {
+      "name": "tob-harness-writing",
+      "source": "tob",
+      "description": "Designs and improves fuzzing harnesses for C/C++ and Rust."
+    },
+    {
+      "name": "tob-hunt-regressions",
+      "source": "tob",
+      "description": "Use when discovering possible regressions from a pinned change and its callers before reproduction."
+    },
+    {
+      "name": "tob-implement-patch",
+      "source": "tob",
+      "description": "Use when a confirmed local bug needs an invariant-level fix, variant search, tests, and one local commit."
+    },
+    {
+      "name": "tob-interpreting-culture-index",
+      "source": "tob",
+      "description": "Interprets Culture Index (CI) surveys, behavioral profiles, and personality assessment data."
+    },
+    {
+      "name": "tob-let-fate-decide",
+      "source": "tob",
+      "description": "Draws the 12 Houses of the Zodiac Tarot spread to inject entropy into planning when prompts are vague, ambiguous, or casually delegated."
+    },
+    {
+      "name": "tob-libafl",
+      "source": "tob",
+      "description": "Builds custom fuzzers with LibAFL, the modular Rust fuzzing library."
+    },
+    {
+      "name": "tob-libfuzzer",
+      "source": "tob",
+      "description": "Sets up and runs libFuzzer, the coverage-guided fuzzer built into LLVM, on C/C++ code that compiles with Clang."
+    },
+    {
+      "name": "tob-mermaid-to-proverif",
+      "source": "tob",
+      "description": "Translates Mermaid sequenceDiagrams describing cryptographic protocols into ProVerif formal verification models (.pv files)."
+    },
+    {
+      "name": "tob-modern-cpp",
+      "source": "tob",
+      "description": "Guides C++ code toward modern idioms (C++20/23/26)."
+    },
+    {
+      "name": "tob-modern-python",
+      "source": "tob",
+      "description": "Configures Python projects with modern tooling (uv, ruff, ty)."
+    },
+    {
+      "name": "tob-mutation-testing",
+      "source": "tob",
+      "description": "Configures mewt or muton campaigns, analyzes surviving mutants, and investigates bugs exposed by testing gaps."
+    },
+    {
+      "name": "tob-open-sourcing",
+      "source": "tob",
+      "description": "This skill should be used when the user asks to \"open source this project\", \"prepare this repository for public release\", \"make this repo public\", ..."
+    },
+    {
+      "name": "tob-ossfuzz",
+      "source": "tob",
+      "description": "Enrolls a project in OSS-Fuzz, Google's free continuous fuzzing service for open source, and drives it locally."
+    },
+    {
+      "name": "tob-patching-bugs",
+      "source": "tob",
+      "description": "Use when a known bug or falsifiable bug hypothesis in a local codebase needs a patch commit and reviewable proof report."
+    },
+    {
+      "name": "tob-post-patch-validation",
+      "source": "tob",
+      "description": "Validates security patches with reproducible baseline-versus-patched evidence, including original exploits, root-cause variants, behavior preservat..."
+    },
+    {
+      "name": "tob-pr-improver",
+      "source": "tob",
+      "description": "Runs an autonomous review-and-fix improvement loop over the current branch's changes until a PR review comes back clean, scoped mechanically to the..."
+    },
+    {
+      "name": "tob-prepare-regression",
+      "source": "tob",
+      "description": "Use when pinning before/after sources and collecting PR or commit context for a regression investigation."
+    },
+    {
+      "name": "tob-property-based-testing",
+      "source": "tob",
+      "description": "Writes, reviews, and debugs property-based tests — Hypothesis, fast-check, proptest, jqwik, rapid, and Echidna or Medusa for Solidity invariants."
+    },
+    {
+      "name": "tob-prove-patch",
+      "source": "tob",
+      "description": "Use when a local security patch commit needs independent scoped and three-arm proof."
+    },
+    {
+      "name": "tob-regression-hunt",
+      "source": "tob",
+      "description": "Use when investigating regressions in PRs or commits, coordinating a regression campaign, or resuming saved progress."
+    },
+    {
+      "name": "tob-replay-regression",
+      "source": "tob",
+      "description": "Use when independently verifying a supplied PoC against fresh live before/after deployments."
+    },
+    {
+      "name": "tob-report-regressions",
+      "source": "tob",
+      "description": "Use when assembling or refreshing an evidence-linked regression report from saved campaign decisions."
+    },
+    {
+      "name": "tob-reproduce-bug",
+      "source": "tob",
+      "description": "Use when a named runtime or compiler bug in a local repository needs independent reproduction."
+    },
+    {
+      "name": "tob-reproduce-regression",
+      "source": "tob",
+      "description": "Use when deploying before/after systems and building a live-system PoC for a regression candidate."
+    },
+    {
+      "name": "tob-review-walkthrough",
+      "source": "tob",
+      "description": "Generates an interactive HTML walkthrough for reviewing code changes."
+    },
+    {
+      "name": "tob-rust-review",
+      "source": "tob",
+      "description": "Performs comprehensive Rust security review for safe/unsafe boundary issues, memory safety in unsafe blocks, concurrency hazards, panic-induced DoS..."
+    },
+    {
+      "name": "tob-ruzzy",
+      "source": "tob",
+      "description": "Sets up and runs Ruzzy, Trail of Bits' coverage-guided Ruby fuzzer and the only production-ready one for the language."
+    },
+    {
+      "name": "tob-sarif-parsing",
+      "source": "tob",
+      "description": "Parses and processes SARIF files from static analysis tools like CodeQL, Semgrep, or other scanners."
+    },
+    {
+      "name": "tob-second-opinion",
+      "source": "tob",
+      "description": "Gets independent code reviews from Codex or Antigravity for uncommitted changes, branch diffs, and commits."
+    },
+    {
+      "name": "tob-secure-workflow-guide",
+      "source": "tob",
+      "description": "Guides through Trail of Bits' 5-step secure development workflow."
+    },
+    {
+      "name": "tob-semgrep",
+      "source": "tob",
+      "description": "Runs a Semgrep security scan over a codebase: detects languages, selects rulesets, presents the plan for explicit approval, then runs every approve..."
+    },
+    {
+      "name": "tob-semgrep-rule-creator",
+      "source": "tob",
+      "description": "Creates custom Semgrep rules for detecting security vulnerabilities, bug patterns, and code patterns."
+    },
+    {
+      "name": "tob-semgrep-rule-variant-creator",
+      "source": "tob",
+      "description": "Creates language variants of existing Semgrep rules."
+    },
+    {
+      "name": "tob-sharp-edges",
+      "source": "tob",
+      "description": "Identifies error-prone APIs, dangerous configurations, and footgun designs that enable security mistakes."
+    },
+    {
+      "name": "tob-skill-improver",
+      "source": "tob",
+      "description": "Runs an autonomous review-and-fix improvement loop over a Claude Code skill until a review comes back clean, with a cross-round findings ledger, es..."
+    },
+    {
+      "name": "tob-slicing-code-context",
+      "source": "tob",
+      "description": "Selects bounded, graph-informed source slices with Trailmark and delegates focused code analysis or patch-proposal work to a smaller subagent."
+    },
+    {
+      "name": "tob-solana-vulnerability-scanner",
+      "source": "tob",
+      "description": "Scans Solana programs for 6 critical vulnerabilities including arbitrary CPI, improper PDA validation, missing signer/ownership checks, and sysvar ..."
+    },
+    {
+      "name": "tob-spec-to-code-compliance",
+      "source": "tob",
+      "description": "Check code against the documentation that specifies it - which requirements hold, which the code contradicts, which are absent, and what the code d..."
+    },
+    {
+      "name": "tob-substrate-vulnerability-scanner",
+      "source": "tob",
+      "description": "Scans Substrate/Polkadot pallets for 7 critical vulnerabilities including arithmetic overflow, panic DoS, incorrect weights, and bad origin checks."
+    },
+    {
+      "name": "tob-supply-chain-risk-auditor",
+      "source": "tob",
+      "description": "Audits a project's dependencies for supply-chain risk: version-matched advisories for direct dependencies and the full lockfile tree, abandoned or ..."
+    },
+    {
+      "name": "tob-taint-trace",
+      "source": "tob",
+      "description": "Improves taint-analysis coverage and precision by using Trailmark graphs to repair native source, sink, sanitizer, propagation, and type models, th..."
+    },
+    {
+      "name": "tob-testing-handbook-generator",
+      "source": "tob",
+      "description": "Generates Claude Code skills from the Trail of Bits Testing Handbook (appsec.guide), analyzing handbook pages and emitting SKILL.md files with the ..."
+    },
+    {
+      "name": "tob-token-integration-analyzer",
+      "source": "tob",
+      "description": "Token integration and implementation analyzer based on Trail of Bits' token integration checklist."
+    },
+    {
+      "name": "tob-ton-vulnerability-scanner",
+      "source": "tob",
+      "description": "Scans TON (The Open Network) smart contracts for 3 critical vulnerabilities including integer-as-boolean misuse, fake Jetton contracts, and forward..."
+    },
+    {
+      "name": "tob-trailmark",
+      "source": "tob",
+      "description": "Builds and queries multi-language source and binary code graphs for security analysis."
+    },
+    {
+      "name": "tob-trailmark-finding-triage",
+      "source": "tob",
+      "description": "Performs graph-assisted triage of a single security finding, SARIF result, weAudit annotation, suspicious function, or report excerpt using Trailma..."
+    },
+    {
+      "name": "tob-trailmark-review-gate",
+      "source": "tob",
+      "description": "Runs a Trailmark structural review gate over a branch, pull request, fix commit, release diff, or git ref range to detect new entrypoints, new tain..."
+    },
+    {
+      "name": "tob-trailmark-structural",
+      "source": "tob",
+      "description": "Runs full Trailmark structural analysis by building a graph, running `preanalysis()`, and reporting hotspots, taint, blast radius, privilege bounda..."
+    },
+    {
+      "name": "tob-trailmark-summary",
+      "source": "tob",
+      "description": "Runs a Trailmark summary analysis on a codebase."
+    },
+    {
+      "name": "tob-trailmark-variant-neighborhood",
+      "source": "tob",
+      "description": "Expands one confirmed or suspected vulnerability into a Trailmark graph neighborhood of variant candidates by finding sibling functions, shared cal..."
+    },
+    {
+      "name": "tob-validate-bug",
+      "source": "tob",
+      "description": "Use when a bug PoC package needs an independent rerun and judgment before patching."
+    },
+    {
+      "name": "tob-variant-analysis",
+      "source": "tob",
+      "description": "Hunts for the other instances of a bug already found — the variants of one root cause across a codebase."
+    },
+    {
+      "name": "tob-vector-forge",
+      "source": "tob",
+      "description": "Mutation-driven test vector generation."
+    },
+    {
+      "name": "tob-vulnerability-triage-brocards",
+      "source": "tob",
+      "description": "This skill should be used when the user asks to \"triage a vulnerability report\", \"assess a CVE\", \"evaluate a bug bounty submission\", \"decide if a f..."
+    },
+    {
+      "name": "tob-writing-lean-proofs",
+      "source": "tob",
+      "description": "Writes and reviews structured Lean 4 proofs and designs Lean libraries following Mathlib conventions."
+    },
+    {
+      "name": "tob-wycheproof",
+      "source": "tob",
+      "description": "Validates cryptographic implementations against Project Wycheproof's test vectors, which encode known attacks and edge cases across AES, RSA, ECDSA..."
+    },
+    {
+      "name": "tob-yara-rule-authoring",
+      "source": "tob",
+      "description": "Guides authoring of high-quality YARA-X detection rules for malware identification."
+    },
+    {
+      "name": "tob-zeroize-audit",
+      "source": "tob",
+      "description": "Detects missing zeroization of sensitive data in source code and identifies zeroization removed by compiler optimizations, with assembly-level anal..."
+    },
+    {
+      "name": "vercel-composition-patterns",
+      "source": "vercel",
+      "description": "React composition patterns that scale."
+    },
+    {
+      "name": "vercel-deploy-to-vercel",
+      "source": "vercel",
+      "description": "Deploy applications and websites to Vercel."
+    },
+    {
+      "name": "vercel-react-best-practices",
+      "source": "vercel",
+      "description": "React and Next.js performance optimization guidelines from Vercel Engineering."
+    },
+    {
+      "name": "vercel-react-native-skills",
+      "source": "vercel",
+      "description": "React Native and Expo best practices for building performant mobile apps."
+    },
+    {
+      "name": "vercel-react-view-transitions",
+      "source": "vercel",
+      "description": "Guide for implementing smooth, native-feeling animations using React's View Transition API (`<ViewTransition>` component, `addTransitionType`, and ..."
+    },
+    {
+      "name": "vercel-vercel-cli-with-tokens",
+      "source": "vercel",
+      "description": "Deploy and manage projects on Vercel using token-based authentication."
+    },
+    {
+      "name": "vercel-vercel-optimize",
+      "source": "vercel",
+      "description": "Use for Vercel cost and performance optimization on deployed projects, especially Next.js, SvelteKit, Nuxt, and limited Astro apps."
+    },
+    {
+      "name": "vercel-web-design-guidelines",
+      "source": "vercel",
+      "description": "Review UI code for Web Interface Guidelines compliance."
+    },
+    {
+      "name": "vercel-writing-guidelines",
+      "source": "vercel",
+      "description": "Review docs/prose for Writing Guidelines compliance."
+    },
+    {
+      "name": "video",
+      "source": "video",
+      "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or ..."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "stableId": "mf-ref-0554",
+  "originalRegistryId": "skill-1795954540224-2ae39d",
+  "name": "azure-verified-modules",
+  "folderName": "flitzrrr--azure-verified-modules",
+  "category": "production-instructions",
+  "purpose": "Azure Verified Modules (AVM) requirements and best practices for developing certified Azure Terraform modules. Use when creating or reviewing Azure modules that need AVM certification.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "hashicorp/agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/hashicorp-skills/plugins/terraform/skills/azure-verified-modules",
+  "author": "HashiCorp",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MPL-2.0",
+  "licenseClass": "weak-copyleft-file-level",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Mozilla Public License 2.0 permits unmodified file-level redistribution alongside MIT software when attribution and source notices are preserved.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Azure Verified Modules (AVM) Requirements",
+    "Table of Contents",
+    "Module Cross-Referencing",
+    "Azure Provider Requirements",
+    "Code Style Standards",
+    "Lower snake_casing",
+    "Resource & Data Source Ordering",
+    "Count & for_each Usage",
+    "Resource & Data Block Internal Ordering",
+    "Module Block Ordering"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

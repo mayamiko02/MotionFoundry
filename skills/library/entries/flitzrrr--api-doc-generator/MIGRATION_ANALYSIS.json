@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0299",
+  "originalRegistryId": "skill-1795954540014-35b9fd",
+  "name": "api-doc-generator",
+  "folderName": "flitzrrr--api-doc-generator",
+  "category": "agent-skill",
+  "purpose": "Generate API documentation from source code, supporting REST APIs, GraphQL, and various documentation formats.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "JackyST0/awesome-agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/JackyST0-awesome-agent-skills/examples/api-doc-generator",
+  "author": "JackyST0",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "CC0-1.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "API Doc Generator",
+    "When to Use",
+    "Instructions",
+    "\u5206\u6790\u6b65\u9aa4 / Analysis Steps",
+    "\u6587\u6863\u5185\u5bb9 / Documentation Content",
+    "\u8f93\u51fa\u683c\u5f0f / Output Formats",
+    "\u6807\u51c6\u6a21\u677f / Standard Template",
+    "API \u6587\u6863 / API Documentation",
+    "\u7aef\u70b9\u6982\u89c8 / Endpoint Overview",
+    "\u8be6\u7ec6\u8bf4\u660e / Details"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

@@ -1,0 +1,279 @@
+name: "Weekly Skill Auto-Discovery"
+
+on:
+  schedule:
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+jobs:
+  discover-and-add:
+    name: Discover and Add Skills
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          submodules: recursive
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: "22"
+
+      - name: Discover trending skill repos
+        id: discover
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "Searching for trending agent skill repos..."
+          EXISTING=$(git submodule status | awk '{print $2}' | xargs -I{} basename {} | sort)
+          echo "existing<<EOF" >> $GITHUB_OUTPUT
+          echo "$EXISTING" >> $GITHUB_OUTPUT
+          echo "EOF" >> $GITHUB_OUTPUT
+
+          TRENDING=$(gh api "search/repositories?q=SKILL.md+in:path+pushed:>$(date -d '7 days ago' +%Y-%m-%d)&sort=stars&per_page=20" \
+            --jq '[.items[] | select(.stargazers_count > 50) | {name: .full_name, stars: .stargazers_count, url: .html_url, desc: .description}]' 2>/dev/null || echo "[]")
+
+          TOP=$(gh api "search/repositories?q=agent+skills+in:name+topic:agent-skills&sort=stars&per_page=20" \
+            --jq '[.items[] | select(.stargazers_count > 100) | {name: .full_name, stars: .stargazers_count, url: .html_url, desc: .description}]' 2>/dev/null || echo "[]")
+
+          echo "$TRENDING" "$TOP" | jq -s 'add | unique_by(.name) | sort_by(-.stars) | .[0:10]' > /tmp/candidates.json
+          cat /tmp/candidates.json
+          echo "candidates_file=/tmp/candidates.json" >> $GITHUB_OUTPUT
+
+      - name: Evaluate and scan candidates
+        id: evaluate
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ADDED=""
+          REPORT=""
+          SCANNED=0
+          ACCEPTED=0
+
+          while IFS= read -r repo_name; do
+            [ -z "$repo_name" ] && continue
+
+            echo "Evaluating: $repo_name"
+
+            BASENAME=$(echo "$repo_name" | tr '/' '-')
+            if git submodule status | grep -q "$BASENAME"; then
+              echo "  Already exists, skipping"
+              continue
+            fi
+
+            SKILL_COUNT=$(gh api "search/code?q=filename:SKILL.md+repo:$repo_name" --jq '.total_count' 2>/dev/null || echo "0")
+            if [ "$SKILL_COUNT" -lt 3 ]; then
+              echo "  Only $SKILL_COUNT SKILL.md files (min 3), skipping"
+              REPORT="${REPORT}\n| SKIP | [$repo_name](https://github.com/$repo_name) | - | $SKILL_COUNT | - | Below skill count (min 3) |"
+              continue
+            fi
+
+            STARS=$(gh api "repos/$repo_name" --jq '.stargazers_count' 2>/dev/null || echo "0")
+            LICENSE=$(gh api "repos/$repo_name" --jq '.license.spdx_id // "No license"' 2>/dev/null || echo "Unknown")
+
+            if [ "$STARS" -lt 50 ]; then
+              echo "  Only $STARS stars (min 50), skipping"
+              REPORT="${REPORT}\n| SKIP | [$repo_name](https://github.com/$repo_name) | $STARS | $SKILL_COUNT | $LICENSE | Below star threshold (min 50) |"
+              continue
+            fi
+
+            SCANNED=$((SCANNED + 1))
+            echo "  Security scanning..."
+
+            TMPDIR=$(mktemp -d)
+            git clone --depth 1 "https://github.com/$repo_name.git" "$TMPDIR/$BASENAME" 2>/dev/null
+
+            SCAN_PASS=true
+            SCAN_NOTES=""
+
+            OBFUSCATED=$(grep -rl "eval\|exec\|__import__\|subprocess\.call\|os\.system" "$TMPDIR/$BASENAME" --include="*.py" --include="*.js" 2>/dev/null | wc -l)
+            if [ "$OBFUSCATED" -gt 3 ]; then
+              SCAN_PASS=false
+              SCAN_NOTES="${SCAN_NOTES}$OBFUSCATED files with suspicious code. "
+            fi
+
+            CREDS=$(grep -rl "password\|api_key\|secret_key\|private_key" "$TMPDIR/$BASENAME" --include="*.json" --include="*.env" 2>/dev/null | wc -l)
+            if [ "$CREDS" -gt 0 ]; then
+              SCAN_PASS=false
+              SCAN_NOTES="${SCAN_NOTES}$CREDS files with credential patterns. "
+            fi
+
+            EXEC_COUNT=$(find "$TMPDIR/$BASENAME" -type f -executable ! -name "*.sh" ! -path "*/.git/*" | wc -l)
+            if [ "$EXEC_COUNT" -gt 5 ]; then
+              SCAN_NOTES="${SCAN_NOTES}$EXEC_COUNT executable files. "
+            fi
+
+            TOTAL_FILES=$(find "$TMPDIR/$BASENAME" -type f ! -path "*/.git/*" | wc -l)
+            MD_FILES=$(find "$TMPDIR/$BASENAME" -name "*.md" ! -path "*/.git/*" | wc -l)
+            MD_RATIO=0
+            if [ "$TOTAL_FILES" -gt 0 ]; then
+              MD_RATIO=$((MD_FILES * 100 / TOTAL_FILES))
+            fi
+
+            rm -rf "$TMPDIR"
+
+            if [ "$SCAN_PASS" = false ]; then
+              echo "  FAILED security scan: $SCAN_NOTES"
+              REPORT="${REPORT}\n| FAIL | [$repo_name](https://github.com/$repo_name) | $STARS | $SKILL_COUNT | $LICENSE | Scan failed: $SCAN_NOTES |"
+              continue
+            fi
+
+            if [ "$MD_RATIO" -lt 30 ]; then
+              echo "  Markdown ratio too low ($MD_RATIO%%, min 30%%), skipping"
+              REPORT="${REPORT}\n| SKIP | [$repo_name](https://github.com/$repo_name) | $STARS | $SKILL_COUNT | $LICENSE | Markdown ratio $MD_RATIO%% (min 30%%) |"
+              continue
+            fi
+
+            echo "  PASSED ($STARS stars, $SKILL_COUNT skills, $LICENSE, $MD_RATIO%% markdown)"
+            ACCEPTED=$((ACCEPTED + 1))
+
+            git submodule add "https://github.com/$repo_name.git" "vendor/$BASENAME" 2>/dev/null || true
+
+            ADDED="${ADDED}${repo_name} "
+            REPORT="${REPORT}\n| ADDED | [$repo_name](https://github.com/$repo_name) | $STARS | $SKILL_COUNT | $LICENSE | Passed (${MD_RATIO}%% markdown) |"
+
+          done < <(jq -r '.[].name' /tmp/candidates.json 2>/dev/null)
+
+          echo "added=$ADDED" >> $GITHUB_OUTPUT
+          echo "scanned=$SCANNED" >> $GITHUB_OUTPUT
+          echo "accepted=$ACCEPTED" >> $GITHUB_OUTPUT
+          echo "report<<EOF" >> $GITHUB_OUTPUT
+          echo -e "$REPORT" >> $GITHUB_OUTPUT
+          echo "EOF" >> $GITHUB_OUTPUT
+
+      - name: Sync documentation
+        run: node bin/sync-docs.js
+
+      - name: Commit new sources
+        if: steps.evaluate.outputs.accepted != '0'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "feat(auto): add ${{ steps.evaluate.outputs.accepted }} new skill source(s)
+
+          Auto-discovered and security-scanned by weekly pipeline.
+          Sources added: ${{ steps.evaluate.outputs.added }}" || exit 0
+          git pull --rebase origin main
+          git push origin main
+
+      - name: Rebuild symlinks and catalog
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          node bin/rebuild-symlinks.js
+          node bin/sync-docs.js
+          node bin/build-catalog.js
+          git add -A skills/ docs/ README.md AGENTS.md CLAUDE.md .cursorrules CHEATSHEET.md .lovable .github/copilot-instructions.md 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "docs: update skill catalog and docs [$(date +%Y-%m-%d)]"
+          git pull --rebase origin main
+          git push origin main || true
+
+      - name: Update Wiki
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          WIKI_DIR=$(mktemp -d)
+          git clone "https://x-access-token:${GH_TOKEN}@github.com/flitzrrr/agent-skills.wiki.git" "$WIKI_DIR"
+
+          node -e "
+          const fs = require('fs');
+          const path = require('path');
+          const catalog = JSON.parse(fs.readFileSync('docs/catalog.json', 'utf8'));
+          const grouped = {};
+          catalog.skills.forEach(s => (grouped[s.source] = grouped[s.source] || []).push(s));
+          const sources = Object.entries(grouped).sort((a, b) => b[1].length - a[1].length);
+
+          let md = '# Skills Catalog\n\n';
+          md += '> Last updated: ' + catalog.generated.split('T')[0] + ' | **' + catalog.total + ' skills** across **' + sources.length + ' sources**\n\n';
+          md += 'The full searchable catalog with copy-to-clipboard is on the [GitHub Pages site](https://flitzrrr.github.io/agent-skills/#catalog).\n\n';
+          md += '## Skills by Source\n\n';
+
+          for (const [source, skills] of sources) {
+            md += '### ' + source + ' (' + skills.length + ' skills)\n\n';
+            md += '| Skill | Description |\n|-------|-------------|\n';
+            skills.forEach(s => { md += '| \`' + s.name + '\` | ' + (s.description || '--') + ' |\n'; });
+            md += '\n';
+          }
+
+          fs.writeFileSync(path.join('$WIKI_DIR', 'Skills-Catalog.md'), md);
+
+          const homePath = path.join('$WIKI_DIR', 'Home.md');
+          if (fs.existsSync(homePath)) {
+            let home = fs.readFileSync(homePath, 'utf8');
+            home = home.replace(/\b\d{2,4}\+?\s+skills\b/gi, catalog.total + '+ skills');
+            fs.writeFileSync(homePath, home);
+          }
+          "
+
+          cd "$WIKI_DIR"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Wiki is already up to date."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git commit -m "docs: update skill catalog [$(date +%Y-%m-%d)]"
+            git push origin master
+            echo "Wiki updated."
+          fi
+          rm -rf "$WIKI_DIR"
+
+      - name: Bump npm version
+        if: steps.evaluate.outputs.accepted != '0'
+        run: |
+          npm version patch --no-git-tag-version
+          VERSION=$(node -p "require('./package.json').version")
+          git add package.json
+          git commit -m "chore: release v$VERSION"
+          git tag "v$VERSION"
+          git pull --rebase origin main
+          git push origin main --tags
+
+      - name: Create report issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SCANNED: ${{ steps.evaluate.outputs.scanned || '0' }}
+          ACCEPTED: ${{ steps.evaluate.outputs.accepted || '0' }}
+          EVAL_REPORT: ${{ steps.evaluate.outputs.report }}
+        run: |
+          TITLE="Weekly Skill Discovery Report - $(date +%Y-%m-%d)"
+          cat > /tmp/issue_body.md <<EOF
+          ## Skill Discovery Report
+
+          | Metric | Value |
+          |--------|-------|
+          | Scanned | ${SCANNED} candidates |
+          | Accepted | ${ACCEPTED} new sources |
+
+          ### Evaluation Details
+
+          | Status | Repo | Stars | Skills | License | Notes |
+          |--------|------|-------|--------|---------|-------|
+          ${EVAL_REPORT}
+
+          ### Quality Gates
+
+          | Gate | Threshold |
+          |------|-----------|
+          | Minimum stars | 50 |
+          | Minimum SKILL.md files | 3 |
+          | Minimum markdown ratio | 30% |
+          | No obfuscated code | eval/exec/subprocess |
+          | No hardcoded credentials | passwords, API keys |
+          | Executable file limit | max 5 |
+          EOF
+
+          gh issue create --title "$TITLE" --body-file /tmp/issue_body.md --label "automation" || echo "Issue creation failed (non-fatal)"

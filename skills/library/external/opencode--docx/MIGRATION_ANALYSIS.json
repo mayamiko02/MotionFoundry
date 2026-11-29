@@ -1,0 +1,68 @@
+{
+  "stableId": "mf-ref-0048",
+  "originalRegistryId": "skill-1795954367110-2c1491",
+  "name": "docx",
+  "folderName": "opencode--docx",
+  "category": "documentation",
+  "purpose": "Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction. When OpenCode needs to work with professional documents (.docx files) for: (1) Creating new documents, (2) Modifyin",
+  "sourceRepository": "Castlebin/awesome-opencode-skills",
+  "upstreamOriginRepository": "Castlebin/awesome-opencode-skills",
+  "sourceUrl": "https://github.com/Castlebin/awesome-opencode-skills/tree/HEAD/document-skills/docx",
+  "author": "Anthropic, PBC (via Castlebin/awesome-opencode-skills)",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Anthropic-Proprietary-2025",
+  "licenseClass": "proprietary-restricted",
+  "migrationDisposition": "external_reference_restricted",
+  "dispositionReason": "Skill directory contains LICENSE.txt stating '\u00a9 2025 Anthropic, PBC. All rights reserved' governed by Anthropic Terms. Excluded from public redistribution; note that Apache-2.0 licensed equivalents (`flitzrrr--docx`, `flitzrrr--pdf`, `flitzrrr--pptx`, `flitzrrr--xlsx`) ARE included.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source document file or structured text/tabular content"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Formatted document/presentation/spreadsheet artifact"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "DOCX creation, editing, and analysis",
+    "Overview",
+    "Workflow Decision Tree",
+    "Reading/Analyzing Content",
+    "Creating New Document",
+    "Editing Existing Document",
+    "Reading and analyzing content",
+    "Text extraction",
+    "Convert document to markdown with tracked changes",
+    "Options: --track-changes=accept/reject/all"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: documentation",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`.",
+    "Source files excluded from public repository due to licence terms; linked to upstream URL."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": {
+    "baseSlug": "docx",
+    "isDuplicateSlug": true,
+    "canonicalFolderName": "flitzrrr--docx",
+    "role": "namespaced_variant",
+    "peerFolderNames": [
+      "flitzrrr--docx"
+    ]
+  }
+}

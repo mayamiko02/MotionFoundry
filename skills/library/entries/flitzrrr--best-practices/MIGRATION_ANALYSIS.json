@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0307",
+  "originalRegistryId": "skill-1795954540016-203679",
+  "name": "best-practices",
+  "folderName": "flitzrrr--best-practices",
+  "category": "production-instructions",
+  "purpose": "Transforms vague prompts into optimized Claude Code prompts. Adds verification, specific context, constraints, and proper phasing. Invoke with /best-practices.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "MoizIbnYousaf/Ai-Agent-Skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/MoizIbnYousaf-Ai-Agent-Skills/skills/best-practices",
+  "author": "Moiz Ibn Yousaf",
+  "version": "4.1.0",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Best Practices \u2014 Prompt Transformer",
+    "Start Here",
+    "If \"Transform directly\"",
+    "If \"Build context first\"",
+    "What Each Agent Returns",
+    "After Agents Return",
+    "Agent Definitions",
+    "Transformation Workflow",
+    "The 5 Transformation Principles",
+    "1. Add Verification (Highest Priority)"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

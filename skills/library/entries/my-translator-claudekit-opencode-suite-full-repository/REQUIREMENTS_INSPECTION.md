@@ -1,0 +1,233 @@
+# Skill Inspection Report: My Translator + ClaudeKit/OpenCode Suite (Full Repository)
+
+> **Safety Notice:** MotionFoundry never executes downloaded or imported scripts automatically. Review all files and dependencies below before running any external code.
+
+## Registry Metadata
+- **Skill Name:** My Translator + ClaudeKit/OpenCode Suite (Full Repository)
+- **Category:** github-repo
+- **Original GitHub Repository:** phuc-nt/my-translator
+- **Source URL:** https://github.com/phuc-nt/my-translator
+- **Installation Date:** 2026-11-29T12:12:49.444Z
+- **Licence:** MIT
+- **Installation Status:** inspected
+
+## Detected Requirements & Environment
+- **Detected Runtimes / Hosts:** Node.js, Python, Rust / Cargo
+- **Total Inspected Files:** 1188
+
+### Dependencies
+- `npm:@opencode-ai/plugin@>=0.1.0`
+- `pip:pyyaml>=6.0`
+- `npm:@tauri-apps/plugin-process@^2.3.1`
+- `npm:@tauri-apps/plugin-updater@^2.10.0`
+- `npm:@tauri-apps/cli@^2`
+- `crate:tauri`
+- `crate:tauri-plugin-opener`
+- `crate:serde`
+- `crate:serde_json`
+- `crate:dirs`
+- `crate:chrono`
+- `crate:cpal`
+- `crate:reqwest`
+- `crate:uuid`
+- `crate:base64`
+- `crate:tokio-tungstenite`
+- `crate:futures-util`
+- `crate:http`
+- `crate:sha2`
+- `crate:hex`
+- `crate:rand`
+- `crate:tokio`
+- `crate:rubato`
+- `crate:sherpa-onnx`
+- `crate:tauri-plugin-dialog`
+- `crate:tar`
+- `crate:bzip2`
+
+### Unexecuted Scripts & Build Files
+- `.opencode/plugin/lib/ck-config-utils.cjs` *(not executed)*
+- `.opencode/plugin/lib/colors.cjs` *(not executed)*
+- `.opencode/plugin/lib/context-builder.cjs` *(not executed)*
+- `.opencode/plugin/lib/privacy-checker.cjs` *(not executed)*
+- `.opencode/plugin/lib/project-detector.cjs` *(not executed)*
+- `.opencode/plugin/lib/scout-checker.cjs` *(not executed)*
+- `.opencode/plugin/scout-block/broad-pattern-detector.cjs` *(not executed)*
+- `.opencode/plugin/scout-block/error-formatter.cjs` *(not executed)*
+- `.opencode/plugin/scout-block/path-extractor.cjs` *(not executed)*
+- `.opencode/plugin/scout-block/pattern-matcher.cjs` *(not executed)*
+- `.opencode/plugin/scout-block/tests/test-broad-pattern-detector.cjs` *(not executed)*
+- `.opencode/plugin/scout-block/tests/test-build-command-allowlist.cjs` *(not executed)*
+- `.opencode/plugin/scout-block/tests/test-error-formatter.cjs` *(not executed)*
+- `.opencode/plugin/scout-block/tests/test-full-flow-edge-cases.cjs` *(not executed)*
+- `.opencode/plugin/scout-block/tests/test-monorepo-scenarios.cjs` *(not executed)*
+- `.opencode/plugin/scout-block/tests/test-path-extractor.cjs` *(not executed)*
+- `.opencode/plugin/scout-block/tests/test-pattern-matcher.cjs` *(not executed)*
+- `.opencode/plugin/scout-block/vendor/ignore.cjs` *(not executed)*
+- `.opencode/scripts/resolve_env.py` *(not executed)*
+- `.opencode/scripts/scan_commands.py` *(not executed)*
+- `.opencode/scripts/scan_skills.py` *(not executed)*
+- `.opencode/scripts/set-active-plan.cjs` *(not executed)*
+- `.opencode/scripts/validate-docs.cjs` *(not executed)*
+- `.opencode/scripts/win_compat.py` *(not executed)*
+- `.opencode/scripts/worktree.cjs` *(not executed)*
+- `.opencode/scripts/worktree.test.cjs` *(not executed)*
+- `.opencode/skills/ai-artist/scripts/core.py` *(not executed)*
+- `.opencode/skills/ai-artist/scripts/extract_prompts.py` *(not executed)*
+- `.opencode/skills/ai-artist/scripts/generate.py` *(not executed)*
+- `.opencode/skills/ai-artist/scripts/search.py` *(not executed)*
+- `.opencode/skills/ai-multimodal/scripts/check_setup.py` *(not executed)*
+- `.opencode/skills/ai-multimodal/scripts/document_converter.py` *(not executed)*
+- `.opencode/skills/ai-multimodal/scripts/gemini_batch_process.py` *(not executed)*
+- `.opencode/skills/ai-multimodal/scripts/media_optimizer.py` *(not executed)*
+- `.opencode/skills/ai-multimodal/scripts/minimax_api_client.py` *(not executed)*
+- `.opencode/skills/ai-multimodal/scripts/minimax_cli.py` *(not executed)*
+- `.opencode/skills/ai-multimodal/scripts/minimax_generate.py` *(not executed)*
+- `.opencode/skills/ai-multimodal/scripts/tests/test_document_converter.py` *(not executed)*
+- `.opencode/skills/ai-multimodal/scripts/tests/test_gemini_batch_process.py` *(not executed)*
+- `.opencode/skills/ai-multimodal/scripts/tests/test_media_optimizer.py` *(not executed)*
+- `.opencode/skills/ai-multimodal/scripts/tests/test_minimax_api_client.py` *(not executed)*
+- `.opencode/skills/ai-multimodal/scripts/tests/test_minimax_cli.py` *(not executed)*
+- `.opencode/skills/ai-multimodal/scripts/tests/test_minimax_generate.py` *(not executed)*
+- `.opencode/skills/better-auth/scripts/better_auth_init.py` *(not executed)*
+- `.opencode/skills/better-auth/scripts/tests/test_better_auth_init.py` *(not executed)*
+- `.opencode/skills/chrome-devtools/scripts/__tests__/error-handling.test.js` *(not executed)*
+- `.opencode/skills/chrome-devtools/scripts/__tests__/selector.test.js` *(not executed)*
+- `.opencode/skills/chrome-devtools/scripts/aria-snapshot.js` *(not executed)*
+- `.opencode/skills/chrome-devtools/scripts/click.js` *(not executed)*
+- `.opencode/skills/chrome-devtools/scripts/connect-chrome.js` *(not executed)*
+- `.opencode/skills/chrome-devtools/scripts/console.js` *(not executed)*
+- `.opencode/skills/chrome-devtools/scripts/evaluate.js` *(not executed)*
+- `.opencode/skills/chrome-devtools/scripts/fill.js` *(not executed)*
+- `.opencode/skills/chrome-devtools/scripts/import-cookies.js` *(not executed)*
+- `.opencode/skills/chrome-devtools/scripts/inject-auth.js` *(not executed)*
+- `.opencode/skills/chrome-devtools/scripts/install-deps.sh` *(not executed)*
+- `.opencode/skills/chrome-devtools/scripts/install.sh` *(not executed)*
+- `.opencode/skills/chrome-devtools/scripts/lib/browser.js` *(not executed)*
+- `.opencode/skills/chrome-devtools/scripts/lib/selector.js` *(not executed)*
+- `.opencode/skills/chrome-devtools/scripts/navigate.js` *(not executed)*
+- `.opencode/skills/chrome-devtools/scripts/network.js` *(not executed)*
+- `.opencode/skills/chrome-devtools/scripts/performance.js` *(not executed)*
+- `.opencode/skills/chrome-devtools/scripts/screenshot.js` *(not executed)*
+- `.opencode/skills/chrome-devtools/scripts/select-ref.js` *(not executed)*
+- `.opencode/skills/chrome-devtools/scripts/snapshot.js` *(not executed)*
+- `.opencode/skills/chrome-devtools/scripts/ws-debug.js` *(not executed)*
+- `.opencode/skills/chrome-devtools/scripts/ws-full-debug.js` *(not executed)*
+- `.opencode/skills/ck-debug/scripts/find-polluter.sh` *(not executed)*
+- `.opencode/skills/context-engineering/scripts/compression_evaluator.py` *(not executed)*
+- `.opencode/skills/context-engineering/scripts/context_analyzer.py` *(not executed)*
+- `.opencode/skills/context-engineering/scripts/tests/test_edge_cases.py` *(not executed)*
+- `.opencode/skills/copywriting/scripts/extract-writing-styles.py` *(not executed)*
+- `.opencode/skills/databases/scripts/db_backup.py` *(not executed)*
+- `.opencode/skills/databases/scripts/db_migrate.py` *(not executed)*
+- `.opencode/skills/databases/scripts/db_performance_check.py` *(not executed)*
+- `.opencode/skills/databases/scripts/tests/test_db_backup.py` *(not executed)*
+- `.opencode/skills/databases/scripts/tests/test_db_migrate.py` *(not executed)*
+- `.opencode/skills/databases/scripts/tests/test_db_performance_check.py` *(not executed)*
+- `.opencode/skills/design/scripts/cip/core.py` *(not executed)*
+- `.opencode/skills/design/scripts/cip/generate.py` *(not executed)*
+- `.opencode/skills/design/scripts/cip/render-html.py` *(not executed)*
+- `.opencode/skills/design/scripts/cip/search.py` *(not executed)*
+- `.opencode/skills/design/scripts/icon/generate.py` *(not executed)*
+- `.opencode/skills/design/scripts/logo/core.py` *(not executed)*
+- `.opencode/skills/design/scripts/logo/generate.py` *(not executed)*
+- `.opencode/skills/design/scripts/logo/search.py` *(not executed)*
+- `.opencode/skills/devops/scripts/cloudflare_deploy.py` *(not executed)*
+- `.opencode/skills/devops/scripts/docker_optimize.py` *(not executed)*
+- `.opencode/skills/devops/scripts/tests/test_cloudflare_deploy.py` *(not executed)*
+- `.opencode/skills/devops/scripts/tests/test_docker_optimize.py` *(not executed)*
+- `.opencode/skills/docs-seeker/scripts/analyze-llms-txt.js` *(not executed)*
+- `.opencode/skills/docs-seeker/scripts/detect-topic.js` *(not executed)*
+- `.opencode/skills/docs-seeker/scripts/fetch-docs.js` *(not executed)*
+- `.opencode/skills/docs-seeker/scripts/tests/run-tests.js` *(not executed)*
+- `.opencode/skills/docs-seeker/scripts/tests/test-analyze-llms.js` *(not executed)*
+- `.opencode/skills/docs-seeker/scripts/tests/test-detect-topic.js` *(not executed)*
+- `.opencode/skills/docs-seeker/scripts/tests/test-fetch-docs.js` *(not executed)*
+- `.opencode/skills/docs-seeker/scripts/utils/env-loader.js` *(not executed)*
+- `.opencode/skills/llms/scripts/generate-llms-txt.py` *(not executed)*
+- `.opencode/skills/markdown-novel-viewer/scripts/lib/http-server.cjs` *(not executed)*
+- `.opencode/skills/markdown-novel-viewer/scripts/lib/markdown-renderer.cjs` *(not executed)*
+- `.opencode/skills/markdown-novel-viewer/scripts/lib/plan-navigator.cjs` *(not executed)*
+- `.opencode/skills/markdown-novel-viewer/scripts/lib/port-finder.cjs` *(not executed)*
+- `.opencode/skills/markdown-novel-viewer/scripts/lib/process-mgr.cjs` *(not executed)*
+- `.opencode/skills/markdown-novel-viewer/scripts/server.cjs` *(not executed)*
+- `.opencode/skills/markdown-novel-viewer/scripts/tests/server.test.cjs` *(not executed)*
+- `.opencode/skills/markdown-novel-viewer/tests/dashboard-assets.test.cjs` *(not executed)*
+- `.opencode/skills/markdown-novel-viewer/tests/dashboard-renderer.test.cjs` *(not executed)*
+- `.opencode/skills/markdown-novel-viewer/tests/http-server.test.cjs` *(not executed)*
+- `.opencode/skills/markdown-novel-viewer/tests/run-tests.cjs` *(not executed)*
+- `.opencode/skills/markdown-novel-viewer/tests/test-framework.cjs` *(not executed)*
+- `.opencode/skills/markdown-novel-viewer/tests/verify-xss.cjs` *(not executed)*
+- `.opencode/skills/mcp-builder/scripts/connections.py` *(not executed)*
+- `.opencode/skills/mcp-builder/scripts/evaluation.py` *(not executed)*
+- `.opencode/skills/mcp-management/scripts/cli.ts` *(not executed)*
+- `.opencode/skills/mcp-management/scripts/mcp-client.ts` *(not executed)*
+- `.opencode/skills/media-processing/scripts/batch-remove-background.sh` *(not executed)*
+- `.opencode/skills/media-processing/scripts/batch_resize.py` *(not executed)*
+- `.opencode/skills/media-processing/scripts/media_convert.py` *(not executed)*
+- `.opencode/skills/media-processing/scripts/remove-background.sh` *(not executed)*
+- `.opencode/skills/media-processing/scripts/remove-bg-node.js` *(not executed)*
+- `.opencode/skills/media-processing/scripts/tests/test_batch_resize.py` *(not executed)*
+- `.opencode/skills/media-processing/scripts/tests/test_media_convert.py` *(not executed)*
+- `.opencode/skills/media-processing/scripts/tests/test_video_optimize.py` *(not executed)*
+- `.opencode/skills/media-processing/scripts/video_optimize.py` *(not executed)*
+- `.opencode/skills/payment-integration/scripts/checkout-helper.js` *(not executed)*
+- `.opencode/skills/payment-integration/scripts/polar-webhook-verify.js` *(not executed)*
+- `.opencode/skills/payment-integration/scripts/sepay-webhook-verify.js` *(not executed)*
+- `.opencode/skills/payment-integration/scripts/test-scripts.js` *(not executed)*
+- `.opencode/skills/plans-kanban/scripts/lib/dashboard-renderer.cjs` *(not executed)*
+- `.opencode/skills/plans-kanban/scripts/lib/http-server.cjs` *(not executed)*
+- `.opencode/skills/plans-kanban/scripts/lib/plan-metadata-extractor.cjs` *(not executed)*
+- `.opencode/skills/plans-kanban/scripts/lib/plan-parser.cjs` *(not executed)*
+- `.opencode/skills/plans-kanban/scripts/lib/plan-scanner.cjs` *(not executed)*
+- `.opencode/skills/plans-kanban/scripts/lib/port-finder.cjs` *(not executed)*
+- `.opencode/skills/plans-kanban/scripts/lib/process-mgr.cjs` *(not executed)*
+- `.opencode/skills/plans-kanban/scripts/server.cjs` *(not executed)*
+- `.opencode/skills/repomix/scripts/repomix_batch.py` *(not executed)*
+- `.opencode/skills/repomix/scripts/tests/test_repomix_batch.py` *(not executed)*
+- `.opencode/skills/sequential-thinking/scripts/format-thought.js` *(not executed)*
+- `.opencode/skills/sequential-thinking/scripts/process-thought.js` *(not executed)*
+- `.opencode/skills/shopify/scripts/shopify_init.py` *(not executed)*
+- `.opencode/skills/shopify/scripts/tests/test_shopify_init.py` *(not executed)*
+- `.opencode/skills/skill-creator/scripts/aggregate_benchmark.py` *(not executed)*
+- `.opencode/skills/skill-creator/scripts/encoding_utils.py` *(not executed)*
+- `.opencode/skills/skill-creator/scripts/generate_report.py` *(not executed)*
+- `.opencode/skills/skill-creator/scripts/improve_description.py` *(not executed)*
+- `.opencode/skills/skill-creator/scripts/init_skill.py` *(not executed)*
+- `.opencode/skills/skill-creator/scripts/package_skill.py` *(not executed)*
+- `.opencode/skills/skill-creator/scripts/quick_validate.py` *(not executed)*
+- `.opencode/skills/skill-creator/scripts/run_eval.py` *(not executed)*
+- `.opencode/skills/skill-creator/scripts/run_loop.py` *(not executed)*
+- `.opencode/skills/skill-creator/scripts/utils.py` *(not executed)*
+- `.opencode/skills/stitch/scripts/stitch-export.ts` *(not executed)*
+- `.opencode/skills/stitch/scripts/stitch-generate.ts` *(not executed)*
+- `.opencode/skills/stitch/scripts/stitch-quota.ts` *(not executed)*
+- `.opencode/skills/threejs/scripts/core.py` *(not executed)*
+- `.opencode/skills/threejs/scripts/extract_examples.py` *(not executed)*
+- `.opencode/skills/threejs/scripts/generate_csv_from_json.py` *(not executed)*
+- `.opencode/skills/threejs/scripts/search.py` *(not executed)*
+- `.opencode/skills/ui-styling/scripts/shadcn_add.py` *(not executed)*
+- `.opencode/skills/ui-styling/scripts/tailwind_config_gen.py` *(not executed)*
+- `.opencode/skills/ui-styling/scripts/tests/test_shadcn_add.py` *(not executed)*
+- `.opencode/skills/ui-styling/scripts/tests/test_tailwind_config_gen.py` *(not executed)*
+- `.opencode/skills/ui-ux-pro-max/scripts/core.py` *(not executed)*
+- `.opencode/skills/ui-ux-pro-max/scripts/design_system.py` *(not executed)*
+- `.opencode/skills/ui-ux-pro-max/scripts/search.py` *(not executed)*
+- `.opencode/skills/web-frameworks/scripts/__init__.py` *(not executed)*
+- `.opencode/skills/web-frameworks/scripts/nextjs_init.py` *(not executed)*
+- `.opencode/skills/web-frameworks/scripts/tests/test_nextjs_init.py` *(not executed)*
+- `.opencode/skills/web-frameworks/scripts/tests/test_turborepo_migrate.py` *(not executed)*
+- `.opencode/skills/web-frameworks/scripts/turborepo_migrate.py` *(not executed)*
+- `.opencode/skills/web-testing/scripts/analyze-test-results.js` *(not executed)*
+- `.opencode/skills/web-testing/scripts/init-playwright.js` *(not executed)*
+- `.opencode/skills/worktree/scripts/worktree.cjs` *(not executed)*
+- `.opencode/skills/worktree/scripts/worktree.test.cjs` *(not executed)*
+- `benchmarks/benchmark-soniox-endpoint-delay.cjs` *(not executed)*
+- `scripts/build-notarized.sh` *(not executed)*
+- `scripts/local_pipeline.py` *(not executed)*
+- `scripts/setup_mlx.py` *(not executed)*
+- `scripts/tauri-with-env.mjs` *(not executed)*
+
+### Inspection Notes
+- Contains npm scripts in package.json (tauri, dev, dev:default, dev:web, build, build:dev, lint, format) — not executed automatically.
+- Detected 181 script/build file(s). Automatic execution is disabled by safety policy.
+- External dependencies listed (27). Review before manual environment setup.

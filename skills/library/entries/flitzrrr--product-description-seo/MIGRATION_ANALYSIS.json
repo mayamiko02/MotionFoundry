@@ -1,0 +1,66 @@
+{
+  "stableId": "mf-ref-0296",
+  "originalRegistryId": "skill-1795954540013-d2fafa",
+  "name": "product-description-seo",
+  "folderName": "flitzrrr--product-description-seo",
+  "category": "agent-skill",
+  "purpose": "End-to-end skill for SEO-optimized product descriptions: inventory analysis, generation, quality assurance, catalog update, and deployment. Use whenever the user wants to analyze, write, check, update, or deploy product descriptions \u2014 whether for a single prod",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "flitzrrr/agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/skills/product-description-seo",
+  "author": "flitzrrr",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 6 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Product Description SEO \u2014 End-to-End Workflow",
+    "Quick Reference",
+    "Setup",
+    "Catalog Format",
+    "Phase 1: Inventory",
+    "Full catalog overview",
+    "Single category (fuzzy match \u2014 \"Tools\" finds \"Power Tools\" etc.)",
+    "Custom word threshold",
+    "Phase 2: Progress",
+    "With priority configuration"
+  ],
+  "helperScriptsCount": 6,
+  "helperScripts": [
+    "scripts/analyze_catalog.py",
+    "scripts/check_quality.py",
+    "scripts/extract_category.py",
+    "scripts/track_progress.py",
+    "scripts/update_catalog.py",
+    "scripts/validate_json.py"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 6 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0301",
+  "originalRegistryId": "skill-1795954540014-584ad6",
+  "name": "debug-helper",
+  "folderName": "flitzrrr--debug-helper",
+  "category": "agent-skill",
+  "purpose": "Help debug code by analyzing error messages, identifying root causes, and providing fix suggestions.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "JackyST0/awesome-agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/JackyST0-awesome-agent-skills/examples/debug-helper",
+  "author": "JackyST0",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "CC0-1.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Debug Helper",
+    "When to Use",
+    "Instructions",
+    "\u8c03\u8bd5\u6b65\u9aa4 / Debugging Steps",
+    "\u5e38\u89c1\u9519\u8bef\u7c7b\u578b / Common Error Types",
+    "\u5206\u6790\u6846\u67b6 / Analysis Framework",
+    "\u8f93\u51fa\u683c\u5f0f / Output Format",
+    "\u8c03\u8bd5\u5206\u6790\u62a5\u544a / Debug Analysis Report",
+    "\u9519\u8bef\u6982\u8ff0 / Error Summary",
+    "\u6839\u672c\u539f\u56e0 / Root Cause"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

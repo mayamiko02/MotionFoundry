@@ -1,0 +1,57 @@
+{
+  "stableId": "mf-ref-0545",
+  "originalRegistryId": "skill-1795954540217-4df39f",
+  "name": "design-md",
+  "folderName": "flitzrrr--design-md",
+  "category": "motion-template",
+  "purpose": "Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "google-labs-code/stitch-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/google-stitch-skills/plugins/stitch-utilities/skills/design-md",
+  "author": "Google Labs",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Stitch DESIGN.md Skill",
+    "Overview",
+    "Prerequisites",
+    "The Goal",
+    "Retrieval and Networking",
+    "Analysis & Synthesis Instructions",
+    "1. Extract Project Identity (JSON)",
+    "2. Define the Atmosphere (Image/HTML)",
+    "3. Map the Color Palette (Tailwind Config/JSON)",
+    "4. Translate Geometry & Shape (CSS/Tailwind)"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: motion-template",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

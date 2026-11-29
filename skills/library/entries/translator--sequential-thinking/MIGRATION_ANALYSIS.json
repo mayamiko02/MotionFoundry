@@ -1,0 +1,64 @@
+{
+  "stableId": "mf-ref-0142",
+  "originalRegistryId": "skill-1795954369505-1297bb",
+  "name": "ck:sequential-thinking",
+  "folderName": "translator--sequential-thinking",
+  "category": "agent-skill",
+  "purpose": "Apply step-by-step analysis for complex problems with revision capability. Use for multi-step reasoning, hypothesis verification, adaptive planning, problem decomposition, course correction.",
+  "sourceRepository": "phuc-nt/my-translator",
+  "upstreamOriginRepository": "phuc-nt/my-translator",
+  "sourceUrl": "https://github.com/phuc-nt/my-translator/tree/HEAD/.opencode/skills/sequential-thinking",
+  "author": "phuc-nt",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 2 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [
+    "npm:jest@^29.7.0"
+  ],
+  "runtimes": [
+    "Node.js"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Sequential Thinking",
+    "When to Apply",
+    "Core Process",
+    "1. Start with Loose Estimate",
+    "2. Structure Each Thought",
+    "3. Apply Dynamic Adjustment",
+    "4. Use Revision When Needed",
+    "5. Branch for Alternatives",
+    "6. Generate & Verify Hypotheses",
+    "7. Complete Only When Ready"
+  ],
+  "helperScriptsCount": 2,
+  "helperScripts": [
+    "scripts/format-thought.js",
+    "scripts/process-thought.js"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 2 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

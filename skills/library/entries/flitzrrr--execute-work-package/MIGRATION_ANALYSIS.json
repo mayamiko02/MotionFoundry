@@ -1,0 +1,61 @@
+{
+  "stableId": "mf-ref-0295",
+  "originalRegistryId": "skill-1795954540012-1a6a7b",
+  "name": "execute-work-package",
+  "folderName": "flitzrrr--execute-work-package",
+  "category": "agent-skill",
+  "purpose": "Execute a significant implementation unit (phase or major slice) using a gated subagent loop (blueprint -> gate -> execute -> digest) without creating new persistent artifacts.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "flitzrrr/agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/skills/execute-work-package",
+  "author": "flitzrrr",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source video/audio media path or composition parameters",
+    "CLI/script arguments for 1 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Edited video timeline, composition code, or rendered MP4/OTIO specification"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Skill: Execute Work Packet",
+    "When to Use",
+    "Execution Model",
+    "Roles",
+    "Routing Matrix (Who does what)",
+    "Why `docs/` and `plans/` matter here",
+    "Transport",
+    "Protocol",
+    "0) Primary inputs (for any work packet)",
+    "1) MODE: BLUEPRINT (Execution Blueprint)"
+  ],
+  "helperScriptsCount": 1,
+  "helperScripts": [
+    "scripts/start-l4l-oci.sh"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 1 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

@@ -1,0 +1,61 @@
+{
+  "stableId": "mf-ref-0877",
+  "originalRegistryId": "skill-1795954540502-6fdf9b",
+  "name": "github-triage",
+  "folderName": "flitzrrr--github-triage",
+  "category": "agent-skill",
+  "purpose": "Triages a repository",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "trailofbits/skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/trailofbits-skills/plugins/github-triage/skills/github-triage",
+  "author": "Trail of Bits",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "CC-BY-SA-4.0",
+  "licenseClass": "sharealike-content",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "CC BY-SA 4.0 permits verbatim redistribution of unmodified skill documentation in its isolated directory with upstream attribution preserved.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 1 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "GitHub Triage",
+    "When to Use",
+    "When NOT to Use",
+    "Core Principles",
+    "Workflow",
+    "Phase 0: Select the target repository",
+    "Phase 1: Gather issues and context",
+    "Open issues (gh issue list excludes PRs by default)",
+    "Open PRs \u2014 candidates for \"pending fix\" (issue phase) and PR triage (Phase 2)",
+    "Recently merged PRs \u2014 candidates for \"already resolved\""
+  ],
+  "helperScriptsCount": 1,
+  "helperScripts": [
+    ".calcifier/recipe.py"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 1 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

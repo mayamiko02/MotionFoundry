@@ -1,0 +1,57 @@
+{
+  "stableId": "mf-ref-0030",
+  "originalRegistryId": "skill-1795954365379-748ab6",
+  "name": "hyperframes-video-beats",
+  "folderName": "herk--hyperframes-video-beats",
+  "category": "motion-template",
+  "purpose": "Plan, write, time, style, and validate motion-graphic beats for long-form talking-head HyperFrames videos. Use when Codex is asked to add or improve visual beats, glassmorphism lower thirds, crumpled-paper full-screen takeovers, transcript-synced callouts, pac",
+  "sourceRepository": "nateherkai/herk-edit-kit",
+  "upstreamOriginRepository": "nateherkai/herk-edit-kit",
+  "sourceUrl": "https://github.com/nateherkai/herk-edit-kit/tree/HEAD/.claude/skills/hyperframes-video-beats",
+  "author": "nateherkai",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source video/audio media path or composition parameters"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Edited video timeline, composition code, or rendered MP4/OTIO specification"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "HyperFrames Video Beats",
+    "Core Goal",
+    "First Pass",
+    "Beat Type Decision",
+    "Use Full-Screen Crumpled Paper",
+    "Use Glassmorphism Lower Third",
+    "Pacing Heuristics",
+    "Timing Method",
+    "Content Writing",
+    "Visual Style Rules"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: motion-template",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "reimplemented_and_tested_in_native_engine",
+  "nativeCandidacy": {
+    "candidacy": "already_reimplemented_in_native_mf",
+    "nativeSkillId": "mf-audio-sfx-mastering",
+    "evidencePath": "scripts/py_creative_worker.py::cmd_audio_master_sfx",
+    "rationale": "Procedural beat/SFX synthesis and -14 LUFS mastering independently implemented in `mf-audio-sfx-mastering`."
+  },
+  "duplicateReconciliation": null
+}

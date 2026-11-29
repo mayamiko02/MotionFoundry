@@ -1,0 +1,68 @@
+{
+  "stableId": "mf-ref-0798",
+  "originalRegistryId": "skill-1795954540437-391efe",
+  "name": "scholar-evaluation",
+  "folderName": "flitzrrr--scholar-evaluation",
+  "category": "production-instructions",
+  "purpose": "Provides qualitative-first, evidence-traceable developmental review of scholarly works and audit low-stakes research-assessment rubrics with optional local quality controls. Never use for ranking people or consequential decisions.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "K-Dense-AI/claude-scientific-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/scientific-skills/skills/scholar-evaluation",
+  "author": "K-Dense AI",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 8 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Scholar Evaluation",
+    "Purpose",
+    "Hard safety boundary",
+    "ScholarEval status",
+    "Metric and prestige policy",
+    "Data boundary",
+    "Workflow",
+    "1. Confirm allowed use and authorization",
+    "2. Define the construct before criteria",
+    "3. Adapt and validate the rubric"
+  ],
+  "helperScriptsCount": 8,
+  "helperScripts": [
+    "scripts/_common.py",
+    "scripts/calculate_scores.py",
+    "scripts/check_process.py",
+    "scripts/check_traceability.py",
+    "scripts/generate_report_scaffold.py",
+    "scripts/summarize_agreement.py",
+    "scripts/validate_rubric.py",
+    "scripts/weight_sensitivity.py"
+  ],
+  "capabilities": [
+    "Category: production-instructions",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 8 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

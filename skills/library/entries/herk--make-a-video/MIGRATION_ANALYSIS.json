@@ -1,0 +1,57 @@
+{
+  "stableId": "mf-ref-0031",
+  "originalRegistryId": "skill-1795954365380-8d2d75",
+  "name": "make-a-video",
+  "folderName": "herk--make-a-video",
+  "category": "video-workflow",
+  "purpose": "Beginner-friendly end-to-end video creator for HyperFrames. Use when the user says",
+  "sourceRepository": "nateherkai/herk-edit-kit",
+  "upstreamOriginRepository": "nateherkai/herk-edit-kit",
+  "sourceUrl": "https://github.com/nateherkai/herk-edit-kit/tree/HEAD/.claude/skills/make-a-video",
+  "author": "nateherkai",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source video/audio media path or composition parameters"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Edited video timeline, composition code, or rendered MP4/OTIO specification"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Make a Video \u2014 The Beginner-to-Finished-MP4 Skill",
+    "When to use this skill \u2014 and when to hand off",
+    "The two phases",
+    "Gate 1 \u00b7 Intent & format",
+    "Gate 2 \u00b7 Script & voice",
+    "Gate 3 \u00b7 Style intake",
+    "Gate 4 \u00b7 Brief synthesis (HARD-GATE before building)",
+    "Gate 5 \u00b7 Scaffold & storyboard",
+    "Handoff check first",
+    "Scaffold"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: video-workflow",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}

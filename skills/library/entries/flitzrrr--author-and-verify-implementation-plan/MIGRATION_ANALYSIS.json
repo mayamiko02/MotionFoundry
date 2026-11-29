@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0643",
+  "originalRegistryId": "skill-1795954540295-144804",
+  "name": "author-and-verify-implementation-plan",
+  "folderName": "flitzrrr--author-and-verify-implementation-plan",
+  "category": "documentation",
+  "purpose": "Author and verify per-phase implementation plans by cross-checking the gated phase intent against the current source code and existing docs inventories.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "DasDigitaleMomentum/opencode-processing-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/opencode-processing-skills/skills/author-and-verify-implementation-plan",
+  "author": "DasDigitaleMomentum",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Skill: Author and Verify Implementation Plan",
+    "When to Use",
+    "Execution Model",
+    "Roles",
+    "Routing Matrix (Who does what)",
+    "Why `plans/` and `docs/` matter",
+    "Scope and Specification Boundary",
+    "Workflow",
+    "0) Inputs (Primary \u2192 delegate)",
+    "1) Author + verify"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: documentation",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

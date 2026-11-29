@@ -1,0 +1,54 @@
+{
+  "stableId": "mf-ref-0178",
+  "originalRegistryId": "skill-1795954385938-6432a9",
+  "name": "resolve-git-conflicts",
+  "folderName": "penpot--resolve-git-conflicts",
+  "category": "agent-skill",
+  "purpose": "Conflict resolution flow \u2014 understand the local git conflicts, present a resolution plan, and resolve them after the user approves it. Never continues the rebase. Use it when the repo has unresolved conflicts (rebase, merge, cherry-pick) or the user asks to re",
+  "sourceRepository": "penpot/penpot",
+  "upstreamOriginRepository": "penpot/penpot",
+  "sourceUrl": "https://github.com/penpot/penpot/tree/HEAD/.agents/skills/resolve-git-conflicts",
+  "author": "penpot",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MPL-2.0",
+  "licenseClass": "weak-copyleft-file-level",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Mozilla Public License 2.0 permits unmodified file-level redistribution alongside MIT software when attribution and source notices are preserved.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Resolve Git Conflicts",
+    "When to use",
+    "Phase 1 \u2014 Understand the problem (read-only)",
+    "Phase 2 \u2014 Present the resolution plan",
+    "Phase 3 \u2014 Execute",
+    "Phase 4 \u2014 Stage and verify",
+    "Phase 5 \u2014 Report"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

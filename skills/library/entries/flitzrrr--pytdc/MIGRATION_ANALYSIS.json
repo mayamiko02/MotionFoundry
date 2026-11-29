@@ -1,0 +1,66 @@
+{
+  "stableId": "mf-ref-0785",
+  "originalRegistryId": "skill-1795954540425-b79063",
+  "name": "pytdc",
+  "folderName": "flitzrrr--pytdc",
+  "category": "agent-skill",
+  "purpose": "Provides Therapeutics Data Commons workflows through PyTDC for registry discovery, dataset access, task-aware splits, evaluator metrics, benchmark groups, and bounded molecular-oracle scoring. Use when working with TDC therapeutic ML datasets or benchmarks.",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "K-Dense-AI/claude-scientific-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/scientific-skills/skills/pytdc",
+  "author": "K-Dense AI",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "CLI/script arguments for 6 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "PyTDC (Therapeutics Data Commons)",
+    "Verified snapshot",
+    "Installation",
+    "Non-negotiable data and network policy",
+    "Cache and cost behavior",
+    "Start with metadata-only discovery",
+    "Dataset workflow",
+    "split keys are: train, valid, test",
+    "Split selection without overclaiming leakage control",
+    "Evaluators"
+  ],
+  "helperScriptsCount": 6,
+  "helperScripts": [
+    "scripts/_common.py",
+    "scripts/benchmark_evaluation.py",
+    "scripts/cache_audit.py",
+    "scripts/discover_metadata.py",
+    "scripts/load_and_split_data.py",
+    "scripts/molecular_generation.py"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 6 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

@@ -1,0 +1,44 @@
+{
+  "name": "@flitzrrr/agent-skills",
+  "version": "1.2.2",
+  "description": "480 AI agent skills from 20 sources — multiplatform-ready for VS Code (GitHub Copilot), Claude Code, Codex, Cursor, Antigravity, OpenCode, Lovable, and more.",
+  "scripts": {
+    "test": "node bin/test-cli.js"
+  },
+  "bin": {
+    "agent-skills": "bin/cli.js"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "skills",
+    "vscode",
+    "github-copilot",
+    "copilot",
+    "claude",
+    "codex",
+    "cursor",
+    "antigravity",
+    "opencode",
+    "lovable",
+    "SKILL.md",
+    "AGENTS.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flitzrrr/agent-skills.git"
+  },
+  "author": "flitzrrr",
+  "license": "MIT",
+  "files": [
+    "bin/",
+    "skills/",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "CHEATSHEET.md",
+    ".cursorrules",
+    ".lovable",
+    ".github/copilot-instructions.md",
+    "README.md"
+  ]
+}

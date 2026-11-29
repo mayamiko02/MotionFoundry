@@ -90,6 +90,18 @@ async function main() {
   if (cmd === 'skills') {
     if (!sub || sub === 'list') {
       console.log(JSON.stringify(await apiCall('GET', '/api/skills/native'), null, 2));
+    } else if (sub === 'library') {
+      const qs = new URLSearchParams();
+      if (flags.q) qs.set('q', flags.q);
+      if (flags.category) qs.set('category', flags.category);
+      if (flags.disposition) qs.set('disposition', flags.disposition);
+      if (flags.license) qs.set('license', flags.license);
+      if (flags.limit) qs.set('limit', String(flags.limit));
+      const suffix = qs.toString() ? `?${qs.toString()}` : '';
+      console.log(JSON.stringify(await apiCall('GET', `/api/skills/library${suffix}`), null, 2));
+    } else if (sub === 'inspect-library') {
+      const id = flags.id || positional[2];
+      console.log(JSON.stringify(await apiCall('GET', `/api/skills/library/${encodeURIComponent(id)}`), null, 2));
     } else if (sub === 'audit') {
       const q = flags.q ? `?q=${encodeURIComponent(flags.q)}` : '';
       console.log(JSON.stringify(await apiCall('GET', `/api/skills/audit${q}`), null, 2));
@@ -164,6 +176,8 @@ Commands:
   mf projects inspect <id|slug>              Inspect project assets & versions
   mf projects export <id|slug>               Export portable .mfpkg.tar.gz bundle
   mf skills list                             List verified MotionFoundry native skills
+  mf skills library [--q svg] [--license MIT] Query the 952-entry migrated skills library
+  mf skills inspect-library <stableId|slug>  Inspect a migrated skill & reverse-engineering record
   mf skills audit [--q remotion]             Audit the 952+ imported skill catalogue
   mf skills run <skill-id> --input '{...}'   Execute a native skill
   mf analyze <media-rel-path> [--kind video] Run Reverse Engineering Lab analysis

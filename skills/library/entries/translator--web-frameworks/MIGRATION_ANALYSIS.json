@@ -1,0 +1,72 @@
+{
+  "stableId": "mf-ref-0157",
+  "originalRegistryId": "skill-1795954369526-19aa39",
+  "name": "ck:web-frameworks",
+  "folderName": "translator--web-frameworks",
+  "category": "agent-skill",
+  "purpose": "Build with Next.js (App Router, RSC, SSR, ISR), Turborepo monorepos. Use for React apps, server rendering, build optimization, caching strategies, shared dependencies.",
+  "sourceRepository": "phuc-nt/my-translator",
+  "upstreamOriginRepository": "phuc-nt/my-translator",
+  "sourceUrl": "https://github.com/phuc-nt/my-translator/tree/HEAD/.opencode/skills/web-frameworks",
+  "author": "phuc-nt",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Design brief, typography tokens, colour palette, or component tree",
+    "CLI/script arguments for 3 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Visual design specification, SVG/HTML/CSS layout, or raster asset"
+  ],
+  "dependencies": [
+    "pip:pytest>=8.0.0",
+    "pip:pytest-cov>=4.1.0",
+    "pip:pytest-mock>=3.12.0",
+    "pip:pytest>=7.0.0",
+    "pip:pytest-cov>=4.0.0",
+    "pip:pytest-mock>=3.10.0"
+  ],
+  "runtimes": [
+    "Python"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Web Frameworks Skill Group",
+    "Overview",
+    "When to Use This Skill Group",
+    "Stack Selection Guide",
+    "Single Application: Next.js + RemixIcon",
+    "Monorepo: Next.js + Turborepo + RemixIcon",
+    "Then configure Next.js apps in apps/ directory",
+    "Install remixicon in shared UI packages",
+    "Framework Features Comparison",
+    "Quick Start"
+  ],
+  "helperScriptsCount": 3,
+  "helperScripts": [
+    "scripts/__init__.py",
+    "scripts/nextjs_init.py",
+    "scripts/turborepo_migrate.py"
+  ],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 3 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

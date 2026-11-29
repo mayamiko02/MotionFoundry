@@ -1,0 +1,55 @@
+{
+  "stableId": "mf-ref-0944",
+  "originalRegistryId": "skill-1795954540555-0cfcbd",
+  "name": "vercel-composition-patterns",
+  "folderName": "flitzrrr--composition-patterns",
+  "category": "agent-skill",
+  "purpose": "React composition patterns that scale. Use when refactoring components with",
+  "sourceRepository": "flitzrrr/agent-skills",
+  "upstreamOriginRepository": "vercel-labs/agent-skills",
+  "sourceUrl": "https://github.com/flitzrrr/agent-skills/tree/HEAD/vendor/vercel-agent-skills/skills/composition-patterns",
+  "author": "Vercel Labs",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "MIT",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "React Composition Patterns",
+    "When to Apply",
+    "Rule Categories by Priority",
+    "Quick Reference",
+    "1. Component Architecture (HIGH)",
+    "2. State Management (MEDIUM)",
+    "3. Implementation Patterns (MEDIUM)",
+    "4. React 19 APIs (MEDIUM)",
+    "How to Use",
+    "Full Compiled Document"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: agent-skill",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "general_agent_instruction_preserve_as_prompt",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Domain/engineering instructional skill (`SKILL.md`); best served directly as an MCP/agent prompt resource rather than a media rendering engine handler."
+  },
+  "duplicateReconciliation": null
+}

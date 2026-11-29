@@ -1,0 +1,51 @@
+{
+  "stableId": "mf-ref-0199",
+  "originalRegistryId": "skill-1795954432158-545b41",
+  "name": "reverse-any-video",
+  "folderName": "hyperframes--reverse-any-video",
+  "category": "animation-tool",
+  "purpose": "Rebuild any video file as an editable HyperFrames project - motion graphics, talking heads, live action or AI-generated footage - checked against the original frame by frame. Use to reverse, recreate, remake, replicate or copy a video, or \u300c\u590d\u523b\u8fd9\u4e2a\u89c6\u9891\u300d\u300c\u7167\u7740\u8fd9\u4e2a\u89c6\u9891\u505a\u4e00\u4e2a\u300d.",
+  "sourceRepository": "heygen-com/hyperframes",
+  "upstreamOriginRepository": "heygen-com/hyperframes",
+  "sourceUrl": "https://github.com/heygen-com/hyperframes/tree/HEAD/skills/reverse-any-video",
+  "author": "heygen-com",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source video/audio media path or composition parameters"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Edited video timeline, composition code, or rendered MP4/OTIO specification"
+  ],
+  "dependencies": [],
+  "runtimes": [],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Reverse a video",
+    "The original decides the frame",
+    "Every layer",
+    "Check once, at the end"
+  ],
+  "helperScriptsCount": 0,
+  "helperScripts": [],
+  "capabilities": [
+    "Category: animation-tool",
+    "Structured agent prompt/workflow instructions (SKILL.md)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "reimplemented_and_tested_in_native_engine",
+  "nativeCandidacy": {
+    "candidacy": "already_reimplemented_in_native_mf",
+    "nativeSkillId": "mf-reverse-video-recipe",
+    "evidencePath": "skills/native/mf-reverse-video-recipe/manifest.json",
+    "rationale": "Video motion/pacing/style extraction independently reimplemented in `mf-reverse-video-recipe`."
+  },
+  "duplicateReconciliation": null
+}

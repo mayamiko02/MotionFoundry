@@ -1,0 +1,66 @@
+{
+  "stableId": "mf-ref-0205",
+  "originalRegistryId": "skill-1795954432177-5a3f0c",
+  "name": "frost-sequence-camera-orbit",
+  "folderName": "hyperframes--frost-sequence-camera-orbit",
+  "category": "animation-tool",
+  "purpose": "An orbiting camera follows an ice logo as it breaks apart, reforms into two text moments, and fades. HyperFrames block, 1920\u00d71080, 22.5s, 216 variables.",
+  "sourceRepository": "heygen-com/hyperframes",
+  "upstreamOriginRepository": "heygen-com/hyperframes",
+  "sourceUrl": "https://github.com/heygen-com/hyperframes/tree/HEAD/registry/blocks/frost-sequence-camera-orbit",
+  "author": "heygen-com",
+  "version": "1.0.0-imported",
+  "verifiedLicense": "Apache-2.0",
+  "licenseClass": "permissive",
+  "migrationDisposition": "included_in_github",
+  "dispositionReason": "Verified OSI/Creative-Commons permissive or share-alike licence permitting verbatim source redistribution with attribution.",
+  "inputs": [
+    "Natural-language task brief or user prompt matching SKILL.md trigger criteria",
+    "Source video/audio media path or composition parameters",
+    "CLI/script arguments for 2 unexecuted helper script(s) (requires manual approval)"
+  ],
+  "outputs": [
+    "Structured agent response, code/configuration edits, or workflow checklist",
+    "Edited video timeline, composition code, or rendered MP4/OTIO specification"
+  ],
+  "dependencies": [
+    "npm:esbuild@^0.28.2",
+    "npm:opentype.js@^2.0.0",
+    "npm:three@0.185.1",
+    "npm:three-mesh-bvh@0.9.14",
+    "npm:typescript@5.7"
+  ],
+  "runtimes": [
+    "Node.js"
+  ],
+  "hasSkillMd": true,
+  "markdownSections": [
+    "Frost Sequence Camera Orbit",
+    "Files",
+    "Install",
+    "Variables",
+    "Runtime contract",
+    "Editing rules (from the source project)"
+  ],
+  "helperScriptsCount": 2,
+  "helperScripts": [
+    "assets/frost.js",
+    "assets/gsap-3.14.2.min.js"
+  ],
+  "capabilities": [
+    "Category: animation-tool",
+    "Structured agent prompt/workflow instructions (SKILL.md)",
+    "Includes 2 helper script(s) (passively stored; execution disabled by default)"
+  ],
+  "limitations": [
+    "Not wired as an auto-executing core engine handler unless listed under `nativeSkillId`."
+  ],
+  "reverseEngineeringStatus": "analyzed_cataloged_not_reimplemented",
+  "nativeCandidacy": {
+    "candidacy": "high_priority_creative_candidate",
+    "nativeSkillId": null,
+    "evidencePath": null,
+    "rationale": "Creative media/design/document workflow well-suited for future clean-room implementation on MotionFoundry Video, Design, Animation, or Audio engines."
+  },
+  "duplicateReconciliation": null
+}
