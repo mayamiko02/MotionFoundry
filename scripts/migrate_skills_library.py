@@ -386,7 +386,9 @@ def copy_clean_tree(src_dir: str, dst_dir: str):
             s_full = os.path.join(root, fn)
             if os.path.islink(s_full):
                 continue
-            d_full = os.path.join(target_root, fn)
+            # Rename nested `.gitignore` files so Git tracks the complete preserved skill tree & MIGRATION_ANALYSIS.json
+            out_fn = "UPSTREAM_GITIGNORE" if fn == ".gitignore" else fn
+            d_full = os.path.join(target_root, out_fn)
             shutil.copy2(s_full, d_full)
             # Strip executable bits on imported helper scripts so nothing can be accidentally invoked directly without explicit interpreter
             if os.path.splitext(fn)[1].lower() in {".sh", ".ps1", ".bat", ".py", ".pl", ".rb"}:

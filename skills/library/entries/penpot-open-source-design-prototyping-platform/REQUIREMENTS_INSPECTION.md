@@ -1,0 +1,186 @@
+# Skill Inspection Report: Penpot — Open-Source Design & Prototyping Platform
+
+> **Safety Notice:** MotionFoundry never executes downloaded or imported scripts automatically. Review all files and dependencies below before running any external code.
+
+## Registry Metadata
+- **Skill Name:** Penpot — Open-Source Design & Prototyping Platform
+- **Category:** github-repo
+- **Original GitHub Repository:** penpot/penpot
+- **Source URL:** https://github.com/penpot/penpot
+- **Installation Date:** 2026-11-29T12:13:05.919Z
+- **Licence:** MPL-2.0
+- **Installation Status:** inspected
+
+## Detected Requirements & Environment
+- **Detected Runtimes / Hosts:** Python, Node.js, Rust / Cargo
+- **Total Inspected Files:** 6501
+
+### Dependencies
+- `npm:eventsource-parser@^3.0.6`
+- `npm:luxon@^3.7.2`
+- `npm:sax@^1.6.1`
+- `npm:nodemon@^3.1.14`
+- `npm:source-map-support@^0.5.21`
+- `npm:ws@^8.21.1`
+- `npm:date-fns@^4.4.0`
+- `npm:concurrently@^10.0.7`
+- `npm:prettier@3.10.1`
+- `npm:ws@^8.23.0`
+- `npm:@11ty/eleventy@^3.1.8`
+- `npm:@11ty/eleventy-navigation@^1.0.5`
+- `npm:@11ty/eleventy-plugin-rss@^3.1.0`
+- `npm:@11ty/eleventy-plugin-syntaxhighlight@^5.0.2`
+- `npm:@tigersway/eleventy-plugin-ancestry@^1.0.3`
+- `npm:@types/markdown-it@14.2.0`
+- `npm:elasticlunr@^0.9.5`
+- `npm:eleventy-plugin-metagen@^1.8.5`
+- `npm:eleventy-plugin-nesting-toc@^1.3.0`
+- `npm:eleventy-plugin-youtube-embed@^1.13.2`
+- `npm:markdown-it@^15.0.3`
+- `npm:markdown-it-anchor@^10.1.0`
+- `npm:markdown-it-plantuml@^1.4.1`
+- `npm:@penpot/svgo@penpot/svgo#3.3.0`
+- `npm:archiver@8.0.0`
+- `npm:cookies@^0.9.2`
+- `npm:generic-pool@^3.9.0`
+- `npm:inflation@^2.1.0`
+- `npm:ioredis@^6.0.0`
+- `npm:playwright@1.65.1`
+- `npm:raw-body@^4.0.0`
+- `npm:undici@^8.12.4`
+- `npm:xml-js@^1.6.11`
+- `npm:xregexp@^5.1.3`
+- `npm:@penpot/ui@link:packages/ui`
+- `npm:react-aria-components@^1.22.1`
+- `npm:@penpot/draft-js@link:packages/draft-js`
+- `npm:@penpot/mousetrap@link:packages/mousetrap`
+- `npm:@penpot/plugins-runtime@link:../plugins/libs/plugins-runtime`
+- `npm:@penpot/text-editor@link:text-editor`
+- `npm:@penpot/ua-parser@penpot/ua-parser#1.0.0`
+- `npm:@playwright/test@1.65.1`
+- `npm:@storybook/addon-docs@10.6.7`
+- `npm:@storybook/addon-themes@10.6.7`
+- `npm:@storybook/addon-vitest@10.6.7`
+- `npm:@storybook/react-vite@10.6.7`
+- `npm:@tokens-studio/sd-transforms@2.0.3`
+- `npm:@types/node@^26.6.6`
+- `npm:@vitest/browser@5.1.1`
+- `npm:@vitest/browser-playwright@5.1.1`
+- `npm:@vitest/coverage-v8@5.1.1`
+- `npm:@vitest/istanbul-lib-coverage@2.1.1`
+- `npm:@vitest/istanbul-lib-report@2.1.1`
+- `npm:@zip.js/zip.js@2.8.34`
+- `npm:acorn@8.19.0`
+- `npm:ast-v8-to-istanbul@1.0.8`
+- `npm:autoprefixer@^10.6.2`
+- `npm:compression@^1.8.2`
+- `npm:esbuild@^0.28.2`
+- `npm:eventsource-parser@^4.1.3`
+
+### Unexecuted Scripts & Build Files
+- `.agents/skills/migrate-ds-area/scripts/diff.py` *(not executed)*
+- `.agents/skills/migrate-ds-area/scripts/trip.py` *(not executed)*
+- `.devenv/scripts/merge-mcp-config.py` *(not executed)*
+- `.github/scripts/pr-review/parse-request.sh` *(not executed)*
+- `.github/scripts/pr-review/post-review.sh` *(not executed)*
+- `.github/scripts/pr-review/prepare-context.sh` *(not executed)*
+- `.github/scripts/pr-review/render-mcp-config.py` *(not executed)*
+- `.github/scripts/pr-review/review-local.sh` *(not executed)*
+- `.github/scripts/pr-review/run-claude.sh` *(not executed)*
+- `.github/scripts/pr-review/run-copilot.sh` *(not executed)*
+- `.github/scripts/pr-review/run-opencode-native.sh` *(not executed)*
+- `.github/scripts/pr-review/run-opencode.sh` *(not executed)*
+- `.github/scripts/pr-review/setup-opencode.sh` *(not executed)*
+- `.github/scripts/pr-review/setup-review-tools.sh` *(not executed)*
+- `backend/scripts/build-email-templates.sh` *(not executed)*
+- `backend/scripts/kill-repl.sh` *(not executed)*
+- `backend/scripts/manage.py` *(not executed)*
+- `backend/scripts/run.template.sh` *(not executed)*
+- `backend/test/e2e/asset-download.test.mjs` *(not executed)*
+- `backend/test/e2e/auth-flow.test.mjs` *(not executed)*
+- `backend/test/e2e/config.mjs` *(not executed)*
+- `backend/test/e2e/export-binfile.test.mjs` *(not executed)*
+- `backend/test/e2e/helpers/auth.mjs` *(not executed)*
+- `backend/test/e2e/helpers/client.mjs` *(not executed)*
+- `backend/test/e2e/helpers/sse.mjs` *(not executed)*
+- `backend/test/e2e/import-binfile-path-traversal.test.mjs` *(not executed)*
+- `backend/test/e2e/ldap-injection.test.mjs` *(not executed)*
+- `backend/test/e2e/ldap-test-curl.sh` *(not executed)*
+- `backend/test/e2e/rpc-auth-override.test.mjs` *(not executed)*
+- `backend/test/e2e/upload-file-media-path-traversal.test.mjs` *(not executed)*
+- `common/scripts/test-quiet.js` *(not executed)*
+- `docker/devenv/Dockerfile` *(not executed)*
+- `docker/devenv/files/entrypoint.sh` *(not executed)*
+- `docker/devenv/files/init.sh` *(not executed)*
+- `docker/devenv/files/start-tmux.sh` *(not executed)*
+- `docker/imagemagick/Dockerfile` *(not executed)*
+- `docker/images/build.sh` *(not executed)*
+- `docker/images/files/exporter-entrypoint.sh` *(not executed)*
+- `docker/images/files/nginx-entrypoint.sh` *(not executed)*
+- `docker/images/tests/nginx-entrypoint.test.mjs` *(not executed)*
+- `docker/postgres-upgrade.sh` *(not executed)*
+- `docs/eleventy.config.mjs` *(not executed)*
+- `experiments/scripts/process.sh` *(not executed)*
+- `experiments/scripts/quantize.sh` *(not executed)*
+- `experiments/scripts/trace.sh` *(not executed)*
+- `exporter/scripts/test-quiet.js` *(not executed)*
+- `exporter/scripts/wait-and-start.sh` *(not executed)*
+- `frontend/playwright/scripts/MockWebSocket.js` *(not executed)*
+- `frontend/scripts/_helpers.js` *(not executed)*
+- `frontend/scripts/_worker.js` *(not executed)*
+- `frontend/scripts/build-app-assets.js` *(not executed)*
+- `frontend/scripts/build-fonts-preview.js` *(not executed)*
+- `frontend/scripts/build-libs.js` *(not executed)*
+- `frontend/scripts/build-storybook-assets.js` *(not executed)*
+- `frontend/scripts/coverage.js` *(not executed)*
+- `frontend/scripts/e2e-server.js` *(not executed)*
+- `frontend/scripts/find-mf-use-fn.sh` *(not executed)*
+- `frontend/scripts/find-unused-translations.js` *(not executed)*
+- `frontend/scripts/test-quiet.js` *(not executed)*
+- `frontend/scripts/translations.js` *(not executed)*
+- `frontend/scripts/watch-storybook.js` *(not executed)*
+- `frontend/scripts/watch.js` *(not executed)*
+- `frontend/stylelint.config.mjs` *(not executed)*
+- `frontend/test/performance_tests/render_wasm/cli_integration.cjs` *(not executed)*
+- `manage.sh` *(not executed)*
+- `mcp/packages/browser-extension/scripts/build.mjs` *(not executed)*
+- `mcp/packages/browser-extension/scripts/manifest.mjs` *(not executed)*
+- `mcp/packages/server/scripts/copy-resources.js` *(not executed)*
+- `mcp/packages/server/scripts/integration-test-export-image-semaphore.ts` *(not executed)*
+- `media-processor/esbuild.config.mjs` *(not executed)*
+- `plugins/tools/scripts/build-css.mjs` *(not executed)*
+- `plugins/tools/scripts/build-plugin.mjs` *(not executed)*
+- `plugins/tools/scripts/build-types.mjs` *(not executed)*
+- `plugins/tools/scripts/publish.ts` *(not executed)*
+- `render-wasm/scripts/cargo-build.cjs` *(not executed)*
+- `render-wasm/scripts/cargo-build.test.cjs` *(not executed)*
+- `scripts/changelog.py` *(not executed)*
+- `scripts/coverage-comment.mjs` *(not executed)*
+- `scripts/coverage-lcov.mjs` *(not executed)*
+- `scripts/coverage-summary.mjs` *(not executed)*
+- `scripts/error-reports.mjs` *(not executed)*
+- `scripts/gh.py` *(not executed)*
+- `scripts/nrepl-eval.mjs` *(not executed)*
+- `scripts/project-anomalies.py` *(not executed)*
+- `scripts/replace-copyright.sh` *(not executed)*
+- `scripts/taiga.py` *(not executed)*
+- `scripts/test_changelog.py` *(not executed)*
+- `scripts/test_check_commit.py` *(not executed)*
+- `scripts/test_ci.py` *(not executed)*
+- `scripts/test_gh.py` *(not executed)*
+- `scripts/test_project_anomalies.py` *(not executed)*
+- `scripts/test_sync_pnpm_version.py` *(not executed)*
+
+### Inspection Notes
+- Contains npm scripts in backend/package.json (lint:clj, check-fmt:clj, fmt:clj, test:e2e) — not executed automatically.
+- Contains npm scripts in common/package.json (lint:clj, lint:js, check-fmt:clj, check-fmt:js, fmt:clj, fmt:js, lint, watch:test, build:test, test, test:quiet) — not executed automatically.
+- Contains npm scripts in docs/package.json (build, watch, serve, start, debug) — not executed automatically.
+- Contains npm scripts in exporter/package.json (clear:shadow-cache, watch:app, watch, build:app, build:wasm, build, fmt:clj, check-fmt:clj, lint:clj, build:test, test, test:quiet) — not executed automatically.
+- Contains npm scripts in frontend/package.json (build:app:assets, build:fonts-preview, build:storybook, build:storybook:assets, build:storybook:cljs, build:wasm, build:renderer-benchmarks:runner, render-bench, build:app:libs, build:app:main, build:app:worker, build:app, check-fmt:clj, check-fmt:js, check-fmt:scss, fmt:clj, fmt:js, fmt:scss, lint:clj, lint:js, lint:renderer-benchmarks, lint:scss, build:test, build:renderer-benchmarks:tests, test, test:quiet, test:renderer-benchmarks, test:coverage, test:storybook, watch:test, test:e2e, translations, watch:app:assets, watch:app:libs, watch:app:main, clear:shadow-cache, clear:wasm, watch, watch:app, watch:storybook, postinstall) — not executed automatically.
+- Contains npm scripts in frontend/text-editor/package.json (dev, coverage, wasm:update, test, fmt:js, test:watch, test:watch:ui, test:watch:e2e) — not executed automatically.
+- Contains npm scripts in library/package.json (clear:shadow-cache, build, build:bundle, fmt, check-fmt, lint, test, watch:test, watch) — not executed automatically.
+- Contains npm scripts in mcp/package.json (build, build:multi-user, build:types, start, start:multi-user, bootstrap, bootstrap:multi-user, client-setup, fmt, fmt:check, test) — not executed automatically.
+- Contains npm scripts in media-processor/package.json (build, start, start:dev, types:check, test, fmt, fmt:check, clean) — not executed automatically.
+- Contains npm scripts in plugins/package.json (start, start:app:runtime, start:app:styles-example, start:plugin:poc-state, start:plugin:contrast, start:plugin:icons, start:plugin:loremipsum, start:plugin:palette, start:plugin:table, start:plugin:renamelayers, start:plugin:colors-to-tokens, start:plugin:poc-tokens, start:plugin:api-test-suite, start:plugin:composable-test-suite, build:runtime, build:plugins, build:styles-example, lint, format, format:check, test, test:e2e, build:doc, release) — not executed automatically.
+- Detected 92 script/build file(s). Automatic execution is disabled by safety policy.
+- External dependencies listed (60). Review before manual environment setup.
