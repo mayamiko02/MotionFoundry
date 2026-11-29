@@ -1,0 +1,11 @@
+# MotionFoundry v2.0 — Python Creative Engine Dependencies
+# Install inside `.venv` via: `./scripts/setup.sh` or `pip install -r requirements.txt`
+imageio-ffmpeg>=0.5.1
+numpy>=1.26.0
+opencv-python-headless>=4.10.0
+OpenTimelineIO>=0.17.0
+Pillow>=10.4.0
+pymediainfo>=6.1.0
+requests>=2.31.0
+scenedetect>=0.6.4
+srt>=3.5.3

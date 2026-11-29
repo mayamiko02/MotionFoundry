@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "motionfoundry": {
+      "type": "local",
+      "command": ["node", "./bin/mf-mcp.js"],
+      "environment": {
+        "MF_AGENT_NAME": "opencode",
+        "MF_MCP_SCOPES": "capabilities:read,projects:read,projects:write,media:read,media:write,engines:execute,skills:read,repos:manage"
+      },
+      "enabled": true
+    }
+  }
+}

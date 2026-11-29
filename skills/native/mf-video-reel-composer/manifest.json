@@ -1,0 +1,141 @@
+{
+  "id": "mf-video-reel-composer",
+  "name": "Vertical & Widescreen Multi-Clip Video Composer",
+  "category": "video-production",
+  "description": "Composes multi-clip 9:16, 16:9, or 1:1 videos with smooth sub-pixel zoom motion, safe-zone typography overlays, spectral voiceover denoising, ducked backing beat, -14 LUFS loudness normalization, and editable OpenTimelineIO (.otio) + MLT (.mlt) interchange timelines.",
+  "version": "1.0.0",
+  "executionMode": "executable",
+  "handlerKey": "video:compose_reel",
+  "requiredEngines": [
+    "video"
+  ],
+  "dependencies": [
+    "python3>=3.11",
+    "opencv-python-headless",
+    "pillow",
+    "opentimelineio",
+    "imageio-ffmpeg"
+  ],
+  "inputSchema": {
+    "type": "object",
+    "required": [
+      "clips"
+    ],
+    "properties": {
+      "projectId": {
+        "type": "string",
+        "description": "Optional Project ID or slug to bind outputs."
+      },
+      "outputName": {
+        "type": "string"
+      },
+      "width": {
+        "type": "integer",
+        "default": 1080
+      },
+      "height": {
+        "type": "integer",
+        "default": 1920
+      },
+      "fps": {
+        "type": "integer",
+        "default": 30
+      },
+      "style": {
+        "type": "string",
+        "enum": [
+          "dynamic_hook",
+          "editorial_showcase"
+        ],
+        "default": "dynamic_hook"
+      },
+      "brandName": {
+        "type": "string",
+        "default": "MOTIONFOUNDRY"
+      },
+      "accentColor": {
+        "type": "string",
+        "default": "#EC268A"
+      },
+      "clips": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "required": [
+            "path"
+          ],
+          "properties": {
+            "path": {
+              "type": "string"
+            },
+            "startSec": {
+              "type": "number"
+            },
+            "endSec": {
+              "type": "number"
+            },
+            "rotate": {
+              "type": "string",
+              "enum": [
+                "none",
+                "ccw90",
+                "cw90"
+              ]
+            },
+            "headline": {
+              "type": "string"
+            },
+            "subline": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  },
+  "outputSchema": {
+    "type": "object",
+    "required": [
+      "outputRelPath",
+      "otioRelPath",
+      "durationSec"
+    ],
+    "properties": {
+      "outputRelPath": {
+        "type": "string"
+      },
+      "otioRelPath": {
+        "type": "string"
+      },
+      "mltRelPath": {
+        "type": "string"
+      },
+      "durationSec": {
+        "type": "number"
+      },
+      "frames": {
+        "type": "integer"
+      }
+    }
+  },
+  "instructions": "Inspect raw clips first via `mf-reverse-video-recipe` or `video.inspect_media` to find speech/action start & end timestamps and rotation metadata, then invoke `video.compose_reel`.",
+  "qualityCriteria": [
+    "Output H.264 MP4 has yuv420p pixel format and +faststart moov atom for instant browser/mobile playback.",
+    "Audio stream is normalized to -14 LUFS EBU R128 without clipping (True Peak <= -1.0 dBTP).",
+    "Captions remain inside 9:16 Instagram/TikTok UI safe zones.",
+    "OpenTimelineIO (.otio) and MLT (.mlt) interchange files are generated alongside rendered MP4."
+  ],
+  "testCases": [
+    {
+      "name": "Single or multi-clip 9:16 composition",
+      "assertion": "Produces playable MP4 + valid .otio timeline"
+    }
+  ],
+  "provenance": {
+    "author": "MotionFoundry Core Engineering",
+    "origin": "Original implementation (MIT)"
+  },
+  "license": "MIT",
+  "installRequirements": "Included in MotionFoundry local Python `.venv`."
+}

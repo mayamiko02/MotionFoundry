@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "motionfoundry": {
+      "command": "node",
+      "args": ["./bin/mf-mcp.js"],
+      "env": {
+        "MF_AGENT_NAME": "google-antigravity",
+        "MF_MCP_SCOPES": "capabilities:read,projects:read,projects:write,media:read,media:write,engines:execute,skills:read,repos:manage"
+      }
+    },
+    "motionfoundry_remote": {
+      "serverUrl": "http://127.0.0.1:3000/mcp",
+      "headers": {
+        "Authorization": "Bearer <MF_API_TOKEN>"
+      }
+    }
+  }
+}

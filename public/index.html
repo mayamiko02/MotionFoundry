@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MotionFoundry — Production Workspace</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Mobile overlay -->
+    <div id="sidebar-backdrop" class="sidebar-backdrop hidden"></div>
+
+    <!-- LEFT SIDEBAR -->
+    <aside id="sidebar" class="sidebar" aria-label="Workspace navigation">
+      <div class="brand-header">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"></polygon>
+            <line x1="12" y1="22" x2="12" y2="15.5"></line>
+            <polyline points="22 8.5 12 15.5 2 8.5"></polyline>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">MotionFoundry</span>
+          <span class="brand-subtitle">Creative Studio Server</span>
+        </div>
+      </div>
+
+      <nav class="nav-list" id="nav-list">
+        <div class="studio-nav-divider">Production Platform</div>
+        <button class="nav-item active" data-section="home" type="button">
+          <span class="nav-icon" data-icon="home"></span>
+          <span class="nav-label">Command Center</span>
+        </button>
+        <button class="nav-item" data-section="studio-projects" type="button">
+          <span class="nav-icon" data-icon="project"></span>
+          <span class="nav-label">Projects &amp; Exports</span>
+          <span id="projects-count-badge" class="nav-badge">1</span>
+        </button>
+        <button class="nav-item" data-section="creative-studios" type="button">
+          <span class="nav-icon" data-icon="video"></span>
+          <span class="nav-label">Creative Studios</span>
+        </button>
+        <button class="nav-item" data-section="reverse-lab" type="button">
+          <span class="nav-icon" data-icon="search"></span>
+          <span class="nav-label">Reverse Eng. Lab</span>
+        </button>
+        <button class="nav-item" data-section="jobs-workflows" type="button">
+          <span class="nav-icon" data-icon="list"></span>
+          <span class="nav-label">Jobs &amp; Workflows</span>
+          <span id="active-jobs-badge" class="nav-badge">0</span>
+        </button>
+        <button class="nav-item" data-section="agent-hub" type="button">
+          <span class="nav-icon" data-icon="shield"></span>
+          <span class="nav-label">Agents, Repos &amp; Auth</span>
+        </button>
+
+        <div class="studio-nav-divider">Media &amp; Libraries</div>
+        <button class="nav-item" data-section="videos" type="button">
+          <span class="nav-icon" data-icon="video"></span>
+          <span class="nav-label">Videos</span>
+        </button>
+        <button class="nav-item" data-section="audio" type="button">
+          <span class="nav-icon" data-icon="audio"></span>
+          <span class="nav-label">Audio</span>
+        </button>
+        <button class="nav-item" data-section="images" type="button">
+          <span class="nav-icon" data-icon="image"></span>
+          <span class="nav-label">Images</span>
+        </button>
+        <button class="nav-item" data-section="documents" type="button">
+          <span class="nav-icon" data-icon="document"></span>
+          <span class="nav-label">Documents</span>
+        </button>
+        <button class="nav-item" data-section="assets" type="button">
+          <span class="nav-icon" data-icon="asset"></span>
+          <span class="nav-label">Assets</span>
+        </button>
+        <button class="nav-item" data-section="projects" type="button">
+          <span class="nav-icon" data-icon="folder"></span>
+          <span class="nav-label">Project Files</span>
+        </button>
+        <button class="nav-item" data-section="skills" type="button">
+          <span class="nav-icon" data-icon="skills"></span>
+          <span class="nav-label">Skills Library</span>
+          <span id="skills-count-badge" class="nav-badge">0</span>
+        </button>
+        <button class="nav-item" data-section="downloads" type="button">
+          <span class="nav-icon" data-icon="download"></span>
+          <span class="nav-label">Downloads</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="storage-card">
+          <div class="storage-card-header">
+            <span class="storage-title">Storage Usage</span>
+            <span id="storage-percent" class="storage-percent">0%</span>
+          </div>
+          <div class="storage-bar-track">
+            <div id="storage-bar-fill" class="storage-bar-fill" style="width: 0%"></div>
+          </div>
+          <div id="storage-detail" class="storage-detail">0 B of 10 GB used</div>
+        </div>
+
+        <div class="sidebar-utility-row">
+          <button id="open-trash-btn" class="utility-btn" type="button" title="Recover accidentally deleted files">
+            <span class="nav-icon" data-icon="trash"></span>
+            <span>Trash</span>
+            <span id="trash-count-badge" class="utility-count">0</span>
+          </button>
+          <button id="open-backups-btn" class="utility-btn" type="button" title="Workspace backups & settings">
+            <span class="nav-icon" data-icon="shield"></span>
+            <span>Backups</span>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN WORKSPACE AREA -->
+    <div class="workspace-column">
+      <!-- COMMAND / TOP BAR -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="mobile-menu-btn" class="icon-btn mobile-only" type="button" aria-label="Toggle navigation">
+            <span data-icon="menu"></span>
+          </button>
+          <nav id="breadcrumbs" class="breadcrumbs" aria-label="Folder path"></nav>
+        </div>
+
+        <div class="topbar-center">
+          <div class="search-box">
+            <span class="search-icon" data-icon="search"></span>
+            <input
+              id="global-search"
+              type="search"
+              placeholder="Search files, folders, or skills..."
+              autocomplete="off"
+            />
+            <button id="clear-search-btn" class="clear-search hidden" type="button" aria-label="Clear search">&times;</button>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <input id="file-upload-input" type="file" multiple class="visually-hidden" />
+          <button id="new-folder-btn" class="btn btn-secondary" type="button">
+            <span data-icon="folderPlus"></span>
+            <span>New Folder</span>
+          </button>
+          <button id="upload-btn" class="btn btn-primary" type="button">
+            <span data-icon="upload"></span>
+            <span>Upload</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- SUB-TOOLBAR (Sort, Filter, View Toggle) -->
+      <div id="explorer-toolbar" class="subtoolbar">
+        <div class="subtoolbar-left">
+          <span id="current-count-label" class="muted-meta">0 items</span>
+          <span id="upload-limit-pill" class="limit-pill" title="Click to adjust upload limit">Max upload: 500 MB</span>
+          <span id="toolchain-status-pill" class="limit-pill" title="Inspect installed creative engines & media toolchain">Toolchain: Active</span>
+        </div>
+
+        <div class="subtoolbar-right">
+          <label class="control-inline" for="filter-kind">
+            <span>Type</span>
+            <select id="filter-kind" class="select-compact">
+              <option value="">All types</option>
+              <option value="folder">Folders</option>
+              <option value="video">Video</option>
+              <option value="audio">Audio</option>
+              <option value="image">Image</option>
+              <option value="text">Text / Docs</option>
+              <option value="code">Code / Config</option>
+              <option value="pdf">PDF</option>
+              <option value="project">Project Files</option>
+              <option value="asset">Assets</option>
+              <option value="archive">Archives</option>
+            </select>
+          </label>
+
+          <label class="control-inline" for="sort-by">
+            <span>Sort</span>
+            <select id="sort-by" class="select-compact">
+              <option value="name-asc">Name (A–Z)</option>
+              <option value="name-desc">Name (Z–A)</option>
+              <option value="date-desc">Modified (Newest)</option>
+              <option value="date-asc">Modified (Oldest)</option>
+              <option value="size-desc">Size (Largest)</option>
+              <option value="size-asc">Size (Smallest)</option>
+              <option value="type-asc">Type</option>
+            </select>
+          </label>
+
+          <div class="view-toggle" role="group" aria-label="View layout">
+            <button id="view-grid-btn" class="toggle-btn active" type="button" title="Grid view" aria-label="Grid view">
+              <span data-icon="grid"></span>
+            </button>
+            <button id="view-list-btn" class="toggle-btn" type="button" title="List view" aria-label="List view">
+              <span data-icon="list"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- UPLOAD PROGRESS TRAY -->
+      <div id="upload-tray" class="upload-tray hidden" aria-live="polite">
+        <div class="upload-tray-header">
+          <span id="upload-tray-title">Uploading files...</span>
+          <button id="close-upload-tray" class="icon-btn-sm" type="button" title="Dismiss">&times;</button>
+        </div>
+        <div id="upload-tray-list" class="upload-tray-list"></div>
+      </div>
+
+      <!-- CONTENT + INSPECTOR SPLIT -->
+      <div class="content-split">
+        <main id="main-stage" class="main-stage" tabindex="-1">
+          <!-- Global Drag-and-Drop Overlay -->
+          <div id="drop-overlay" class="drop-overlay hidden">
+            <div class="drop-overlay-box">
+              <div class="drop-icon" data-icon="upload"></div>
+              <div class="drop-title">Drop files to upload</div>
+              <div id="drop-target-label" class="drop-subtitle">Destination: Auto-sorted by media type</div>
+            </div>
+          </div>
+
+          <!-- HOME / COMMAND CENTER VIEW -->
+          <section id="home-view" class="stage-view">
+            <div id="live-platform-kpis" class="studio-kpi-grid"></div>
+
+            <div class="home-dropzone" id="home-dropzone">
+              <div class="home-dropzone-inner">
+                <span class="dropzone-icon" data-icon="upload"></span>
+                <div>
+                  <div class="dropzone-heading">Drag &amp; drop media, project files, or archives here</div>
+                  <div class="dropzone-sub">
+                    Files dropped on Command Center are automatically routed into Videos, Audio, Images, Documents, Projects, Assets, or Downloads — or <button id="home-browse-trigger" class="link-btn" type="button">browse from computer</button>.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div id="reels-showcase-section" class="section-block hidden">
+              <div class="section-header">
+                <h2>Edited Reel Variations (Instagram &amp; TikTok · 9:16)</h2>
+                <span class="muted-meta">1080&times;1920 · 50 fps · H.264 + AAC</span>
+              </div>
+              <div id="reels-showcase-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px"></div>
+            </div>
+
+            <div class="section-block">
+              <div class="section-header">
+                <h2>Workspace Directories</h2>
+              </div>
+              <div id="home-RootCards" class="category-grid"></div>
+            </div>
+
+            <div class="section-block">
+              <div class="section-header">
+                <h2>Recent Files</h2>
+                <span id="recent-files-count" class="muted-meta">0 files</span>
+              </div>
+              <div id="recent-files-container"></div>
+            </div>
+          </section>
+
+          <!-- FILE EXPLORER VIEW -->
+          <section id="explorer-view" class="stage-view hidden">
+            <div id="explorer-drop-strip" class="explorer-drop-strip">
+              <span data-icon="upload"></span>
+              <span>Drop files anywhere in this pane to upload into <strong id="strip-folder-name">/</strong></span>
+            </div>
+            <div id="explorer-items-container"></div>
+          </section>
+
+          <!-- SKILLS LIBRARY VIEW -->
+          <section id="skills-view" class="stage-view hidden">
+            <div class="skills-header-bar">
+              <div>
+                <h1 class="skills-title">Skills Library</h1>
+                <p class="skills-subtitle">
+                  Organise reusable AI agent skills, GitHub repositories, motion templates, and production workflows. Imported code is passively inspected and never executed automatically.
+                </p>
+              </div>
+              <div class="skills-actions">
+                <button id="import-github-skill-btn" class="btn btn-primary" type="button">
+                  <span data-icon="github"></span>
+                  <span>Import GitHub Repo</span>
+                </button>
+                <button id="upload-archive-skill-btn" class="btn btn-secondary" type="button">
+                  <span data-icon="archive"></span>
+                  <span>Import Archive</span>
+                </button>
+                <button id="create-manual-skill-btn" class="btn btn-secondary" type="button">
+                  <span data-icon="plus"></span>
+                  <span>New Skill</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="skills-filter-row" style="align-items:center;justify-content:space-between;gap:10px">
+              <div style="display:flex;flex-wrap:wrap;gap:6px">
+                <button class="chip active" data-skill-cat="" type="button">All</button>
+                <button class="chip" data-skill-cat="github-repo" type="button">GitHub Repos</button>
+                <button class="chip" data-skill-cat="agent-skill" type="button">AI Agent Skills</button>
+                <button class="chip" data-skill-cat="video-workflow" type="button">Video Workflows</button>
+                <button class="chip" data-skill-cat="motion-template" type="button">Motion Templates</button>
+                <button class="chip" data-skill-cat="animation-tool" type="button">Animation Tools</button>
+                <button class="chip" data-skill-cat="documentation" type="button">Documentation</button>
+                <button class="chip" data-skill-cat="production-instructions" type="button">Production Instructions</button>
+              </div>
+              <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+                <select id="skills-repo-filter" class="select-compact" aria-label="Filter by repository">
+                  <option value="">All Sources</option>
+                </select>
+                <input
+                  id="skills-search-input"
+                  class="select-compact"
+                  type="search"
+                  placeholder="Filter installed skills..."
+                  style="min-width:190px"
+                />
+                <span id="skills-filtered-count" class="muted-meta"></span>
+              </div>
+            </div>
+
+            <div id="skills-grid" class="skills-grid"></div>
+          </section>
+
+          <!-- STUDIO PROJECTS & PORTABLE EXPORTS VIEW -->
+          <section id="studio-projects-view" class="stage-view hidden"></section>
+
+          <!-- CREATIVE STUDIOS VIEW (Video, Graphic Design, Animation, Audio) -->
+          <section id="creative-studios-view" class="stage-view hidden"></section>
+
+          <!-- REVERSE ENGINEERING LAB VIEW -->
+          <section id="reverse-lab-view" class="stage-view hidden"></section>
+
+          <!-- JOBS, WORKFLOWS & NATIVE SKILLS VIEW -->
+          <section id="jobs-workflows-view" class="stage-view hidden"></section>
+
+          <!-- AGENTS (MCP), REPOSITORY MANAGER & SECURITY HUB VIEW -->
+          <section id="agent-hub-view" class="stage-view hidden"></section>
+        </main>
+
+        <!-- RIGHT PREVIEW & METADATA INSPECTOR -->
+        <aside id="inspector-pane" class="inspector-pane hidden" aria-label="Details and preview">
+          <div class="inspector-header">
+            <span id="inspector-kind-badge" class="kind-badge">FILE</span>
+            <button id="close-inspector-btn" class="icon-btn-sm" type="button" title="Close inspector">&times;</button>
+          </div>
+          <div id="inspector-body" class="inspector-body"></div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL DIALOG CONTAINER -->
+  <div id="modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div id="modal-card" class="modal-card">
+      <div class="modal-header">
+        <h3 id="modal-title">Dialog</h3>
+        <button id="modal-close-btn" class="icon-btn-sm" type="button" aria-label="Close">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast-Stack" class="toast-stack" aria-live="polite"></div>
+
+  <script src="/app.js"></script>
+  <script src="/studio-v2.js"></script>
+</body>
+</html>
