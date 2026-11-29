@@ -28,10 +28,35 @@
       </div>
 
       <nav class="nav-list" id="nav-list">
+        <div class="studio-nav-divider">Production Platform</div>
         <button class="nav-item active" data-section="home" type="button">
           <span class="nav-icon" data-icon="home"></span>
-          <span class="nav-label">Home</span>
+          <span class="nav-label">Command Center</span>
         </button>
+        <button class="nav-item" data-section="studio-projects" type="button">
+          <span class="nav-icon" data-icon="project"></span>
+          <span class="nav-label">Projects &amp; Exports</span>
+          <span id="projects-count-badge" class="nav-badge">1</span>
+        </button>
+        <button class="nav-item" data-section="creative-studios" type="button">
+          <span class="nav-icon" data-icon="video"></span>
+          <span class="nav-label">Creative Studios</span>
+        </button>
+        <button class="nav-item" data-section="reverse-lab" type="button">
+          <span class="nav-icon" data-icon="search"></span>
+          <span class="nav-label">Reverse Eng. Lab</span>
+        </button>
+        <button class="nav-item" data-section="jobs-workflows" type="button">
+          <span class="nav-icon" data-icon="list"></span>
+          <span class="nav-label">Jobs &amp; Workflows</span>
+          <span id="active-jobs-badge" class="nav-badge">0</span>
+        </button>
+        <button class="nav-item" data-section="agent-hub" type="button">
+          <span class="nav-icon" data-icon="shield"></span>
+          <span class="nav-label">Agents, Repos &amp; Auth</span>
+        </button>
+
+        <div class="studio-nav-divider">Media &amp; Libraries</div>
         <button class="nav-item" data-section="videos" type="button">
           <span class="nav-icon" data-icon="video"></span>
           <span class="nav-label">Videos</span>
@@ -53,8 +78,8 @@
           <span class="nav-label">Assets</span>
         </button>
         <button class="nav-item" data-section="projects" type="button">
-          <span class="nav-icon" data-icon="project"></span>
-          <span class="nav-label">Projects</span>
+          <span class="nav-icon" data-icon="folder"></span>
+          <span class="nav-label">Project Files</span>
         </button>
         <button class="nav-item" data-section="skills" type="button">
           <span class="nav-icon" data-icon="skills"></span>
@@ -201,15 +226,17 @@
             </div>
           </div>
 
-          <!-- HOME VIEW -->
+          <!-- HOME / COMMAND CENTER VIEW -->
           <section id="home-view" class="stage-view">
+            <div id="live-platform-kpis" class="studio-kpi-grid"></div>
+
             <div class="home-dropzone" id="home-dropzone">
               <div class="home-dropzone-inner">
                 <span class="dropzone-icon" data-icon="upload"></span>
                 <div>
                   <div class="dropzone-heading">Drag &amp; drop media, project files, or archives here</div>
                   <div class="dropzone-sub">
-                    Files dropped on Home are automatically routed into Videos, Audio, Images, Documents, Projects, Assets, or Downloads — or <button id="home-browse-trigger" class="link-btn" type="button">browse from computer</button>.
+                    Files dropped on Command Center are automatically routed into Videos, Audio, Images, Documents, Projects, Assets, or Downloads — or <button id="home-browse-trigger" class="link-btn" type="button">browse from computer</button>.
                   </div>
                 </div>
               </div>
@@ -301,6 +328,21 @@
 
             <div id="skills-grid" class="skills-grid"></div>
           </section>
+
+          <!-- STUDIO PROJECTS & PORTABLE EXPORTS VIEW -->
+          <section id="studio-projects-view" class="stage-view hidden"></section>
+
+          <!-- CREATIVE STUDIOS VIEW (Video, Graphic Design, Animation, Audio) -->
+          <section id="creative-studios-view" class="stage-view hidden"></section>
+
+          <!-- REVERSE ENGINEERING LAB VIEW -->
+          <section id="reverse-lab-view" class="stage-view hidden"></section>
+
+          <!-- JOBS, WORKFLOWS & NATIVE SKILLS VIEW -->
+          <section id="jobs-workflows-view" class="stage-view hidden"></section>
+
+          <!-- AGENTS (MCP), REPOSITORY MANAGER & SECURITY HUB VIEW -->
+          <section id="agent-hub-view" class="stage-view hidden"></section>
         </main>
 
         <!-- RIGHT PREVIEW & METADATA INSPECTOR -->
@@ -330,5 +372,6 @@
   <div id="toast-Stack" class="toast-stack" aria-live="polite"></div>
 
   <script src="/app.js"></script>
+  <script src="/studio-v2.js"></script>
 </body>
 </html>

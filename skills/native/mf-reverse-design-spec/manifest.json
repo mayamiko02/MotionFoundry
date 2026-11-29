@@ -1,0 +1,73 @@
+{
+  "id": "mf-reverse-design-spec",
+  "name": "Graphic Design Layout, Contrast & Palette Analyzer",
+  "category": "reverse-engineering",
+  "description": "Extracts dominant colour palette shares, WCAG relative-luminance contrast ratio, negative-space percentage, and horizontal alignment symmetry from a reference graphic or poster.",
+  "version": "1.0.0",
+  "executionMode": "executable",
+  "handlerKey": "reverse_lab:analyze_image",
+  "requiredEngines": [
+    "reverse_lab"
+  ],
+  "dependencies": [
+    "opencv-python-headless",
+    "numpy"
+  ],
+  "inputSchema": {
+    "type": "object",
+    "required": [
+      "path"
+    ],
+    "properties": {
+      "projectId": {
+        "type": "string"
+      },
+      "path": {
+        "type": "string"
+      }
+    }
+  },
+  "outputSchema": {
+    "type": "object",
+    "required": [
+      "dimensions",
+      "palette",
+      "contrastRatio",
+      "reproducibleDesignSpec"
+    ],
+    "properties": {
+      "dimensions": {
+        "type": "object"
+      },
+      "palette": {
+        "type": "array"
+      },
+      "contrastRatio": {
+        "type": "number"
+      },
+      "wcagAA": {
+        "type": "boolean"
+      },
+      "reproducibleDesignSpec": {
+        "type": "object"
+      }
+    }
+  },
+  "instructions": "Inspect reference imagery to derive accessible colour palettes and layout alignment specs.",
+  "qualityCriteria": [
+    "Reports WCAG AA contrast compliance accurately.",
+    "Outputs 5-cluster hex palette with share percentages."
+  ],
+  "testCases": [
+    {
+      "name": "Poster contrast & palette extraction",
+      "assertion": "Returns palette length 5 and contrastRatio >= 1"
+    }
+  ],
+  "provenance": {
+    "author": "MotionFoundry Core Engineering",
+    "origin": "Original implementation (MIT)"
+  },
+  "license": "MIT",
+  "installRequirements": "Included in MotionFoundry local Python `.venv`."
+}

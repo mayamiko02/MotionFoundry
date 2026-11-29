@@ -222,6 +222,23 @@
       return;
     }
 
+    const v2Sections = new Set([
+      'studio-projects',
+      'creative-studios',
+      'reverse-lab',
+      'jobs-workflows',
+      'agent-hub'
+    ]);
+    if (v2Sections.has(sectionKey)) {
+      state.currentPath = '';
+      closeInspector();
+      renderStageVisibility();
+      if (window.MotionFoundryStudioV2 && typeof window.MotionFoundryStudioV2.openSection === 'function') {
+        await window.MotionFoundryStudioV2.openSection(sectionKey);
+      }
+      return;
+    }
+
     await openDirectory(sectionKey);
   }
 
@@ -273,15 +290,28 @@
     const toolbarEl = document.getElementById('explorer-toolbar');
     const newFolderBtn = document.getElementById('new-folder-btn');
 
+    const v2Ids = [
+      'studio-projects',
+      'creative-studios',
+      'reverse-lab',
+      'jobs-workflows',
+      'agent-hub'
+    ];
+    const isV2 = v2Ids.includes(state.activeSection) && !state.searchQuery;
     const isHome = state.activeSection === 'home' && !state.searchQuery;
     const isSkills = state.activeSection === 'skills' && !state.searchQuery;
-    const isExplorer = !isHome && !isSkills;
+    const isExplorer = !isHome && !isSkills && !isV2;
 
     homeEl.classList.toggle('hidden', !isHome);
     skillsEl.classList.toggle('hidden', !isSkills);
     expEl.classList.toggle('hidden', !isExplorer);
-    toolbarEl.classList.toggle('hidden', isSkills);
-    newFolderBtn.classList.toggle('hidden', isHome || isSkills || Boolean(state.searchQuery));
+    v2Ids.forEach((vid) => {
+      const el = document.getElementById(`${vid}-view`);
+      if (el) el.classList.toggle('hidden', state.activeSection !== vid || Boolean(state.searchQuery));
+    });
+
+    toolbarEl.classList.toggle('hidden', isSkills || isV2);
+    newFolderBtn.classList.toggle('hidden', isHome || isSkills || isV2 || Boolean(state.searchQuery));
 
     document.getElementById('view-grid-btn').classList.toggle('active', state.viewMode === 'grid');
     document.getElementById('view-list-btn').classList.toggle('active', state.viewMode === 'list');

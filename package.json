@@ -1,18 +1,24 @@
 {
   "name": "motionfoundry",
-  "version": "1.0.0",
-  "description": "Local creative production server and web-based media management & AI skills workspace.",
+  "version": "2.0.0",
+  "description": "Independent AI-powered creative production platform, universal MCP server, multi-domain media engine, and black-and-white studio workspace.",
   "main": "src/server.js",
+  "bin": {
+    "mf": "./bin/mf.js",
+    "mf-mcp": "./bin/mf-mcp.js"
+  },
   "scripts": {
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
+    "mcp": "node bin/mf-mcp.js",
+    "cli": "node bin/mf.js",
     "test": "node --test tests/*.test.js",
     "install-curated-skills": "node scripts/install-curated-skills.js",
     "backup": "node scripts/backup.js create",
     "restore": "node scripts/backup.js restore"
   },
   "engines": {
-    "node": ">=20.0.0"
+    "node": ">=22.0.0"
   },
   "license": "MIT",
   "dependencies": {

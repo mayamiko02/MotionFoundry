@@ -1,0 +1,99 @@
+{
+  "id": "mf-kinetic-typography-animator",
+  "name": "Procedural 2D Kinetic Typography & 3D Scene Builder",
+  "category": "animation-motion",
+  "description": "Renders procedural 2D kinetic typography & orbital motion graphics to H.264 MP4 with synchronized sound design, preserving an editable motion JSON spec and a Blender Python (`bpy`) 3D scene generator script.",
+  "version": "1.0.0",
+  "executionMode": "executable",
+  "handlerKey": "animation:render_kinetic_typography",
+  "requiredEngines": [
+    "animation"
+  ],
+  "dependencies": [
+    "pillow",
+    "numpy",
+    "imageio-ffmpeg"
+  ],
+  "inputSchema": {
+    "type": "object",
+    "required": [
+      "headline"
+    ],
+    "properties": {
+      "projectId": {
+        "type": "string"
+      },
+      "headline": {
+        "type": "string"
+      },
+      "subheadline": {
+        "type": "string"
+      },
+      "brandName": {
+        "type": "string"
+      },
+      "width": {
+        "type": "integer",
+        "default": 1080
+      },
+      "height": {
+        "type": "integer",
+        "default": 1080
+      },
+      "fps": {
+        "type": "integer",
+        "default": 30
+      },
+      "durationSec": {
+        "type": "number",
+        "default": 4
+      },
+      "accentColor": {
+        "type": "string",
+        "default": "#EC268A"
+      }
+    }
+  },
+  "outputSchema": {
+    "type": "object",
+    "required": [
+      "outputRelPath",
+      "motionSpecRelPath",
+      "blenderScriptRelPath"
+    ],
+    "properties": {
+      "outputRelPath": {
+        "type": "string"
+      },
+      "motionSpecRelPath": {
+        "type": "string"
+      },
+      "blenderScriptRelPath": {
+        "type": "string"
+      },
+      "durationSec": {
+        "type": "number"
+      },
+      "frames": {
+        "type": "integer"
+      }
+    }
+  },
+  "instructions": "Invoke to produce animated title cards, kinetic social bumpers, and companion Blender 3D scripts.",
+  "qualityCriteria": [
+    "MP4 frame count matches `fps * durationSec`.",
+    "Preserves editable `.motion.json` and `.blender.py` scripts inside the project."
+  ],
+  "testCases": [
+    {
+      "name": "2-second kinetic bumper",
+      "assertion": "Renders valid H.264 MP4 + motion JSON + bpy script"
+    }
+  ],
+  "provenance": {
+    "author": "MotionFoundry Core Engineering",
+    "origin": "Original implementation (MIT)"
+  },
+  "license": "MIT",
+  "installRequirements": "Included in MotionFoundry local Python `.venv`."
+}

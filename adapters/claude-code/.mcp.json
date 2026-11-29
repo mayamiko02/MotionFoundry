@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "motionfoundry": {
+      "command": "node",
+      "args": ["./bin/mf-mcp.js"],
+      "env": {
+        "MF_AGENT_NAME": "claude-code",
+        "MF_MCP_SCOPES": "capabilities:read,projects:read,projects:write,media:read,media:write,engines:execute,skills:read,repos:manage"
+      }
+    }
+  }
+}

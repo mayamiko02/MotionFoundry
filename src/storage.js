@@ -119,7 +119,7 @@ class StorageService {
       }
     }
 
-    return { absPath: target, relPath: normalized };
+    return { absPath: target, relPath: normalized, normalizedRel: normalized };
   }
 
   toRelPath(absPath) {
@@ -524,9 +524,23 @@ class StorageService {
     const chosenRecent = recentHeap.length > 0 ? recentHeap : fallbackSkillRecent;
     const recentFiles = chosenRecent.map((r) => this.statEntry(r.full));
 
+    let filesystemTotalBytes = null;
+    let filesystemFreeBytes = null;
+    try {
+      if (typeof fs.statfsSync === 'function') {
+        const sfs = fs.statfsSync(this.config.paths.storageRoot);
+        filesystemTotalBytes = Number(sfs.blocks) * Number(sfs.bsize);
+        filesystemFreeBytes = Number(sfs.bavail) * Number(sfs.bsize);
+      }
+    } catch {}
+
     return {
       totalBytes,
       quotaBytes: this.config.storageQuotaBytes,
+      quotaMode: 'soft_display_budget',
+      filesystemTotalBytes,
+      filesystemFreeBytes,
+      storageRoot: this.config.paths.storageRoot,
       totalFiles,
       categories: categoryTotals,
       recentFiles,

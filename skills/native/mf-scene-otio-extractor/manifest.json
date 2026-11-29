@@ -1,0 +1,72 @@
+{
+  "id": "mf-scene-otio-extractor",
+  "name": "Automated Scene Cut Detector & OpenTimelineIO Exporter",
+  "category": "video-production",
+  "description": "Detects exact frame/timecode shot boundaries using PySceneDetect + OpenCV and writes an OpenTimelineIO (`.otio`) interchange file.",
+  "version": "1.0.0",
+  "executionMode": "executable",
+  "handlerKey": "video:detect_scenes",
+  "requiredEngines": [
+    "video"
+  ],
+  "dependencies": [
+    "scenedetect",
+    "opencv-python-headless",
+    "opentimelineio"
+  ],
+  "inputSchema": {
+    "type": "object",
+    "required": [
+      "path"
+    ],
+    "properties": {
+      "projectId": {
+        "type": "string"
+      },
+      "path": {
+        "type": "string"
+      },
+      "exportOtio": {
+        "type": "boolean",
+        "default": true
+      }
+    }
+  },
+  "outputSchema": {
+    "type": "object",
+    "required": [
+      "scene_count",
+      "scenes"
+    ],
+    "properties": {
+      "scene_count": {
+        "type": "integer"
+      },
+      "fps": {
+        "type": "number"
+      },
+      "otioRelPath": {
+        "type": "string"
+      },
+      "scenes": {
+        "type": "array"
+      }
+    }
+  },
+  "instructions": "Use to split multi-cut edits or generate NLE timelines automatically.",
+  "qualityCriteria": [
+    "Valid `.otio` JSON schema readable by OpenTimelineIO adapters."
+  ],
+  "testCases": [
+    {
+      "name": "Detect cuts on synthetic 2-shot video",
+      "assertion": "scene_count >= 2 and .otio file written"
+    }
+  ],
+  "provenance": {
+    "author": "MotionFoundry Core Engineering",
+    "origin": "Original implementation (MIT)"
+  },
+  "license": "MIT",
+  "installRequirements": "Included in MotionFoundry local Python `.venv`."
+}

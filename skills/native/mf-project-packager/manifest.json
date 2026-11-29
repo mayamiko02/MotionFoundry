@@ -1,0 +1,65 @@
+{
+  "id": "mf-project-packager",
+  "name": "Portable Project Archive & Manifest Exporter",
+  "category": "project-portability",
+  "description": "Packages a project’s editable source files, interchange timelines, rendered outputs, and version history into a self-describing `.mfpkg.tar.gz` bundle.",
+  "version": "1.0.0",
+  "executionMode": "executable",
+  "handlerKey": "exporter:package_project",
+  "requiredEngines": [],
+  "dependencies": [
+    "tar"
+  ],
+  "inputSchema": {
+    "type": "object",
+    "required": [
+      "projectId"
+    ],
+    "properties": {
+      "projectId": {
+        "type": "string"
+      },
+      "includeLargeSources": {
+        "type": "boolean",
+        "default": true
+      }
+    }
+  },
+  "outputSchema": {
+    "type": "object",
+    "required": [
+      "packageRelPath",
+      "manifest"
+    ],
+    "properties": {
+      "packageRelPath": {
+        "type": "string"
+      },
+      "sizeBytes": {
+        "type": "integer"
+      },
+      "includedCount": {
+        "type": "integer"
+      },
+      "manifest": {
+        "type": "object"
+      }
+    }
+  },
+  "instructions": "Run at milestone completion to generate a portable handoff package.",
+  "qualityCriteria": [
+    "Includes `manifest.mfpkg.json` distinguishing `native_editable`, `interchange`, and `rendered_output` assets."
+  ],
+  "testCases": [
+    {
+      "name": "Export project bundle",
+      "assertion": "Creates valid .mfpkg.tar.gz containing manifest.mfpkg.json"
+    }
+  ],
+  "provenance": {
+    "author": "MotionFoundry Core Engineering",
+    "origin": "Original implementation (MIT)"
+  },
+  "license": "MIT",
+  "installRequirements": "POSIX `tar` utility."
+}

@@ -1,0 +1,108 @@
+{
+  "id": "mf-vector-poster-designer",
+  "name": "Editable SVG Vector & Multi-Format Graphic Designer",
+  "category": "graphic-design",
+  "description": "Generates original brand logos, social media cards, posters, and editorial covers as genuinely editable layered W3C SVG 1.1 files alongside JSON design specs and high-DPI PNG, JPEG, and PDF renders.",
+  "version": "1.0.0",
+  "executionMode": "executable",
+  "handlerKey": "design:create_graphic",
+  "requiredEngines": [
+    "design"
+  ],
+  "dependencies": [
+    "pillow"
+  ],
+  "inputSchema": {
+    "type": "object",
+    "required": [
+      "headline"
+    ],
+    "properties": {
+      "projectId": {
+        "type": "string"
+      },
+      "template": {
+        "type": "string",
+        "enum": [
+          "social_poster",
+          "logo_mark"
+        ],
+        "default": "social_poster"
+      },
+      "width": {
+        "type": "integer",
+        "default": 1080
+      },
+      "height": {
+        "type": "integer",
+        "default": 1350
+      },
+      "headline": {
+        "type": "string"
+      },
+      "subheadline": {
+        "type": "string"
+      },
+      "brandName": {
+        "type": "string"
+      },
+      "badgeText": {
+        "type": "string"
+      },
+      "backgroundColor": {
+        "type": "string",
+        "default": "#0A0A0C"
+      },
+      "foregroundColor": {
+        "type": "string",
+        "default": "#FFFFFF"
+      },
+      "accentColor": {
+        "type": "string",
+        "default": "#EC268A"
+      }
+    }
+  },
+  "outputSchema": {
+    "type": "object",
+    "required": [
+      "editableSvgRelPath",
+      "pngRelPath",
+      "pdfRelPath"
+    ],
+    "properties": {
+      "editableSvgRelPath": {
+        "type": "string"
+      },
+      "designSpecRelPath": {
+        "type": "string"
+      },
+      "pngRelPath": {
+        "type": "string"
+      },
+      "jpgRelPath": {
+        "type": "string"
+      },
+      "pdfRelPath": {
+        "type": "string"
+      }
+    }
+  },
+  "instructions": "Creates a layered SVG (`layer-background`, `layer-accents`, `layer-header`, `layer-typography`) editable in Inkscape, Penpot, Graphite, or any vector tool, plus raster/PDF deliverables.",
+  "qualityCriteria": [
+    "SVG parses cleanly as valid XML with named `<g id=\"layer-*\">` groups and editable `<text>` nodes.",
+    "Simultaneously exports PNG, JPEG, and PDF renders."
+  ],
+  "testCases": [
+    {
+      "name": "Generate editable SVG + PNG + PDF poster",
+      "assertion": "All 4 files exist and SVG contains editable text layers"
+    }
+  ],
+  "provenance": {
+    "author": "MotionFoundry Core Engineering",
+    "origin": "Original implementation (MIT)"
+  },
+  "license": "MIT",
+  "installRequirements": "Built-in Node SVG generator + Python Pillow rasterizer."
+}

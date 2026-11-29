@@ -10,6 +10,8 @@ const { BackupService } = require('./backup');
 const { MediaToolsService } = require('./media-tools');
 const { seedInitialWorkspace } = require('./seed');
 const { getFileTypeInfo } = require('./mime');
+const { createPlatformServices } = require('./core/bootstrap');
+const { buildOpenApiSpec } = require('./core/openapi');
 
 const SECURITY_HEADERS = {
   'X-Content-Type-Options': 'nosniff',
@@ -109,16 +111,24 @@ function streamFileWithRanges(req, res, absPath, { mime, downloadName = null, in
 }
 
 function createApp(configOverrides = {}) {
-  const config = createConfig(configOverrides);
-  const storage = new StorageService(config);
-  storage.ensureStructure();
-  const skillsService = new SkillsService(config, storage);
-  const backupService = new BackupService(config);
-  const mediaToolsService = new MediaToolsService(config, storage);
-
-  if (configOverrides.seed !== false) {
-    seedInitialWorkspace(config, storage, skillsService);
-  }
+  const services = createPlatformServices(configOverrides);
+  const {
+    config,
+    storage,
+    skillsService,
+    backupService,
+    mediaToolsService,
+    authService,
+    projectService,
+    jobQueue,
+    engineRegistry,
+    exporterService,
+    workflowService,
+    nativeSkills,
+    repoManager,
+    mcpServer,
+    adapterConfigs
+  } = services;
 
   let runtimeMaxUploadBytes = config.maxUploadBytes;
 
@@ -207,7 +217,42 @@ function createApp(configOverrides = {}) {
           }
           runtimeMaxUploadBytes = Math.floor(val);
         }
-        return sendJson(res, 200, { maxUploadBytes: runtimeMaxUploadBytes });
+        if (body.storageQuotaBytes !== undefined) {
+          const qVal = Number(body.storageQuotaBytes);
+          if (!Number.isFinite(qVal) || qVal < 10 * 1024 * 1024 || qVal > 500 * 1024 * 1024 * 1024 * 1024) {
+            throw new StorageError('storageQuotaBytes must be between 10 MB and 500 TB.', 400, 'INVALID_QUOTA');
+          }
+          config.storageQuotaBytes = Math.floor(qVal);
+        }
+        return sendJson(res, 200, {
+          maxUploadBytes: runtimeMaxUploadBytes,
+          storageQuotaBytes: config.storageQuotaBytes
+        });
+      }
+
+      if (pathname === '/api/storage/purge-temp' && method === 'POST') {
+        const ctx = authService.authenticateRequest(req, 'admin');
+        let freedBytes = 0;
+        let removedCount = 0;
+        if (fs.existsSync(config.paths.temp)) {
+          for (const entry of fs.readdirSync(config.paths.temp)) {
+            if (entry === '.gitkeep') continue;
+            const fp = path.join(config.paths.temp, entry);
+            try {
+              const st = fs.statSync(fp);
+              freedBytes += st.isFile() ? st.size : 0;
+              fs.rmSync(fp, { recursive: true, force: true });
+              removedCount += 1;
+            } catch {}
+          }
+        }
+        authService.logAudit({
+          actor: ctx.actor,
+          scope: 'admin',
+          action: 'storage.purge_temp',
+          details: { removedCount, freedBytes }
+        });
+        return sendJson(res, 200, { purged: true, removedCount, freedBytes });
       }
 
       if (pathname === '/api/overview' && method === 'GET') {
@@ -376,7 +421,10 @@ function createApp(configOverrides = {}) {
         }
       }
 
-      const skillMatch = pathname.match(/^\/api\/skills\/([A-Za-z0-9_.-]+)(?:\/(inspect|extract-nested))?$/);
+      const skillMatch =
+        !pathname.startsWith('/api/skills/native') &&
+        !pathname.startsWith('/api/skills/audit') &&
+        pathname.match(/^\/api\/skills\/([A-Za-z0-9_.-]+)(?:\/(inspect|extract-nested))?$/);
       if (skillMatch) {
         const skillId = skillMatch[1];
         const subAction = skillMatch[2];
@@ -439,6 +487,328 @@ function createApp(configOverrides = {}) {
         return sendJson(res, 200, result);
       }
 
+      // --- STREAMABLE HTTP MCP ENDPOINT (POST JSON-RPC 2.0 + GET SSE) ---
+      if (pathname === '/mcp') {
+        const authCtx = authService.authenticateRequest(req);
+        if (method === 'POST') {
+          const rpcBody = await readJsonBody(req, 4 * 1024 * 1024);
+          const rpcRes = await mcpServer.handleJsonRpc(rpcBody, authCtx);
+          if (rpcRes === null) {
+            res.writeHead(202, SECURITY_HEADERS);
+            return res.end();
+          }
+          return sendJson(res, 200, rpcRes);
+        }
+        if (method === 'GET') {
+          res.writeHead(200, {
+            ...SECURITY_HEADERS,
+            'Content-Type': 'text/event-stream; charset=utf-8',
+            'Cache-Control': 'no-cache, no-transform',
+            Connection: 'keep-alive'
+          });
+          res.write(`event: endpoint\ndata: /mcp\n\n`);
+          const hb = setInterval(() => res.write(`: heartbeat\n\n`), 20000);
+          req.on('close', () => clearInterval(hb));
+          return;
+        }
+      }
+
+      // --- OPENAPI 3.1 & CAPABILITIES DISCOVERY ---
+      if (pathname === '/api/openapi.json' && method === 'GET') {
+        const base = `http://${req.headers.host || `127.0.0.1:${config.port}`}`;
+        return sendJson(res, 200, buildOpenApiSpec(base));
+      }
+
+      if (pathname === '/api/capabilities' && method === 'GET') {
+        authService.authenticateRequest(req, 'capabilities:read');
+        const force = parsedUrl.searchParams.get('refresh') === '1';
+        const caps = await engineRegistry.inspectCapabilities({ forceRefresh: force });
+        return sendJson(res, 200, {
+          ...caps,
+          nativeSkillsCount: nativeSkills.listNativeSkills({ onlyEnabled: true }).length,
+          workflowsCount: workflowService.listWorkflows().length,
+          projectsCount: projectService.listProjects().length
+        });
+      }
+
+      if (pathname === '/api/agents/adapters' && method === 'GET') {
+        authService.authenticateRequest(req, 'capabilities:read');
+        return sendJson(res, 200, { adapters: adapterConfigs });
+      }
+
+      // --- PROJECTS & EXPORT PACKAGING ---
+      if (pathname === '/api/projects' && method === 'GET') {
+        authService.authenticateRequest(req, 'projects:read');
+        return sendJson(res, 200, { projects: projectService.listProjects() });
+      }
+
+      if (pathname === '/api/projects' && method === 'POST') {
+        const ctx = authService.authenticateRequest(req, 'projects:write');
+        const body = await readJsonBody(req);
+        const project = projectService.createProject({ ...body, actor: ctx.actor });
+        if (Array.isArray(body.importMediaPaths)) {
+          for (const rel of body.importMediaPaths) {
+            projectService.registerExistingFile(project.id, {
+              relPath: rel,
+              role: 'source_media',
+              copyIntoProject: Boolean(body.copyIntoProject)
+            });
+          }
+        }
+        return sendJson(res, 201, { project: projectService.getProject(project.id) });
+      }
+
+      const projMatch = pathname.match(/^\/api\/projects\/([A-Za-z0-9_.-]+)(?:\/(assets|export|versions))?$/);
+      if (projMatch) {
+        const projId = projMatch[1];
+        const sub = projMatch[2];
+        if (!sub && method === 'GET') {
+          authService.authenticateRequest(req, 'projects:read');
+          const project = projectService.getProject(projId);
+          const jobs = jobQueue.listJobs({ projectId: project.id, limit: 25 });
+          return sendJson(res, 200, { project, jobs });
+        }
+        if (!sub && method === 'PATCH') {
+          const ctx = authService.authenticateRequest(req, 'projects:write');
+          const body = await readJsonBody(req);
+          const project = projectService.updateProject(projId, body, ctx.actor);
+          return sendJson(res, 200, { project });
+        }
+        if (sub === 'assets' && method === 'GET') {
+          authService.authenticateRequest(req, 'projects:read');
+          const role = parsedUrl.searchParams.get('role') || null;
+          return sendJson(res, 200, { assets: projectService.listProjectAssets(projId, role) });
+        }
+        if (sub === 'assets' && method === 'POST') {
+          authService.authenticateRequest(req, 'projects:write');
+          const body = await readJsonBody(req, 10 * 1024 * 1024);
+          const asset =
+            body.content !== undefined
+              ? projectService.writeProjectFile(projId, body)
+              : projectService.registerExistingFile(projId, body);
+          return sendJson(res, 201, { asset });
+        }
+        if (sub === 'export' && method === 'POST') {
+          const ctx = authService.authenticateRequest(req, 'projects:write');
+          const body = await readJsonBody(req);
+          const exported = exporterService.exportProjectPackage(projId, {
+            includeLargeSources: body.includeLargeSources !== false,
+            actor: ctx.actor
+          });
+          return sendJson(res, 201, exported);
+        }
+      }
+
+      // --- JOB QUEUE & REAL-TIME SSE STREAM ---
+      if (pathname === '/api/jobs/stream' && method === 'GET') {
+        authService.authenticateRequest(req, 'projects:read');
+        res.writeHead(200, {
+          ...SECURITY_HEADERS,
+          'Content-Type': 'text/event-stream; charset=utf-8',
+          'Cache-Control': 'no-cache, no-transform',
+          Connection: 'keep-alive'
+        });
+        const onJobUpdated = (job) => res.write(`event: job_updated\ndata: ${JSON.stringify(job)}\n\n`);
+        const onJobEvent = (evt) => res.write(`event: job_event\ndata: ${JSON.stringify(evt)}\n\n`);
+        jobQueue.on('job_updated', onJobUpdated);
+        jobQueue.on('job_event', onJobEvent);
+        res.write(`event: connected\ndata: ${JSON.stringify({ status: 'listening' })}\n\n`);
+        const hb = setInterval(() => res.write(`: keepalive\n\n`), 15000);
+        req.on('close', () => {
+          clearInterval(hb);
+          jobQueue.off('job_updated', onJobUpdated);
+          jobQueue.off('job_event', onJobEvent);
+        });
+        return;
+      }
+
+      if (pathname === '/api/jobs' && method === 'GET') {
+        authService.authenticateRequest(req, 'projects:read');
+        const projectId = parsedUrl.searchParams.get('projectId') || null;
+        const status = parsedUrl.searchParams.get('status') || null;
+        const limit = Number(parsedUrl.searchParams.get('limit') || 50);
+        return sendJson(res, 200, { jobs: jobQueue.listJobs({ projectId, status, limit }) });
+      }
+
+      if (pathname === '/api/jobs' && method === 'POST') {
+        const ctx = authService.authenticateRequest(req, 'engines:execute');
+        const body = await readJsonBody(req);
+        const enqueued = jobQueue.enqueue({
+          projectId: body.projectId || null,
+          type: body.type || 'engine_task',
+          engine: body.engine,
+          operation: body.operation,
+          title: body.title,
+          input: body.input || {},
+          requestedBy: ctx.actor
+        });
+        if (body.wait) {
+          const finished = await jobQueue.waitForJob(enqueued.id, Number(body.timeoutMs) || 300000);
+          return sendJson(res, 200, { job: finished });
+        }
+        return sendJson(res, 202, { job: enqueued });
+      }
+
+      const jobMatch = pathname.match(/^\/api\/jobs\/([A-Za-z0-9_.-]+)$/);
+      if (jobMatch && method === 'GET') {
+        authService.authenticateRequest(req, 'projects:read');
+        return sendJson(res, 200, { job: jobQueue.getJob(jobMatch[1]) });
+      }
+
+      // --- COMPOSABLE WORKFLOWS ---
+      if (pathname === '/api/workflows' && method === 'GET') {
+        authService.authenticateRequest(req, 'projects:read');
+        return sendJson(res, 200, { workflows: workflowService.listWorkflows() });
+      }
+
+      if (pathname === '/api/workflows' && method === 'POST') {
+        authService.authenticateRequest(req, 'projects:write');
+        const body = await readJsonBody(req);
+        return sendJson(res, 201, { workflow: workflowService.createWorkflow(body) });
+      }
+
+      const wfExecMatch = pathname.match(/^\/api\/workflows\/([A-Za-z0-9_.-]+)\/execute$/);
+      if (wfExecMatch && method === 'POST') {
+        const ctx = authService.authenticateRequest(req, 'engines:execute');
+        const body = await readJsonBody(req);
+        const job = workflowService.enqueueWorkflow(wfExecMatch[1], body.params || body.input || {}, ctx.actor);
+        if (body.wait) {
+          const done = await jobQueue.waitForJob(job.id, 300000);
+          return sendJson(res, 200, { job: done });
+        }
+        return sendJson(res, 202, { job });
+      }
+
+      // --- NATIVE MOTIONFOUNDRY SKILLS & 952-SKILL ENGINEERING AUDITOR ---
+      if (pathname === '/api/skills/native' && method === 'GET') {
+        authService.authenticateRequest(req, 'skills:read');
+        const q = parsedUrl.searchParams.get('q') || null;
+        const category = parsedUrl.searchParams.get('category') || null;
+        const onlyEnabled = parsedUrl.searchParams.get('onlyEnabled') === '1';
+        return sendJson(res, 200, { skills: nativeSkills.listNativeSkills({ query: q, category, onlyEnabled }) });
+      }
+
+      const nativeSkillMatch = pathname.match(/^\/api\/skills\/native\/([A-Za-z0-9_.-]+)(?:\/(execute|toggle))?$/);
+      if (nativeSkillMatch) {
+        const nId = nativeSkillMatch[1];
+        const nAct = nativeSkillMatch[2];
+        if (!nAct && method === 'GET') {
+          authService.authenticateRequest(req, 'skills:read');
+          return sendJson(res, 200, { skill: nativeSkills.getNativeSkill(nId) });
+        }
+        if (nAct === 'toggle' && method === 'POST') {
+          authService.authenticateRequest(req, 'skills:write');
+          const body = await readJsonBody(req);
+          return sendJson(res, 200, { skill: nativeSkills.setSkillEnabled(nId, Boolean(body.enabled)) });
+        }
+        if (nAct === 'execute' && method === 'POST') {
+          const ctx = authService.authenticateRequest(req, 'engines:execute');
+          const body = await readJsonBody(req);
+          const job = nativeSkills.executeNativeSkill(nId, body.input || {}, ctx.actor);
+          if (body.wait) {
+            const done = await jobQueue.waitForJob(job.id, 300000);
+            return sendJson(res, 200, { job: done });
+          }
+          return sendJson(res, 202, { job });
+        }
+      }
+
+      if (pathname === '/api/skills/audit' && method === 'GET') {
+        authService.authenticateRequest(req, 'skills:read');
+        const q = parsedUrl.searchParams.get('q') || '';
+        const limit = Number(parsedUrl.searchParams.get('limit') || 60);
+        const offset = Number(parsedUrl.searchParams.get('offset') || 0);
+        return sendJson(res, 200, nativeSkills.auditImportedCatalogue({ query: q, limit, offset }));
+      }
+
+      // --- REPOSITORY & DEPENDENCY MANAGER + APPROVAL GATES ---
+      if (pathname === '/api/repos' && method === 'GET') {
+        authService.authenticateRequest(req, 'repos:read');
+        return sendJson(res, 200, { repositories: repoManager.listRepositories() });
+      }
+
+      if (pathname === '/api/repos/search' && method === 'GET') {
+        authService.authenticateRequest(req, 'repos:read');
+        const q = parsedUrl.searchParams.get('q') || '';
+        const items = await repoManager.searchGitHub(q);
+        return sendJson(res, 200, { items });
+      }
+
+      if (pathname === '/api/repos' && method === 'POST') {
+        const ctx = authService.authenticateRequest(req, 'repos:manage');
+        const body = await readJsonBody(req);
+        const reqRes = repoManager.requestRepositoryInstall({
+          ownerRepo: body.ownerRepo,
+          repoUrl: body.repoUrl || null,
+          requestedBy: ctx.actor
+        });
+        return sendJson(res, 202, reqRes);
+      }
+
+      const repoActMatch = pathname.match(/^\/api\/repos\/([A-Za-z0-9_.-]+)\/(install|rollback)$/);
+      if (repoActMatch && method === 'POST') {
+        const ctx = authService.authenticateRequest(req, 'repos:manage');
+        const rId = repoActMatch[1];
+        const rAct = repoActMatch[2];
+        const body = await readJsonBody(req);
+        if (rAct === 'install') {
+          const installed = await repoManager.installApprovedRepository(rId, {
+            approvalId: body.approvalId || null,
+            localArchivePath: body.localArchivePath || null,
+            versionLabel: body.versionLabel || null,
+            commitSha: body.commitSha || null,
+            actor: ctx.actor
+          });
+          return sendJson(res, 200, { repository: installed });
+        }
+        if (rAct === 'rollback') {
+          const rolled = repoManager.rollbackRepository(rId, ctx.actor);
+          return sendJson(res, 200, { repository: rolled });
+        }
+      }
+
+      if (pathname === '/api/approvals' && method === 'GET') {
+        authService.authenticateRequest(req, 'approvals:manage');
+        const status = parsedUrl.searchParams.get('status') || null;
+        return sendJson(res, 200, { approvals: authService.listApprovals(status) });
+      }
+
+      const apprDecideMatch = pathname.match(/^\/api\/approvals\/([A-Za-z0-9_.-]+)\/decide$/);
+      if (apprDecideMatch && method === 'POST') {
+        const ctx = authService.authenticateRequest(req, 'approvals:manage');
+        const body = await readJsonBody(req);
+        const updated = authService.decideApproval(apprDecideMatch[1], {
+          decision: body.decision,
+          decidedBy: ctx.actor,
+          note: body.note || ''
+        });
+        return sendJson(res, 200, { approval: updated });
+      }
+
+      // --- AUTH TOKENS & AUDIT LOGS ---
+      if (pathname === '/api/auth/tokens' && method === 'GET') {
+        authService.authenticateRequest(req, 'admin');
+        return sendJson(res, 200, { tokens: authService.listTokens() });
+      }
+
+      if (pathname === '/api/auth/tokens' && method === 'POST') {
+        authService.authenticateRequest(req, 'admin');
+        const body = await readJsonBody(req);
+        return sendJson(res, 201, { token: authService.createToken(body) });
+      }
+
+      const tokRevokeMatch = pathname.match(/^\/api\/auth\/tokens\/([A-Za-z0-9_.-]+)$/);
+      if (tokRevokeMatch && method === 'DELETE') {
+        authService.authenticateRequest(req, 'admin');
+        return sendJson(res, 200, authService.revokeToken(tokRevokeMatch[1]));
+      }
+
+      if (pathname === '/api/audit' && method === 'GET') {
+        authService.authenticateRequest(req, 'admin');
+        const limit = Number(parsedUrl.searchParams.get('limit') || 80);
+        return sendJson(res, 200, { logs: authService.listAuditLogs(limit) });
+      }
+
       // --- CREATIVE MEDIA TOOLCHAIN ROUTES (MediaInfo / PySceneDetect / OpenTimelineIO / FFmpeg / GSAP / HyperFrames / Remotion) ---
       if (pathname === '/api/toolchain' && method === 'GET') {
         const status = await mediaToolsService.getStatus();
@@ -484,7 +854,13 @@ function createApp(configOverrides = {}) {
     }
   });
 
-  return { server, config, storage, skillsService, backupService };
+  const origClose = server.close.bind(server);
+  server.close = (cb) => {
+    services.shutdown();
+    return origClose(cb);
+  };
+
+  return { server, ...services };
 }
 
 if (require.main === module) {
